@@ -2400,6 +2400,7 @@
 - [ATH-MaaS/Pixelle-MCP](https://github.com/ATH-MaaS/Pixelle-MCP) - Multimodal AIGC solution integrating ComfyUI with the Model Context Protocol.
 - [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp) - MCP server letting AI assistants control Unreal Engine via the Automation Bridge.
 - [withcoral/coral](https://github.com/withcoral/coral) - Execution rails for agents. Equip your AI to work with sensitive enterprise systems with precise permissions and custom tools.
+- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) - Pure-Rust headless Blender rewrite for AI agents: 3D B-rep modeling engine, CLI and MCP server in a ~1.7 MB binary.
 
 ## Sandboxes, Browsers & Computer Use
 
@@ -3595,6 +3596,7 @@
 - [TianyuCodings/NanoJev](https://github.com/TianyuCodings/NanoJev) - A 0.6B parallel decision model replica of Jev: states and questions in, probability distributions out, zero token decoding.
 - [bespokelabsai/nimble](https://github.com/bespokelabsai/nimble) - Open Jev alternative: data, model and training recipe for local typed decisions and model evaluation.
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) - Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
+- [slvDev/esp32-ai](https://github.com/slvDev/esp32-ai) - 28.9M-parameter LLM running fully on an ESP32-S3 microcontroller at 9.88 tok/s, using Per-Layer Embeddings to fit in flash.
 
 ## Evaluation, Observability & Code Review
 
@@ -5249,6 +5251,7 @@
 - [Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) - An open-source image-to-3D pipeline for game assets.
 - [deepopen-com/deepopen-3d-webs](https://github.com/deepopen-com/deepopen-3d-webs) - Image-driven 3D scene generation with Gaussian splatting and camera trajectory control.
 - [mutonby/openshorts](https://github.com/mutonby/openshorts) - Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing.
+- [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) - Fast Rust programmatic video framework built for AI-agent iteration, with an agent skill, real-time preview and 30x Remotion rendering.
 
 ## Computer Use & GUI Agents
 
@@ -5528,6 +5531,7 @@
 - [protectai/modelscan](https://github.com/protectai/modelscan) - Scans models for serialization attacks and unsafe code.
 - [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) - The Governance Platform for Agents, Knowledge, and Context.
 - [qybaihe/bla](https://github.com/qybaihe/bla) - BLA (Blind LLM Agents): an adversarial defense shield that protects binaries, Electron apps, JS bundles, Python and WebAssembly against AI reverse-engineering agents.
+- [notinferred/keypaste](https://github.com/notinferred/keypaste) - Local KeePass secrets manager where AI agents get a secret only after human approval, with every request logged.
 
 ## Chat UIs & Application Layer
 
@@ -6432,6 +6436,7 @@
 - [whyiyhw/chatgpt-wechat](https://github.com/whyiyhw/chatgpt-wechat) - LLM personal assistant and customer service for WeChat and WeCom.
 - [JC0v0/Customer-Agent](https://github.com/JC0v0/Customer-Agent) - E-commerce AI customer service agent with human handoff on keywords.
 - [yuanbw2025/storyforge](https://github.com/yuanbw2025/storyforge) - AI novel writing workshop for story creation.
+- [KevRojo/Dulus](https://github.com/KevRojo/Dulus) - Agentic AI teammate for desktop, web, CLI and Telegram with persistent memory, multi-agent Round Tables and 2,000+ MCP servers.
 
 ## Interpretability, Alignment & Research
 
