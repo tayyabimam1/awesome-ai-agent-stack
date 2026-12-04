@@ -2098,6 +2098,7 @@
 - [open-webui/mcpo](https://github.com/open-webui/mcpo) - MCP-to-OpenAPI proxy server that exposes MCP tools as standard REST endpoints.
 - [justlovemaki/openclaw-china-docker](https://github.com/justlovemaki/openclaw-china-docker) - A Docker image preconfigured with Chinese IM plugins for the OpenClaw AI agent gateway.
 - [samanhappy/mcphub](https://github.com/samanhappy/mcphub) - Self-hosted gateway and control plane for connecting and managing MCP servers.
+- [AndrewDryga/emisar](https://github.com/AndrewDryga/emisar) - Governed MCP access to infrastructure tools through scoped policies, approvals, and self-hosted runners.
 - [AmoyLab/Unla](https://github.com/AmoyLab/Unla) - MCP gateway that turns existing APIs and MCP servers into MCP servers with zero code changes.
 - [docker/mcp-gateway](https://github.com/docker/mcp-gateway) - Docker CLI plugin that runs an MCP gateway in front of MCP servers.
 - [agentic-community/mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) - Enterprise MCP gateway and registry for centralized tool discovery and access.
