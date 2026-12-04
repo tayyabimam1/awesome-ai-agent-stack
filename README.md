@@ -476,6 +476,7 @@
 - [yynxxxxx/Codex-X](https://github.com/yynxxxxx/Codex-X) - Visual manager for OpenAI Codex desktop/CLI: provider/API switching, session sync, prompt injection, Skills/MCP management, visual TOML config.
 - [agentclientprotocol/claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) - Adapter that lets any ACP client use the Claude Agent SDK.
 - [eclipse-theia/theia](https://github.com/eclipse-theia/theia) - Eclipse Theia is an open-source platform for building custom IDEs and tools. It includes Theia AI, the vendor-neutral AI harness platform.
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Agent harness leaving decisions to the model: ~200-word prompt, one bash tool, self-edited context, cost and time meter.
 
 ## Skills, Plugins & Context Engineering
 
@@ -1296,6 +1297,7 @@
 - [jiweiyeah/Skills-Manager](https://github.com/jiweiyeah/Skills-Manager) - Desktop app to write once and sync AI agent skills to 32 coding tools via symlinks.
 - [YangYuHou/github-skill-forge](https://github.com/YangYuHou/github-skill-forge) - Tool that automates converting any GitHub repository into standardized AI agent skills.
 - [guanyang/open-agent-hub](https://github.com/guanyang/open-agent-hub) - CLI tool to manage and activate skills for AI coding assistants like Claude Code and Cursor.
+- [wy51ai/edulab](https://github.com/wy51ai/edulab) - Education skills that turn academic problems into interactive lesson pages and narrated explainer videos.
 
 ## Agent Frameworks & Orchestration
 
@@ -1821,6 +1823,7 @@
 - [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) - Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
 - [pipeshub-ai/pipeshub-ai](https://github.com/pipeshub-ai/pipeshub-ai) - The open-source context layer for AI agents: turns company knowledge (Slack, Drive, Jira, GitHub) into agent-ready context.
 - [a9gent/mindfs](https://github.com/a9gent/mindfs) - Virtual file system for accessing personal AI agent and workstation data anywhere.
+- [hindsightai/hindsight](https://github.com/hindsightai/hindsight) - Agent memory system that learns over time, focused on long-term memory beyond conversation recall and RAG.
 
 ## RAG & Retrieval
 
@@ -6432,6 +6435,7 @@
 - [whyiyhw/chatgpt-wechat](https://github.com/whyiyhw/chatgpt-wechat) - LLM personal assistant and customer service for WeChat and WeCom.
 - [JC0v0/Customer-Agent](https://github.com/JC0v0/Customer-Agent) - E-commerce AI customer service agent with human handoff on keywords.
 - [yuanbw2025/storyforge](https://github.com/yuanbw2025/storyforge) - AI novel writing workshop for story creation.
+- [chaitin/MonkeyAI](https://github.com/chaitin/MonkeyAI) - Open-source AI workspace for teams that completes office, coding and design tasks, with self-hosting and access control.
 
 ## Interpretability, Alignment & Research
 
