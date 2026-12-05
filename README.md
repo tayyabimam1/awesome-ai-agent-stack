@@ -6203,6 +6203,7 @@
 - [simonlin1212/Vibe-Research](https://github.com/simonlin1212/Vibe-Research) - Stock research workbench for China A-shares, US and HK stocks: watchlists, holdings, backtests, 168 data endpoints, agent-driven via Claude Code/Codex.
 - [open-legal-products/mike](https://github.com/open-legal-products/mike) - Open-source legal AI platform.
 - [nexu-io/opengame](https://github.com/nexu-io/opengame) - The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents into a game studio.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous red-team agent for penetration testing, built on LangGraph with a sandboxed tool stack.
 
 ## Assistants, Copilots & Personal Agents
 
@@ -6546,6 +6547,7 @@
 - [OpenWAM-Official/OpenWAM](https://github.com/OpenWAM-Official/OpenWAM) - An open framework for world-action model pretraining in robotics.
 - [GAIR-NLP/ASI-Arch](https://github.com/GAIR-NLP/ASI-Arch) - Research framework for automated model architecture discovery.
 - [Thinking-Space/Rethinking-OPD](https://github.com/Thinking-Space/Rethinking-OPD) - Research paper rethinking the phenomenology, mechanism, and recipe of on-policy distillation.
+- [elder-plinius/OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) - Toolkit for understanding and removing refusal behaviour from LLMs via abliteration, without retraining or fine-tuning.
 
 ## Developer Tools & Utilities
 
