@@ -477,6 +477,7 @@
 - [agentclientprotocol/claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) - Adapter that lets any ACP client use the Claude Agent SDK.
 - [eclipse-theia/theia](https://github.com/eclipse-theia/theia) - Eclipse Theia is an open-source platform for building custom IDEs and tools. It includes Theia AI, the vendor-neutral AI harness platform.
 - [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) - OpenCode (Rune) desktop client and embeddable Rune session crates.
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Agent harness leaving decisions to the model: ~200-word prompt, one bash tool, self-edited context, cost and time meter.
 
 ## Skills, Plugins & Context Engineering
 
@@ -1298,6 +1299,10 @@
 - [YangYuHou/github-skill-forge](https://github.com/YangYuHou/github-skill-forge) - Tool that automates converting any GitHub repository into standardized AI agent skills.
 - [guanyang/open-agent-hub](https://github.com/guanyang/open-agent-hub) - CLI tool to manage and activate skills for AI coding assistants like Claude Code and Cursor.
 - [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code.
+- [strands-agents/agent-sop](https://github.com/strands-agents/agent-sop) - Natural language workflows that enable AI agents to perform complex, multi-step tasks with consistency and reliability.
+- [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) - Non-invasive MCP accelerator plugin for Google Antigravity that cuts LLM turns, token quota and upload traffic without affecting native UI.
+- [wy51ai/edulab](https://github.com/wy51ai/edulab) - Education skills that turn academic problems into interactive lesson pages and narrated explainer videos.
+- [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) - App Store rejection playbook and pre-submission guard for AI coding agents.
 
 ## Agent Frameworks & Orchestration
 
@@ -1655,6 +1660,7 @@
 - [LodyAI/Lody](https://github.com/LodyAI/Lody) - Share coding agents with your team on phone and desktop.
 - [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) - Self-hosted multi-agent orchestration engine with multiple harnesses for teams.
 - [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) - The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.
+- [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun) - Agent operating system with self-improvement, durable execution, and a control plane.
 
 ## Memory & Persistent Context
 
@@ -1824,6 +1830,7 @@
 - [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) - Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
 - [pipeshub-ai/pipeshub-ai](https://github.com/pipeshub-ai/pipeshub-ai) - The open-source context layer for AI agents: turns company knowledge (Slack, Drive, Jira, GitHub) into agent-ready context.
 - [a9gent/mindfs](https://github.com/a9gent/mindfs) - Virtual file system for accessing personal AI agent and workstation data anywhere.
+- [hindsightai/hindsight](https://github.com/hindsightai/hindsight) - Agent memory system that learns over time, focused on long-term memory beyond conversation recall and RAG.
 
 ## RAG & Retrieval
 
@@ -2404,6 +2411,7 @@
 - [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp) - MCP server letting AI assistants control Unreal Engine via the Automation Bridge.
 - [withcoral/coral](https://github.com/withcoral/coral) - Execution rails for agents. Equip your AI to work with sensitive enterprise systems with precise permissions and custom tools.
 - [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) - MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment.
+- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) - Pure-Rust headless Blender rewrite for AI agents: 3D B-rep modeling engine, CLI and MCP server in a ~1.7 MB binary.
 
 ## Sandboxes, Browsers & Computer Use
 
@@ -2587,6 +2595,9 @@
 - [deeplethe/sandstorm](https://github.com/deeplethe/sandstorm) - Run thousands of AI agent sandboxes on the cheapest machines.
 - [CelestoAI/celesto](https://github.com/CelestoAI/celesto) - Secure and persistent computer for AI agents.
 - [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf) - Kitesurf is an experimental browser engine that runs on Cloudflare Workers.
+- [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) - AI-native screen recorder that shares recordings with people and AI agents.
+- [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free open-source Chromium browser with a CLI for your own agents.
+- [EvanBacon/serve-sim](https://github.com/EvanBacon/serve-sim) - Host Apple Simulators for agent tools like Codex, Cursor, or Claude Desktop.
 
 ## Document Processing & Data Ingestion
 
@@ -3599,6 +3610,7 @@
 - [TianyuCodings/NanoJev](https://github.com/TianyuCodings/NanoJev) - A 0.6B parallel decision model replica of Jev: states and questions in, probability distributions out, zero token decoding.
 - [bespokelabsai/nimble](https://github.com/bespokelabsai/nimble) - Open Jev alternative: data, model and training recipe for local typed decisions and model evaluation.
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) - Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
+- [slvDev/esp32-ai](https://github.com/slvDev/esp32-ai) - 28.9M-parameter LLM running fully on an ESP32-S3 microcontroller at 9.88 tok/s, using Per-Layer Embeddings to fit in flash.
 
 ## Evaluation, Observability & Code Review
 
@@ -3883,6 +3895,7 @@
 - [testsigmahq/testsigma](https://github.com/testsigmahq/testsigma) - AI-first quality intelligence platform for automated testing and code review.
 - [alexeyw/lot-map](https://github.com/alexeyw/lot-map) - A Claude Code plugin that draws a live map of agent work: every tool call, model step, hook and skill, beside the chat.
 - [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Time travel for AI agents: record, replay, fork and debug any agent run with any model, offline and byte-for-byte.
+- [tigerless-labs/cost-xray](https://github.com/tigerless-labs/cost-xray) - See what Claude Code and Codex send to the API and what each part costs.
 
 ## Production Architectures & Reference Systems
 
@@ -5254,6 +5267,9 @@
 - [Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) - An open-source image-to-3D pipeline for game assets.
 - [deepopen-com/deepopen-3d-webs](https://github.com/deepopen-com/deepopen-3d-webs) - Image-driven 3D scene generation with Gaussian splatting and camera trajectory control.
 - [mutonby/openshorts](https://github.com/mutonby/openshorts) - Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing.
+- [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) - Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents.
+- [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) - Fast Rust programmatic video framework built for AI-agent iteration, with an agent skill, real-time preview and 30x Remotion rendering.
+- [xiangechen/chili3d](https://github.com/xiangechen/chili3d) - Browser-based 3D CAD for AI-assisted parametric and direct modeling.
 
 ## Computer Use & GUI Agents
 
@@ -5533,6 +5549,7 @@
 - [protectai/modelscan](https://github.com/protectai/modelscan) - Scans models for serialization attacks and unsafe code.
 - [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) - The Governance Platform for Agents, Knowledge, and Context.
 - [qybaihe/bla](https://github.com/qybaihe/bla) - BLA (Blind LLM Agents): an adversarial defense shield that protects binaries, Electron apps, JS bundles, Python and WebAssembly against AI reverse-engineering agents.
+- [notinferred/keypaste](https://github.com/notinferred/keypaste) - Local KeePass secrets manager where AI agents get a secret only after human approval, with every request logged.
 
 ## Chat UIs & Application Layer
 
@@ -6439,6 +6456,9 @@
 - [whyiyhw/chatgpt-wechat](https://github.com/whyiyhw/chatgpt-wechat) - LLM personal assistant and customer service for WeChat and WeCom.
 - [JC0v0/Customer-Agent](https://github.com/JC0v0/Customer-Agent) - E-commerce AI customer service agent with human handoff on keywords.
 - [yuanbw2025/storyforge](https://github.com/yuanbw2025/storyforge) - AI novel writing workshop for story creation.
+- [KevRojo/Dulus](https://github.com/KevRojo/Dulus) - Agentic AI teammate for desktop, web, CLI and Telegram with persistent memory, multi-agent Round Tables and 2,000+ MCP servers.
+- [chaitin/MonkeyAI](https://github.com/chaitin/MonkeyAI) - Open-source AI workspace for teams that completes office, coding and design tasks, with self-hosting and access control.
+- [Dpro-at/Girru](https://github.com/Dpro-at/Girru) - Open-source AI desktop assistant for local or remote LLMs with privacy-first design.
 
 ## Interpretability, Alignment & Research
 
