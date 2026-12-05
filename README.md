@@ -2403,6 +2403,7 @@
 - [ATH-MaaS/Pixelle-MCP](https://github.com/ATH-MaaS/Pixelle-MCP) - Multimodal AIGC solution integrating ComfyUI with the Model Context Protocol.
 - [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp) - MCP server letting AI assistants control Unreal Engine via the Automation Bridge.
 - [withcoral/coral](https://github.com/withcoral/coral) - Execution rails for agents. Equip your AI to work with sensitive enterprise systems with precise permissions and custom tools.
+- [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) - MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment.
 
 ## Sandboxes, Browsers & Computer Use
 
@@ -5834,6 +5835,7 @@
 - [garden-io/garden](https://github.com/garden-io/garden) - Spin up production-like environments for dev, test, and CI.
 - [cloudflare/moltworker](https://github.com/cloudflare/moltworker) - Run OpenClaw/Moltbot agents on Cloudflare Workers.
 - [Dokploy/dokploy](https://github.com/Dokploy/dokploy) - Open-source alternative to Vercel, Netlify, and Heroku for deployment and DevOps.
+- [bex-co/bex](https://github.com/bex-co/bex) - Open-source AI-native Render alternative: git push to build and deploy on your own infrastructure, with agents as first-class users.
 
 ## Data, Datasets & Synthetic Data
 
