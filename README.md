@@ -1661,6 +1661,7 @@
 - [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) - Self-hosted multi-agent orchestration engine with multiple harnesses for teams.
 - [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) - The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.
 - [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun) - Agent operating system with self-improvement, durable execution, and a control plane.
+- [superdurable/dex](https://github.com/superdurable/dex) - Lightweight durable execution platform for AI agents and workflows, with no replay and zero dependencies beyond object storage.
 
 ## Memory & Persistent Context
 
