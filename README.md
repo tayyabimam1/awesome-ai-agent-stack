@@ -478,6 +478,8 @@
 - [eclipse-theia/theia](https://github.com/eclipse-theia/theia) - Eclipse Theia is an open-source platform for building custom IDEs and tools. It includes Theia AI, the vendor-neutral AI harness platform.
 - [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) - OpenCode (Rune) desktop client and embeddable Rune session crates.
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Agent harness leaving decisions to the model: ~200-word prompt, one bash tool, self-edited context, cost and time meter.
+- [anymorph-ai/morph-code](https://github.com/anymorph-ai/morph-code) - Native macOS coding agent studio (SwiftUI + pure-Go) with web preview, Git worktrees, PTY terminal and Antigravity/Claude Code/Codex support.
+- [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) - GUI workbench orchestrating 19+ coding agents (Codex, Claude Code, Antigravity, Pi) with multi-agent group chats and cross-machine handoffs.
 
 ## Skills, Plugins & Context Engineering
 
@@ -1303,6 +1305,8 @@
 - [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) - Non-invasive MCP accelerator plugin for Google Antigravity that cuts LLM turns, token quota and upload traffic without affecting native UI.
 - [wy51ai/edulab](https://github.com/wy51ai/edulab) - Education skills that turn academic problems into interactive lesson pages and narrated explainer videos.
 - [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) - App Store rejection playbook and pre-submission guard for AI coding agents.
+- [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) - Visual workflow plugin and MCP server for DeepSeek Harness, Claude Code and Codex: canvas-to-plan prompt engine for LLM red-teaming research.
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) - Agent Skill for making lit, layered pixel art games, films and animations, with a bundled zero-dependency WebGL2 lighting engine.
 
 ## Agent Frameworks & Orchestration
 
@@ -4438,6 +4442,7 @@
 - [pallavi-shekhar/ai-engineering-interview-questions-company-wise](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) - Cheat sheet for AI engineering interviews at top companies.
 - [geektutu/interview-questions](https://github.com/geektutu/interview-questions) - Machine learning, deep learning, Python, and Go interview questions.
 - [Lau-Jonathan/LLM-Agent-Interview-Guide](https://github.com/Lau-Jonathan/LLM-Agent-Interview-Guide) - A guide to preparing for large language model and agent engineering interviews.
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) - Turn any topic into interactive browser learning game via an AI coding assistant; harness and agent API let agents train in the same world.
 
 ## Voice, Speech & Audio
 
