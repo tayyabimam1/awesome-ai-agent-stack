@@ -1303,6 +1303,7 @@
 - [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) - Non-invasive MCP accelerator plugin for Google Antigravity that cuts LLM turns, token quota and upload traffic without affecting native UI.
 - [wy51ai/edulab](https://github.com/wy51ai/edulab) - Education skills that turn academic problems into interactive lesson pages and narrated explainer videos.
 - [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) - App Store rejection playbook and pre-submission guard for AI coding agents.
+- [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew) - Second-brain crew of 8 AI agents and 14 skills filing notes, linking ideas and tracking deadlines in Obsidian/Markdown via coding agents.
 
 ## Agent Frameworks & Orchestration
 
@@ -6460,6 +6461,7 @@
 - [KevRojo/Dulus](https://github.com/KevRojo/Dulus) - Agentic AI teammate for desktop, web, CLI and Telegram with persistent memory, multi-agent Round Tables and 2,000+ MCP servers.
 - [chaitin/MonkeyAI](https://github.com/chaitin/MonkeyAI) - Open-source AI workspace for teams that completes office, coding and design tasks, with self-hosting and access control.
 - [Dpro-at/Girru](https://github.com/Dpro-at/Girru) - Open-source AI desktop assistant for local or remote LLMs with privacy-first design.
+- [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai) - Local-first desktop app turning Muse accounts into AI employees with identity, memory and skills, briefed over MCP, REST or CLI.
 
 ## Interpretability, Alignment & Research
 
