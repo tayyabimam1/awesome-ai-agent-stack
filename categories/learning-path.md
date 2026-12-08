@@ -1,0 +1,303 @@
+## Learning Path
+
+<p><a href="../README.md#contents">← All categories</a> · <a href="https://tayyabimam1.github.io/awesome-ai-agent-stack/learning-path.html">Browse ranked by stars</a></p>
+
+*Ordered roughly from beginner to advanced.*
+
+**Foundations**
+
+- [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) - 12-week AI curriculum.
+- [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) - 21 lessons on building with generative AI.
+- [mlabonne/llm-course](https://github.com/mlabonne/llm-course) - LLM roadmap with Colab notebooks.
+- [aadi1011/AI-ML-Roadmap-from-scratch](https://github.com/aadi1011/AI-ML-Roadmap-from-scratch) - 0-to-100 AI/ML roadmap.
+- [GokuMohandas/Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) - Learn how to develop, deploy and iterate on production-grade ML applications.
+- [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) - 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all.
+- [ageron/handson-ml3](https://github.com/ageron/handson-ml3) - Code companion for Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow.
+- [mrdbourke/learn-huggingface](https://github.com/mrdbourke/learn-huggingface) - Learn the Hugging Face ecosystem: transformers, datasets, accelerate.
+- [gonzachiar/deep-learning-course-notebooks](https://github.com/gonzachiar/deep-learning-course-notebooks) - Deep learning course notebooks following Geron's ML book.
+- [balloontip/deep-learning](https://github.com/balloontip/deep-learning) - Code and notebooks for Deep Learning: From Curiosity to Mastery.
+- [nageshnnazare/pytorch-know-hows](https://github.com/nageshnnazare/pytorch-know-hows) - Practical PyTorch tips and know-hows.
+- [louisfb01/start-machine-learning](https://github.com/louisfb01/start-machine-learning) - Complete guide to starting and improving in ML and AI.
+- [christophM/interpretable-ml-book](https://github.com/christophM/interpretable-ml-book) - Free online book on interpretable machine learning.
+- [chiphuyen/dmls-book](https://github.com/chiphuyen/dmls-book) - Summaries and resources for Designing Machine Learning Systems.
+- [fastai/fastbook](https://github.com/fastai/fastbook) - The fast.ai deep learning book as Jupyter notebooks.
+- [mrdbourke/pytorch-deep-learning](https://github.com/mrdbourke/pytorch-deep-learning) - Zero-to-mastery PyTorch course notebooks.
+- [huggingface/diffusion-models-class](https://github.com/huggingface/diffusion-models-class) - Hugging Face course on diffusion models.
+- [trekhleb/homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) - ML algorithms implemented from scratch in Python.
+- [pytorch/tutorials](https://github.com/pytorch/tutorials) - Official PyTorch tutorials and recipes.
+- [keras-team/keras-io](https://github.com/keras-team/keras-io) - Keras examples, guides and tutorials.
+- [ossu/computer-science](https://github.com/ossu/computer-science) - Complete CS degree path using free online courses.
+- [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) - Algorithms and data structures in JavaScript.
+- [DataTalksClub/mlops-zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) - Free MLOps course from DataTalks.Club. Register here to get notified about the next cohort.
+- [udlbook/udlbook](https://github.com/udlbook/udlbook) - Understanding Deep Learning, the book by Simon Prince, with notebooks.
+- [yandexdataschool/nlp_course](https://github.com/yandexdataschool/nlp_course) - Yandex Data School's natural language processing course.
+- [DataTalksClub/machine-learning-zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp) - Free four-month course in machine learning engineering.
+- [rasbt/machine-learning-book](https://github.com/rasbt/machine-learning-book) - Code for Machine Learning with PyTorch and Scikit-Learn.
+- [ageron/handson-mlp](https://github.com/ageron/handson-mlp) - Notebooks on machine learning and deep learning fundamentals.
+- [microsoft/Data-Science-For-Beginners](https://github.com/microsoft/Data-Science-For-Beginners) - Microsoft's 10-week data science curriculum.
+- [greyhatguy007/Machine-Learning-Specialization-Coursera](https://github.com/greyhatguy007/Machine-Learning-Specialization-Coursera) - Notes and solutions for Andrew Ng's Machine Learning Specialization.
+- [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book) - Harvard machine learning systems textbook covering scaling, agentic AI and physical AI.
+- [AccumulateMore/CV](https://github.com/AccumulateMore/CV) - Chinese deep learning notes from PyTorch, d2l, Andrew Ng and LLM agent courses.
+- [fengdu78/deeplearning_ai_books](https://github.com/fengdu78/deeplearning_ai_books) - Chinese notes and resources for Andrew Ng's deeplearning.ai deep learning courses.
+- [datawhalechina/leedl-tutorial](https://github.com/datawhalechina/leedl-tutorial) - Chinese tutorial notes for Hung-yi Lee's deep learning course, known as the Apple Book.
+- [byoungd/up](https://github.com/byoungd/up) - Bilingual lifelong learning guide covering AI, learning, wealth, and life.
+- [MLEveryday/100-Days-Of-ML-Code](https://github.com/MLEveryday/100-Days-Of-ML-Code) - Structured 100-day learning path for machine learning and deep learning.
+- [nndl/nndl](https://github.com/nndl/nndl) - Neural networks and deep learning textbook, code and learning resources.
+- [ZJU-LLMs/Foundations-of-LLMs](https://github.com/ZJU-LLMs/Foundations-of-LLMs) - Open book teaching the foundations of large language models.
+- [Yorko/mlcourse.ai](https://github.com/Yorko/mlcourse.ai) - Open machine learning course covering data analysis and ML with Python.
+- [roboticcam/machine-learning-notes](https://github.com/roboticcam/machine-learning-notes) - A collection of notes and slides on machine learning and deep learning.
+- [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer) - Interactive visualization that explains how LLM Transformer models work.
+- [liaokongVFX/LangChain-Chinese-Getting-Started-Guide](https://github.com/liaokongVFX/LangChain-Chinese-Getting-Started-Guide) - Chinese getting started guide for LangChain.
+- [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book) - Chinese open-source book on quantitative analysis and system design of LLM training and inference.
+- [amitness/learning](https://github.com/amitness/learning) - A personal log of learning notes on deep learning and machine learning.
+- [huggingface/smol-course](https://github.com/huggingface/smol-course) - Course on aligning small language models.
+- [henrythe9th/AI-Crash-Course](https://github.com/henrythe9th/AI-Crash-Course) - AI crash course to help busy builders catch up to the public frontier of AI research.
+- [ashishps1/learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering) - Educational guide and free resources for learning AI engineering and LLMs from scratch.
+- [udacity/deep-learning-v2-pytorch](https://github.com/udacity/deep-learning-v2-pytorch) - Projects and exercises for the Udacity Deep Learning Nanodegree.
+- [mattpocock/dictionary-of-ai-coding](https://github.com/mattpocock/dictionary-of-ai-coding) - Explanations of AI coding terminology and concepts in plain English.
+- [mithi/robotics-coursework](https://github.com/mithi/robotics-coursework) - Curated online courses and resources for learning robotics.
+- [mbadry1/DeepLearning.ai-Summary](https://github.com/mbadry1/DeepLearning.ai-Summary) - Personal notes and summaries on DeepLearning.ai specialization courses.
+- [sreeharierk/datascience](https://github.com/sreeharierk/datascience) - Curated collection of free data science and machine learning learning resources.
+- [afshinea/stanford-cme-295-transformers-large-language-models](https://github.com/afshinea/stanford-cme-295-transformers-large-language-models) - Cheat sheets and notes for Stanford's LLM course.
+- [openmlsys/openmlsys](https://github.com/openmlsys/openmlsys) - Textbook on machine learning systems design and implementation.
+- [nlp-with-transformers/notebooks](https://github.com/nlp-with-transformers/notebooks) - Jupyter notebooks for the Natural Language Processing with Transformers book.
+- [Hoper-J/AI-Guide-and-Demos-zh_CN](https://github.com/Hoper-J/AI-Guide-and-Demos-zh_CN) - Step-by-step Chinese guide to AI/LLM with tutorials, demos, and course assignments.
+- [duoan/TorchCode](https://github.com/duoan/TorchCode) - A platform for practicing PyTorch implementation with auto-grading.
+- [origin-brain/beat-ai](https://github.com/origin-brain/beat-ai) - Chinese beginner-to-engineer guide to AI, from neural networks to large language models.
+- [armankhondker/awesome-ai-ml-resources](https://github.com/armankhondker/awesome-ai-ml-resources) - Learn AI/ML for beginners with a roadmap and free resources.
+- [CalvinXKY/InfraTech](https://github.com/CalvinXKY/InfraTech) - AI infrastructure knowledge sharing and code exercises covering PyTorch, vLLM, and SGLang.
+- [huggingface/course](https://github.com/huggingface/course) - Learning course covering Transformers and the Hugging Face libraries.
+- [skindhu/Build-A-Large-Language-Model-CN](https://github.com/skindhu/Build-A-Large-Language-Model-CN) - Chinese translation of a book on building large language models from scratch.
+- [udacity/deep-learning](https://github.com/udacity/deep-learning) - Repo for the Deep Learning Nanodegree Foundations program.
+- [datawhalechina/thorough-pytorch](https://github.com/datawhalechina/thorough-pytorch) - PyTorch tutorial covering deep learning fundamentals with interactive notebooks.
+- [ben1234560/AiLearning-Theory-Applying](https://github.com/ben1234560/AiLearning-Theory-Applying) - Comprehensive learning path for AI theory, NLP, and machine learning.
+- [nndl/nndl-practice](https://github.com/nndl/nndl-practice) - Practical exercises and tutorials for neural networks and deep learning.
+- [ForceInjection/AI-fundamentals](https://github.com/ForceInjection/AI-fundamentals) - Notes on GPU architecture, CUDA programming, LLM basics and AI agents.
+- [Visualize-ML/Book7_Visualizations-for-Machine-Learning](https://github.com/Visualize-ML/Book7_Visualizations-for-Machine-Learning) - Educational book on machine learning visualizations.
+- [caomaolufei/AIInfraGuide](https://github.com/caomaolufei/AIInfraGuide) - AI infrastructure learning guide from fundamentals to advanced topics.
+- [bbruceyuan/Hands-On-Large-Language-Models-CN](https://github.com/bbruceyuan/Hands-On-Large-Language-Models-CN) - Chinese translation of the Hands-On Large Language Models guide.
+- [weslynn/AlphaTree-graphic-deep-neural-network](https://github.com/weslynn/AlphaTree-graphic-deep-neural-network) - AI and machine learning roadmap with source code for learning fundamentals.
+- [datawhalechina/diy-llm](https://github.com/datawhalechina/diy-llm) - Course on the full LLM stack from pretraining data to alignment, with six coding assignments.
+- [fendouai/PyTorchDocs](https://github.com/fendouai/PyTorchDocs) - Chinese-language PyTorch tutorials covering deep learning, vision, NLP, GANs and reinforcement learning.
+- [github/copilot-cli-for-beginners](https://github.com/github/copilot-cli-for-beginners) - Beginner tutorial and hands-on guide for using the GitHub Copilot CLI.
+- [MaximeVandegar/Papers-in-100-Lines-of-Code](https://github.com/MaximeVandegar/Papers-in-100-Lines-of-Code) - Implementations of research papers in 100 lines of code.
+- [loveunk/deep-learning-llm-agent-notes](https://github.com/loveunk/deep-learning-llm-agent-notes) - Learning path and knowledge notes for machine learning and deep learning.
+- [Visualize-ML/Book6_First-Course-in-Data-Science](https://github.com/Visualize-ML/Book6_First-Course-in-Data-Science) - Data science textbook covering fundamentals through machine learning with visual explanations.
+- [henki-robotics/robotics_essentials_ros2](https://github.com/henki-robotics/robotics_essentials_ros2) - Hands-on robotics course using ROS 2 and Gazebo simulation.
+- [datawhalechina/handy-ollama](https://github.com/datawhalechina/handy-ollama) - Educational guide for deploying and using local models with Ollama.
+- [DevOpsHiveHQ/dynamic-devops-roadmap](https://github.com/DevOpsHiveHQ/dynamic-devops-roadmap) - Pragmatic learning roadmap for DevOps in the AI era.
+- [DorsaRoh/Machine-Learning](https://github.com/DorsaRoh/Machine-Learning) - Machine learning algorithms implemented from scratch.
+- [bbruceyuan/LLMs-Zero-to-Hero](https://github.com/bbruceyuan/LLMs-Zero-to-Hero) - Chinese-language learning path from beginner to LLM practitioner.
+- [Tanu-N-Prabhu/Python](https://github.com/Tanu-N-Prabhu/Python) - Learn Python and Machine Learning from scratch with notebooks and tutorials.
+- [neonwatty/machine-learning-refined](https://github.com/neonwatty/machine-learning-refined) - Learn machine learning, deep learning, and optimization by building models from scratch in Python.
+- [aburkov/theLMbook](https://github.com/aburkov/theLMbook) - Official repository for The Hundred-Page Language Models Book.
+- [SharifiZarchi/Introduction_to_Machine_Learning](https://github.com/SharifiZarchi/Introduction_to_Machine_Learning) - Machine Learning Course from Sharif University of Technology.
+- [ytzfhqs/AAAMLP-CN](https://github.com/ytzfhqs/AAAMLP-CN) - Chinese translation of Approaching Almost Any Machine Learning Problem.
+- [ai-hero-dev/ai-hero](https://github.com/ai-hero-dev/ai-hero) - Open-source examples and course material for learning AI Engineering.
+- [peremartra/Large-Language-Model-Notebooks-Course](https://github.com/peremartra/Large-Language-Model-Notebooks-Course) - Practical notebook course on LLMs covering chatbots, RAG, fine-tuning and model pruning.
+- [microsoft/edgeai-for-beginners](https://github.com/microsoft/edgeai-for-beginners) - Beginner course on Edge AI: models, inference, device apps, model optimization and edge agents.
+- [amitshekhariitbhu/llm-internals](https://github.com/amitshekhariitbhu/llm-internals) - Step-by-step guide to LLM internals from tokenization and attention to inference optimization.
+- [probml/pml2-book](https://github.com/probml/pml2-book) - Probabilistic Machine Learning advanced topics book.
+- [alchaincyf/obsidian-ai-orange-book](https://github.com/alchaincyf/obsidian-ai-orange-book) - Guide to rebuilding a personal knowledge base with AI and Obsidian.
+- [elicit/machine-learning-list](https://github.com/elicit/machine-learning-list) - A comprehensive curriculum for learning foundation models from scratch to frontier.
+- [Ramakm/AI-Engineering](https://github.com/Ramakm/AI-Engineering) - Notebooks and files for learning AI from scratch.
+- [andresvourakis/data-scientist-handbook](https://github.com/andresvourakis/data-scientist-handbook) - Curated free and paid resources for data scientists to learn, grow, and advance their careers.
+- [ConardLi/easy-learn-ai](https://github.com/ConardLi/easy-learn-ai) - AI learning resources for beginners.
+- [INRIA/scikit-learn-mooc](https://github.com/INRIA/scikit-learn-mooc) - Machine learning in Python with scikit-learn MOOC.
+- [loganthorneloe/ai-for-software-engineers](https://github.com/loganthorneloe/ai-for-software-engineers) - A roadmap and guide to AI foundations for software engineers.
+- [AgenticAiLabs/Ai-Engineering-Roadmap](https://github.com/AgenticAiLabs/Ai-Engineering-Roadmap) - Curated open-source curriculum for self-taught AI engineers.
+- [dreddnafious/thereisnospoon](https://github.com/dreddnafious/thereisnospoon) - A machine learning primer built from first principles for engineers.
+- [jiangranlv/embodied-ai-start](https://github.com/jiangranlv/embodied-ai-start) - A beginner's guide to embodied AI.
+- [Ceyron/machine-learning-and-simulation](https://github.com/Ceyron/machine-learning-and-simulation) - Handwritten notes and code for machine learning and simulation video tutorials.
+- [roatienza/Deep-Learning-Experiments](https://github.com/roatienza/Deep-Learning-Experiments) - Videos, notes and experiments to understand deep learning.
+- [usamahz/cpu-performance-engineering](https://github.com/usamahz/cpu-performance-engineering) - Reading path for CPU performance engineering with runnable benchmarks.
+- [datawhalechina/base-llm](https://github.com/datawhalechina/base-llm) - A tutorial from NLP to LLM algorithms.
+- [veekaybee/what_are_embeddings](https://github.com/veekaybee/what_are_embeddings) - Educational deep dive into embeddings from fundamentals.
+- [jla524/fromthetensor](https://github.com/jla524/fromthetensor) - A 10-week course outline covering deep learning from tensors to Stable Diffusion.
+- [thegeekyb0y/learnpython](https://github.com/thegeekyb0y/learnpython) - A curated collection of Python learning resources covering basics and agentic AI.
+- [dssg/hitchhikers-guide](https://github.com/dssg/hitchhikers-guide) - A comprehensive guide and tutorial for data science for social good.
+- [AvrahamRaviv/Deep-Learning-in-Hebrew](https://github.com/AvrahamRaviv/Deep-Learning-in-Hebrew) - A full Hebrew-language textbook on machine learning and deep learning.
+
+**Agents & AI engineering**
+
+- [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) - 18 lessons on building agents.
+- [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) - Learn it, build it, ship it.
+- [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) - In-depth tutorials on LLMs, RAG and agents.
+- [chiphuyen/aie-book](https://github.com/chiphuyen/aie-book) - Resources for Chip Huyen's *AI Engineering*.
+- [HandsOnLLM/Hands-On-Large-Language-Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) - Code for the O'Reilly book.
+- [mdhabibi/llm-search-handbook](https://github.com/mdhabibi/llm-search-handbook) - Beginner-to-expert open course on LLMs and semantic search.
+- [Rishurajgautam24/prompt-engineering-course](https://github.com/Rishurajgautam24/prompt-engineering-course) - Hands-on prompt engineering course in Jupyter notebooks.
+- [rajurh/foundrytoolkit-ai-agents](https://github.com/rajurh/foundrytoolkit-ai-agents) - Foundry Toolkit with VS Code and AI agents demo.
+- [ellacharmed/5dgai-okf-tutor](https://github.com/ellacharmed/5dgai-okf-tutor) - AI tutor built for the 5-day AI agents vibe-coding course.
+- [brevdev/workshop-build-an-agent](https://github.com/brevdev/workshop-build-an-agent) - Hands-on NVIDIA workshop: create, deploy, and evaluate AI agents.
+- [AdilShamim8/Agentic-AI-Roadmap-with-Notes-and-Projects](https://github.com/AdilShamim8/Agentic-AI-Roadmap-with-Notes-and-Projects) - Comprehensive roadmap and resources for agentic AI with LangGraph.
+- [KhaledTurk/agentic-ai-course](https://github.com/KhaledTurk/agentic-ai-course) - Code-first course building agents with the Claude API end to end.
+- [WenRui-MA7238/llm-finetuning-qwen3](https://github.com/WenRui-MA7238/llm-finetuning-qwen3) - LLM fine-tuning with LoRA, QLoRA, and PEFT for Qwen3.
+- [gauravz7/learn-mcp](https://github.com/gauravz7/learn-mcp) - Hands-on Model Context Protocol tutorial: servers, agents, skills.
+- [ShadowQuill/langchain-langgraph-tutorial](https://github.com/ShadowQuill/langchain-langgraph-tutorial) - Structured LangChain and LangGraph tutorial with 26 runnable examples.
+- [psssnikhil/ai-engineering-hub](https://github.com/psssnikhil/ai-engineering-hub) - Open-source AI engineering handbook with lessons and exercises.
+- [Turi-Labs/AI-Agent-Learn](https://github.com/Turi-Labs/AI-Agent-Learn) - Resources, cookbooks, and knowledge on AI agents.
+- [huggingface/agents-course](https://github.com/huggingface/agents-course) - The official Hugging Face agents course.
+- [PacktPublishing/LLM-Engineers-Handbook](https://github.com/PacktPublishing/LLM-Engineers-Handbook) - Practical LLM engineer guide: fine-tuning, RAG, deployment, LLMOps.
+- [DataTalksClub/llm-zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) - Free LLM engineering course with hands-on projects.
+- [langchain-ai/langchain-academy](https://github.com/langchain-ai/langchain-academy) - Official LangChain and agent engineering lessons.
+- [youngyangyang04/llm-master](https://github.com/youngyangyang04/llm-master) - Chinese full-stack LLM learning path covering prompting, RAG, agents, MCP and fine-tuning.
+- [datawhalechina/all-in-rag](https://github.com/datawhalechina/all-in-rag) - Hands-on tutorial covering the full RAG technology stack for LLM applications.
+- [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) - Open-source book on AI agent design principles with chapter code.
+- [Anil-matcha/ai-creator-academy](https://github.com/Anil-matcha/ai-creator-academy) - Free open curriculum for building with generative image, video and audio models.
+- [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) - Beginner tutorial on agent harness engineering, from zero to one.
+- [ed-donner/llm_engineering](https://github.com/ed-donner/llm_engineering) - Code for the Mastering LLM Engineering course.
+- [datawhalechina/deepagents-in-action](https://github.com/datawhalechina/deepagents-in-action) - Guide to building production agents with LangChain Deep Agents (Chinese).
+- [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) - Chinese tutorial on agent principles and practice, building agents from scratch.
+- [liguodongiot/llm-action](https://github.com/liguodongiot/llm-action) - Chinese notes and code on LLM principles, training, inference, serving and deployment.
+- [liyupi/ai-guide](https://github.com/liyupi/ai-guide) - Chinese-language AI learning guide covering vibe coding, agents, skills, RAG, MCP and prompts.
+- [datawhalechina/easy-vibe](https://github.com/datawhalechina/easy-vibe) - Beginner course on vibe coding for people building AI products.
+- [datawhalechina/llm-universe](https://github.com/datawhalechina/llm-universe) - Chinese beginner tutorial on building LLM applications with LangChain and RAG.
+- [systemdesign42/system-design-academy](https://github.com/systemdesign42/system-design-academy) - Educational resources and newsletter for AI engineering and system design.
+- [TianxingChen/Embodied-AI-Guide](https://github.com/TianxingChen/Embodied-AI-Guide) - Technical guide and tutorial for embodied AI and robotics.
+- [adongwanai/AgentGuide](https://github.com/adongwanai/AgentGuide) - Chinese guide to AI agent development covering LangGraph, advanced RAG and LLM interview prep.
+- [datawhalechina/Agent-Learning-Hub](https://github.com/datawhalechina/Agent-Learning-Hub) - A comprehensive learning path and resource collection for AI agents.
+- [swyxio/ai-notes](https://github.com/swyxio/ai-notes) - A collection of notes and resources for software engineers tracking AI developments.
+- [datawhalechina/vibe-vibe](https://github.com/datawhalechina/vibe-vibe) - A systematic tutorial for learning full-stack development using AI coding assistants.
+- [didilili/ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero) - Chinese AI agent course covering LangChain, LangGraph, MCP and RAG, with projects and interview prep.
+- [itsdecodingai/llm-twin-course](https://github.com/itsdecodingai/llm-twin-course) - Learn how to build an end-to-end production-ready LLM and RAG system.
+- [lintsinghua/claude-code-book](https://github.com/lintsinghua/claude-code-book) - Chinese book dissecting Claude Code architecture and how to build your own agent harness.
+- [ombharatiya/ai-system-design-guide](https://github.com/ombharatiya/ai-system-design-guide) - AI system design guide for engineers building production AI systems and evals.
+- [TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) - A collection of hands-on AI courses covering agents, RAG, and MLOps.
+- [microsoft/agent-academy](https://github.com/microsoft/agent-academy) - Curated lessons for getting started building agents with Copilot Studio.
+- [microsoft/Generative-AI-for-beginners-dotnet](https://github.com/microsoft/Generative-AI-for-beginners-dotnet) - Five-lesson course on applying generative AI in .NET applications.
+- [itsdecodingai/second-brain-ai-assistant-course](https://github.com/itsdecodingai/second-brain-ai-assistant-course) - Learn to build a personal second brain assistant with LLMs, agents, RAG, and LLMOps.
+- [mengjian-github/openclaw101](https://github.com/mengjian-github/openclaw101) - A learning path and resource hub for building AI personal assistants.
+- [Cranot/claude-code-guide](https://github.com/Cranot/claude-code-guide) - Live-updated guide to the Claude Code CLI.
+- [automata/aicodeguide](https://github.com/automata/aicodeguide) - Roadmap and course for learning to code with AI tools.
+- [LearnPrompt/LearnPrompt](https://github.com/LearnPrompt/LearnPrompt) - Comprehensive open-source curriculum for AI agents and generative AI.
+- [adithya-s-k/AI-Engineering.academy](https://github.com/adithya-s-k/AI-Engineering.academy) - Teaches applied AI concepts such as fine-tuning, inference and quantization.
+- [lhfer/claude-howto-zh-cn](https://github.com/lhfer/claude-howto-zh-cn) - Comprehensive guide for using Claude Code, localized for Chinese users.
+- [stormzhang/ai-coding-guide](https://github.com/stormzhang/ai-coding-guide) - Chinese beginner tutorial for AI coding CLIs, with 92 articles on Claude Code and Codex.
+- [ai-infra-curriculum/ai-infra-engineer-learning](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning) - Production ML infrastructure curriculum for engineers with 2-4 years of experience.
+- [vbgate/learn-opencode](https://github.com/vbgate/learn-opencode) - Chinese hands-on course for the OpenCode coding agent, from basics to real workflows.
+- [DataTalksClub/ai-dev-tools-zoomcamp](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) - Free hands-on course on using AI developer tools to build, test, deploy and audit software.
+- [undefined-ui/second-brain-os](https://github.com/undefined-ui/second-brain-os) - Guides, resources and handbooks for AI engineers and personal knowledge bases.
+- [datawhalechina/agent-skills-with-anthropic](https://github.com/datawhalechina/agent-skills-with-anthropic) - Chinese translations and tutorials for Andrew Ng's agent skills course with Anthropic.
+- [benman1/generative_ai_with_langchain](https://github.com/benman1/generative_ai_with_langchain) - Companion code for a book on building LLM applications and agents with LangChain and LangGraph.
+- [datawhalechina/agentic-ai](https://github.com/datawhalechina/agentic-ai) - Chinese translation and study guide for Andrew Ng's Agentic AI course.
+- [hardness1020/learn-agent-architecture](https://github.com/hardness1020/learn-agent-architecture) - Learn AI agents from scratch.
+- [patchy631/time-to-first-token](https://github.com/patchy631/time-to-first-token) - A 10-week, 30-minutes-a-day roadmap for LLM inference serving and optimization.
+- [ranxi2001/zero2Agent](https://github.com/ranxi2001/zero2Agent) - An agent tutorial website for job seekers covering technical routes and interview questions.
+
+**Cookbooks**
+
+- [openai/openai-cua-sample-app](https://github.com/openai/openai-cua-sample-app) - Learn how to use CUA (our Computer Using Agent) via the API on multiple computer environments.
+- [openai/openai-cookbook](https://github.com/openai/openai-cookbook) - Examples and guides for using the OpenAI API.
+- [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) - A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
+- [steel-dev/steel-cookbook](https://github.com/steel-dev/steel-cookbook) - Examples and guides for using the Steel API.
+- [nebius/token-factory-cookbook](https://github.com/nebius/token-factory-cookbook) - Guides and examples for building apps with open models.
+- [ferro-labs/ai-gateway-cookbook](https://github.com/ferro-labs/ai-gateway-cookbook) - Runnable recipes for LangChain and LangGraph agents via AI gateway.
+- [google-gemini/cookbook](https://github.com/google-gemini/cookbook) - Google Gemini API examples and guides.
+- [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) - Google Cloud generative AI samples and notebooks.
+- [meta-llama/llama-cookbook](https://github.com/meta-llama/llama-cookbook) - Meta's recipes for inference, fine-tuning and RAG with Llama.
+- [roboflow/notebooks](https://github.com/roboflow/notebooks) - Tutorial notebooks on computer vision models from ResNet to RF-DETR, YOLO11, SAM 3 and Qwen3-VL.
+- [bragai/bRAG-langchain](https://github.com/bragai/bRAG-langchain) - Everything you need to know to build your own RAG application.
+- [microsoft/PhiCookBook](https://github.com/microsoft/PhiCookBook) - Book and cookbook for getting started with Microsoft's Phi family of small language models.
+- [bozhouDev/codex-orange-book](https://github.com/bozhouDev/codex-orange-book) - Comprehensive guide and manual for using Codex in real-world scenarios.
+- [Liquid4All/cookbook](https://github.com/Liquid4All/cookbook) - Examples and tutorials for building with Liquid AI models and the LEAP SDK.
+- [tinyfish-io/tinyfish-cookbook](https://github.com/tinyfish-io/tinyfish-cookbook) - Sample apps and recipes built with the TinyFish web agent.
+- [musicinformationretrieval/musicinformationretrieval.com](https://github.com/musicinformationretrieval/musicinformationretrieval.com) - Instructional notebooks on music information retrieval.
+- [togethercomputer/together-cookbook](https://github.com/togethercomputer/together-cookbook) - A collection of notebooks/recipes showcasing usecases of open-source models with Together AI.
+
+**Build it from scratch**
+
+- [analyticalrohit/llms-from-scratch](https://github.com/analyticalrohit/llms-from-scratch) - Build a GPT-style LLM from scratch in PyTorch.
+- [GeeeekExplorer/nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) - Minimal from-scratch reimplementation of vLLM for learning how it works.
+- [sgl-project/mini-sglang](https://github.com/sgl-project/mini-sglang) - Compact reimplementation of SGLang that demystifies modern LLM serving.
+- [skyzh/tiny-llm](https://github.com/skyzh/tiny-llm) - Build a tiny vLLM from scratch to learn LLM inference systems on Apple Silicon.
+- [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) - Implement a ChatGPT-like LLM in PyTorch from scratch, step by step.
+- [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - Train a 64M-parameter LLM from scratch in just 2h!.
+- [karpathy/nanochat](https://github.com/karpathy/nanochat) - The best ChatGPT that $100 can buy.
+- [karpathy/micrograd](https://github.com/karpathy/micrograd) - Tiny autograd engine; build backpropagation from scratch.
+- [kunjcr2/llms-from-scratch](https://github.com/kunjcr2/llms-from-scratch) - Explanations and code for everything LLM and machine learning.
+- [anchitgupt/learn_llm_code](https://github.com/anchitgupt/learn_llm_code) - Build an LLM from scratch in 15 runnable Python scripts.
+- [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) - Paper implementations with line-by-line notes.
+- [lucidrains/vit-pytorch](https://github.com/lucidrains/vit-pytorch) - Vision Transformer implementations for study.
+- [datawhalechina/happy-llm](https://github.com/datawhalechina/happy-llm) - Chinese tutorial on building large language models from scratch.
+- [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch) - Step-by-step guide to training an LLM, from downloading data to generating text.
+- [nndl/llm-beginner](https://github.com/nndl/llm-beginner) - Chinese e-book with six coding tasks from Transformer and mini-GPT to RAG and coding agents.
+- [rasbt/reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) - Step-by-step guide to implementing a reasoning LLM in PyTorch from scratch.
+- [pguso/ai-agents-from-scratch](https://github.com/pguso/ai-agents-from-scratch) - Build AI agents from scratch with local LLMs, covering function calling, memory and ReAct.
+- [datawhalechina/llms-from-scratch-cn](https://github.com/datawhalechina/llms-from-scratch-cn) - Chinese tutorial for building large language models from scratch, including GLM4, Llama3 and RWKV6.
+- [flypythoncom/python](https://github.com/flypythoncom/python) - Interactive Python challenge courses designed for AI coding agents to teach and verify.
+- [raiyanyahya/how-to-train-your-gpt](https://github.com/raiyanyahya/how-to-train-your-gpt) - Step-by-step tutorial for building a modern LLM from scratch with commented code.
+- [shareAI-lab/claw0](https://github.com/shareAI-lab/claw0) - Step-by-step sections for building an OpenClaw-style agent from scratch.
+- [MLNLP-World/LLMs-from-scratch-CN](https://github.com/MLNLP-World/LLMs-from-scratch-CN) - Chinese translation of the LLMs-from-scratch guide and repository.
+- [Windy3f3f3f3f/claude-code-from-scratch](https://github.com/Windy3f3f3f3f/claude-code-from-scratch) - Step-by-step tutorial for building a Claude Code-style coding agent from scratch.
+- [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) - Course on LLM inference: build a mini-sglang from scratch, then read the SGLang source.
+- [hahhforest/pi-textbook](https://github.com/hahhforest/pi-textbook) - Chinese hands-on textbook that builds a Pi-style agent from scratch across 15 checkpoints.
+- [itsdecodingai/building-a-coding-agent-from-scratch-course](https://github.com/itsdecodingai/building-a-coding-agent-from-scratch-course) - A free course for building a Claude Code-style coding agent from scratch.
+
+**Reinforcement learning**
+
+- [huggingface/deep-rl-class](https://github.com/huggingface/deep-rl-class) - Official Hugging Face deep reinforcement learning course.
+- [mhahsler/Introduction_to_Reinforcement_Learning](https://github.com/mhahsler/Introduction_to_Reinforcement_Learning) - University RL course with Python examples and assignments.
+- [denis-samatov/reinforcement-learning-course](https://github.com/denis-samatov/reinforcement-learning-course) - Practical RL course from MDPs through RLHF with PyTorch.
+- [vwxyzjn/cleanrl](https://github.com/vwxyzjn/cleanrl) - Clean single-file implementations of RL algorithms.
+- [DLR-RM/stable-baselines3](https://github.com/DLR-RM/stable-baselines3) - Reliable reinforcement learning baselines in PyTorch.
+
+
+- [Anthropic — Building effective agents](https://www.anthropic.com/research/building-effective-agents) - Workflows vs agents, and the patterns that actually work.
+- [Anthropic — Effective context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) - Managing what goes into the context window.
+- [OpenAI — A practical guide to building agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf) - Orchestration, guardrails and when to use agents.
+- [Lilian Weng — LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/) - The canonical survey: planning, memory, tool use.
+- [The Prompt Report](https://arxiv.org/abs/2406.06608) - Systematic survey of prompting techniques.
+- [Mooler0410/LLMsPracticalGuide](https://github.com/Mooler0410/LLMsPracticalGuide) - A curated list of practical guide resources of LLMs (LLMs Tree, Examples, Papers).
+- [datawhalechina/easy-rl](https://github.com/datawhalechina/easy-rl) - Chinese reinforcement learning tutorial covering DQN, PPO, DDPG and other algorithms.
+- [MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) - Mathematical foundations of reinforcement learning textbook and resources.
+- [yandexdataschool/Practical_RL](https://github.com/yandexdataschool/Practical_RL) - Open course and tutorial repository covering practical reinforcement learning.
+- [walkinglabs/hands-on-modern-rl](https://github.com/walkinglabs/hands-on-modern-rl) - Hands-on curriculum from basic RL to LLM alignment, RLVR and agentic systems.
+- [rlcode/reinforcement-learning](https://github.com/rlcode/reinforcement-learning) - Minimal and clean reinforcement learning examples.
+- [PacktPublishing/Deep-Reinforcement-Learning-Hands-On](https://github.com/PacktPublishing/Deep-Reinforcement-Learning-Hands-On) - Educational code repository for deep reinforcement learning.
+- [alessiodm/drl-zh](https://github.com/alessiodm/drl-zh) - Educational resource for learning deep reinforcement learning from scratch.
+- [FareedKhan-dev/all-rl-algorithms](https://github.com/FareedKhan-dev/all-rl-algorithms) - Simple implementation of various reinforcement learning algorithms.
+- [fan-ziqi/robot_lab](https://github.com/fan-ziqi/robot_lab) - A reinforcement learning extension library for robots based on IsaacLab.
+- [alxndrTL/little-book-rl](https://github.com/alxndrTL/little-book-rl) - A guide to reinforcement learning fundamentals and techniques.
+- [upb-lea/reinforcement_learning_course_materials](https://github.com/upb-lea/reinforcement_learning_course_materials) - Lecture notes and materials for a reinforcement learning course.
+
+**Research**
+
+- [masamasa59/ai-agent-papers](https://github.com/masamasa59/ai-agent-papers) - Agent papers, updated biweekly.
+- [kyegomez/awesome-multi-agent-papers](https://github.com/kyegomez/awesome-multi-agent-papers) - Best multi-agent papers.
+- [aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) - GenAI research updates and interview prep.
+- [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) - Reading group for classic CS papers.
+- [LAMDA-NeSy/Research-Starter-Kit](https://github.com/LAMDA-NeSy/Research-Starter-Kit) - Starter guide to doing AI research and writing papers (Chinese).
+- [zhaoyang97/Paper-Notes](https://github.com/zhaoyang97/Paper-Notes) - Chinese-language notes explaining thousands of AI, LLM, NLP and CV conference papers.
+- [Ojhaharsh/30u30](https://github.com/Ojhaharsh/30u30) - Summarizes 30 AI research papers in 30 days.
+- [bgavran/Category_Theory_Machine_Learning](https://github.com/bgavran/Category_Theory_Machine_Learning) - List of papers studying machine learning through category theory.
+
+**Interview prep**
+
+- [ffaisal93/ml_and_llm_learning](https://github.com/ffaisal93/ml_and_llm_learning) - ML and LLM coding interview prep with implementations and Q&A.
+- [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) - Self-study plan for coding interviews.
+- [rust-lang/rustlings](https://github.com/rust-lang/rustlings) - Learn Rust through small interactive exercises.
+- [tmgthb/Autonomous-Agents](https://github.com/tmgthb/Autonomous-Agents) - Autonomous Agents (LLMs) research papers. Updated Daily.
+- [fetchai/innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples) - 80+ production-ready AI agent examples in Python — build autonomous agents, multi-agent systems and agentic AI with uAgents, ASI:One, MCP, A.
+- [NirDiamant/Agent_Memory_Techniques](https://github.com/NirDiamant/Agent_Memory_Techniques) - Agent memory for LLMs: 30 runnable Jupyter notebooks covering conversation buffers, vector stores, knowledge graphs, episodic and semantic m.
+- [sanbuphy/learn-coding-agent](https://github.com/sanbuphy/learn-coding-agent) - Research on Coding Agents.
+- [FlorianBruniaux/claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) - The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ line.
+- [ghuntley/how-to-build-a-coding-agent](https://github.com/ghuntley/how-to-build-a-coding-agent) - A workshop that teaches you how to build your own coding agent. Similar to Roo code, Cline, Amp, Cursor, Windsurf or OpenCode.
+- [MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials](https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials) - Tutorials and projects covering multi-agent systems, memory, planning and reasoning loops.
+- [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) - How-to guides and tutorials for Claude and Claude Code.
+- [ed-donner/agents](https://github.com/ed-donner/agents) - Course code and projects for building AI agents.
+- [datawhalechina/self-llm](https://github.com/datawhalechina/self-llm) - Guide to fine-tuning and deploying open large language models on Linux.
+- [wdndev/llm_interview_note](https://github.com/wdndev/llm_interview_note) - Study notes and interview questions for large language model engineers.
+- [alirezadir/AIMLInterviews](https://github.com/alirezadir/AIMLInterviews) - Interview preparation guide for generative, agentic, multimodal and physical AI roles.
+- [luhengshiwo/LLMForEverybody](https://github.com/luhengshiwo/LLMForEverybody) - Chinese-language LLM explainers and interview preparation notes for large model job interviews.
+- [alexeygrigorev/ai-engineering-field-guide](https://github.com/alexeygrigorev/ai-engineering-field-guide) - A comprehensive guide to AI engineering interview assignments and hiring practices.
+- [WeThinkIn/AIGC-Interview-Book](https://github.com/WeThinkIn/AIGC-Interview-Book) - Interview resources for AIGC, LLM and AI agent engineering roles.
+- [amitshekhariitbhu/ai-engineering-interview-questions](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) - Cheat sheet of AI engineering interview questions and answers.
+- [youngyangyang04/TechCPP](https://github.com/youngyangyang04/TechCPP) - C++ interview preparation and learning guide tailored for the AI era.
+- [315386775/DeepLearing-Interview-Awesome-2024](https://github.com/315386775/DeepLearing-Interview-Awesome-2024) - A collection of deep learning and AI interview questions and resources.
+- [km1994/LLMs_interview_notes](https://github.com/km1994/LLMs_interview_notes) - Collection of interview questions and notes for LLM algorithm engineer positions.
+- [Exorust/TorchLeet](https://github.com/Exorust/TorchLeet) - 65 ML and AI interview problems in PyTorch notebooks, with an auto-grader and MCP tutor.
+- [boost-devs/ai-tech-interview](https://github.com/boost-devs/ai-tech-interview) - AI engineer technical interview study materials.
+- [pallavi-shekhar/ai-engineering-interview-questions-company-wise](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) - Cheat sheet for AI engineering interviews at top companies.
+- [geektutu/interview-questions](https://github.com/geektutu/interview-questions) - Machine learning, deep learning, Python, and Go interview questions.
+- [Lau-Jonathan/LLM-Agent-Interview-Guide](https://github.com/Lau-Jonathan/LLM-Agent-Interview-Guide) - A guide to preparing for large language model and agent engineering interviews.

@@ -52,6 +52,13 @@ PROMPT_VERSION = "v1"
 
 # ---------------------------------------------------------------- parse ----
 
+def read_list(path: str) -> str:
+    p = Path(path)
+    if p.is_dir():
+        return "\n".join(f.read_text(encoding="utf-8") for f in sorted(p.glob("*.md")))
+    return p.read_text(encoding="utf-8")
+
+
 def parse(text: str) -> list[dict]:
     out, section, group, tagline = [], None, "", ""
     for i, line in enumerate(text.splitlines()):
@@ -330,7 +337,7 @@ def write_csv(path, rows):
 
 def cmd_run(a):
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
-    entries = parse(Path(a.readme).read_text(encoding="utf-8"))
+    entries = parse(read_list(a.readme))
     print(f"{len(entries)} entries in {a.readme}", file=sys.stderr)
     rnd = random.Random(7)
     if a.subset:
@@ -351,7 +358,7 @@ def cmd_run(a):
     if not a.no_llm:
         cache = Cache(out / "cache.jsonl")
         am, jm = os.environ.get("AUDIT_MODEL", "auto"), os.environ.get("JUDGE_MODEL", "auto")
-        sections = sorted({e["section"] for e in parse(Path(a.readme).read_text(encoding="utf-8"))})
+        sections = sorted({e["section"] for e in parse(read_list(a.readme))})
         live = [i for i, e in enumerate(entries) if e["mech"][0] not in ("DEAD", "STALE")]
         header = ("Sections of the list:\n- " + "\n- ".join(sections) + "\n\nSection taglines and entries follow.\n\n")
         items = [{"e": entries[i], "m": entries[i]["m"]} for i in live]
@@ -454,7 +461,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run")
-    r.add_argument("--readme", default=str(ROOT / "README.md"))
+    r.add_argument("--readme", default=str(ROOT / "categories"), help="the list: a Markdown file, or a folder of them")
     r.add_argument("--out", default="audit-out")
     r.add_argument("--limit", type=int, default=0, help="audit a random sample of N entries (dry run)")
     r.add_argument("--subset", help="only entries listed in this old CSV, plus --extra-clean random others")

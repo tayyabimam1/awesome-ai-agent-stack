@@ -1,0 +1,351 @@
+## Image, Video & Creative Generation
+
+<p><a href="../README.md#contents">← All categories</a> · <a href="https://tayyabimam1.github.io/awesome-ai-agent-stack/image-video-creative-generation.html">Browse ranked by stars</a></p>
+
+*Diffusion, image and video generation tooling.*
+
+**Image generation UIs**
+
+- [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) - Stable Diffusion web UI.
+- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) - The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.
+- [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) - Focus on prompting and generating; Midjourney-style UI for SDXL.
+- [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) - Creative engine for Stable Diffusion with a pro UI.
+- [vladmandic/sdnext](https://github.com/vladmandic/sdnext) - All-in-one WebUI for AI image/video creation and processing.
+- [Mooshieblob1/MooshieUI](https://github.com/Mooshieblob1/MooshieUI) - Beginner-friendly front-end UI for ComfyUI.
+- [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) - Modular Stable Diffusion web UI focused on power tools and speed.
+- [Acly/krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion) - Krita plugin for AI image generation, inpainting and outpainting.
+- [LykosAI/StabilityMatrix](https://github.com/LykosAI/StabilityMatrix) - Cross-platform package manager and launcher for Stable Diffusion UIs.
+- [MochiDiffusion/MochiDiffusion](https://github.com/MochiDiffusion/MochiDiffusion) - Native macOS app for running Stable Diffusion locally.
+- [carson-katri/dream-textures](https://github.com/carson-katri/dream-textures) - Stable Diffusion image and texture generation inside Blender.
+- [shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) - AI image studio for DeepSeek Harness — generate, edit, and compare images in chat, with 500+ built-in prompts, a gallery, multi-model workflows, and ComfyUI support.
+- [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) - Open-source web studio UI for generating AI images and videos across multiple models.
+- [easydiffusion/easydiffusion](https://github.com/easydiffusion/easydiffusion) - One-click browser UI for generating images from text prompts and images on your own PC.
+- [Sygil-Dev/sygil-webui](https://github.com/Sygil-Dev/sygil-webui) - Web UI for Stable Diffusion.
+- [wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield) - Studio for image and video generation with unified prompt and gallery.
+- [HisMax/RedInk](https://github.com/HisMax/RedInk) - Generates Xiaohongshu image-and-text posts from a single sentence using Nano Banana Pro.
+- [palxiao/poster-design](https://github.com/palxiao/poster-design) - Online image designer and AI poster generator for various creative scenarios.
+- [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) - Modular Stable Diffusion web UI focused on power tools, performance and extensibility.
+- [CookSleep/gpt_image_playground](https://github.com/CookSleep/gpt_image_playground) - Image generation and editing tool supporting GPT Image, Gemini, and Grok.
+- [SegFault42/HeliosGen](https://github.com/SegFault42/HeliosGen) - A self-hosted desktop application for generative AI tasks.
+- [Physton/sd-webui-prompt-all-in-one](https://github.com/Physton/sd-webui-prompt-all-in-one) - Stable Diffusion webui extension with prompt input, auto-translation, history and bookmarks.
+- [Mayandev/notion-avatar](https://github.com/Mayandev/notion-avatar) - AI-powered online tool for making notion-style avatars.
+- [paipiange/nvzhuang](https://github.com/paipiange/nvzhuang) - A platform for AI-generated fashion images and virtual try-on.
+- [lobehub/sd-webui-lobe-theme](https://github.com/lobehub/sd-webui-lobe-theme) - Modern customizable theme for the Stable Diffusion web UI with React and TypeScript.
+- [butaixianran/Stable-Diffusion-Webui-Civitai-Helper](https://github.com/butaixianran/Stable-Diffusion-Webui-Civitai-Helper) - Stable Diffusion WebUI extension for browsing and managing Civitai models.
+- [Tavris1/ComfyUI-Easy-Install](https://github.com/Tavris1/ComfyUI-Easy-Install) - One-click portable ComfyUI installer with a desktop dashboard for packages and environments.
+- [hako-mikan/sd-webui-regional-prompter](https://github.com/hako-mikan/sd-webui-regional-prompter) - Stable Diffusion WebUI extension that applies separate prompts to divided image regions.
+- [AHEKOT/ComfyUI_VNCCS](https://github.com/AHEKOT/ComfyUI_VNCCS) - Visual novel character creation tool with consistent sprite generation.
+- [YanWenKun/ComfyUI-Docker](https://github.com/YanWenKun/ComfyUI-Docker) - Dockerfile and startup scripts for running ComfyUI in a container.
+- [tigerowo/infinite-canvas](https://github.com/tigerowo/infinite-canvas) - Open-source AI creation workbench with an infinite canvas, image and video generation, and agents.
+- [morsoli/aimangastudio](https://github.com/morsoli/aimangastudio) - AI-powered manga creation tool with script writing, storyboard design, and character style control.
+- [sepandhaghighi/samila](https://github.com/sepandhaghighi/samila) - A Generative Art Generator.
+- [Woolverine94/biniou](https://github.com/Woolverine94/biniou) - Self-hosted web UI for over 30 generative AI models.
+- [boona13/image-extender](https://github.com/boona13/image-extender) - Web app that extends images in any direction using Gemini outpainting with blended seams.
+- [ShuaixinHuang/image-multiple-angles-3d-camera](https://github.com/ShuaixinHuang/image-multiple-angles-3d-camera) - A tool for generating images from any camera viewpoint via 3D interactive control.
+
+**Image models & inference**
+
+- [huggingface/diffusers](https://github.com/huggingface/diffusers) - State-of-the-art diffusion models for image, video and audio.
+- [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models) - Stability AI generative model releases.
+- [apple-aiml-research/ml-stable-diffusion](https://github.com/apple-aiml-research/ml-stable-diffusion) - Stable Diffusion with Core ML on Apple Silicon.
+- [ByteDance-Seed/Bagel](https://github.com/ByteDance-Seed/Bagel) - Open-source unified multimodal model for image generation and editing.
+- [Tencent-Hunyuan/HunyuanDiT](https://github.com/Tencent-Hunyuan/HunyuanDiT) - Multi-resolution diffusion transformer with fine language understanding.
+- [NVlabs/Sana](https://github.com/NVlabs/Sana) - Efficient high-resolution text-to-image with linear diffusion transformers.
+- [QwenLM/Qwen-Image](https://github.com/QwenLM/Qwen-Image) - Image generation foundation model with strong text rendering.
+- [stepfun-ai/Step1X-Edit](https://github.com/stepfun-ai/Step1X-Edit) - SOTA open-source instruction-based image editing model.
+- [leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) - Pure C/C++ inference for Stable Diffusion, Flux, Wan and other diffusion models.
+- [mflux-community/mflux](https://github.com/mflux-community/mflux) - Apple MLX implementations of image and video generation models.
+- [modelscope/DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio) - Engine for running and training diffusion models for image and video generation.
+- [lucidrains/denoising-diffusion-pytorch](https://github.com/lucidrains/denoising-diffusion-pytorch) - PyTorch implementation of the Denoising Diffusion Probabilistic Model.
+- [TheLastBen/fast-stable-diffusion](https://github.com/TheLastBen/fast-stable-diffusion) - Notebooks and scripts for fast Stable Diffusion and DreamBooth training.
+- [VectorSpaceLab/OmniGen](https://github.com/VectorSpaceLab/OmniGen) - Unified image generation model for multi-task image processing.
+- [VectorSpaceLab/OmniGen2](https://github.com/VectorSpaceLab/OmniGen2) - Exploration of advanced multimodal generation models.
+- [Hunyuan-PromptEnhancer/PromptEnhancer](https://github.com/Hunyuan-PromptEnhancer/PromptEnhancer) - Prompt-rewriting tool that turns prompts into clearer, structured ones for image generation.
+- [Tencent-Hunyuan/HunyuanImage-3.0](https://github.com/Tencent-Hunyuan/HunyuanImage-3.0) - Native multimodal model for image generation from Tencent Hunyuan.
+- [OpenMOSS/MOSS-Image](https://github.com/OpenMOSS/MOSS-Image) - A 5B-parameter base DiT model featuring high-quality text rendering and layout generation.
+- [Everlyn-Labs/Everlyn-1](https://github.com/Everlyn-Labs/Everlyn-1) - An open autoregressive foundational video AI model.
+- [black-forest-labs/flux2](https://github.com/black-forest-labs/flux2) - Official inference repository for FLUX.2 image generation models.
+- [crowsonkb/k-diffusion](https://github.com/crowsonkb/k-diffusion) - PyTorch implementation of Karras et al. (2022) diffusion models.
+- [QwenLM/Qwen-Image-2.1](https://github.com/QwenLM/Qwen-Image-2.1) - Open-source image generation model from the Qwen team.
+- [QwenLM/Qwen-Image-Layered](https://github.com/QwenLM/Qwen-Image-Layered) - Layered image decomposition model for inherently editable image generation.
+- [antirez/iris.c](https://github.com/antirez/iris.c) - Pure C inference for the Flux 2 image generation model.
+- [JIA-Lab-research/DreamOmni2](https://github.com/JIA-Lab-research/DreamOmni2) - Multimodal instruction-based image editing and generation model.
+- [FoundationVision/Infinity](https://github.com/FoundationVision/Infinity) - Scaling bitwise autoregressive modeling for high-resolution image synthesis.
+- [piddnad/DDColor](https://github.com/piddnad/DDColor) - Photo-realistic image colorization via dual decoders, presented at ICCV 2023.
+- [FireRedTeam/FireRed-Image-Edit](https://github.com/FireRedTeam/FireRed-Image-Edit) - Foundation model for high-fidelity image editing with instruction following.
+- [Acly/comfyui-inpaint-nodes](https://github.com/Acly/comfyui-inpaint-nodes) - ComfyUI nodes for advanced inpainting with stable diffusion.
+- [hako-mikan/sd-webui-lora-block-weight](https://github.com/hako-mikan/sd-webui-lora-block-weight) - LoRA block weighting extension for Stable Diffusion WebUI.
+- [zai-org/GLM-Image](https://github.com/zai-org/GLM-Image) - An auto-regressive model for dense-knowledge and high-fidelity image generation.
+- [JackAILab/ConsistentID](https://github.com/JackAILab/ConsistentID) - Preserves facial identity during portrait generation using multimodal fine-grained control.
+- [boogu-project/Boogu-Image](https://github.com/boogu-project/Boogu-Image) - Open-source image generation and editing model family with near-closed-source performance.
+
+**ComfyUI extensions**
+
+- [Comfy-Org/ComfyUI-Manager](https://github.com/Comfy-Org/ComfyUI-Manager) - Extension manager and workflow hub for ComfyUI.
+- [ltdrdata/ComfyUI-Impact-Pack](https://github.com/ltdrdata/ComfyUI-Impact-Pack) - Detection, detailer, and upscaling nodes for ComfyUI.
+- [Kosinkadink/ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) - Video workflow nodes: loading, combining, and exporting.
+- [Kosinkadink/ComfyUI-AnimateDiff-Evolved](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved) - AnimateDiff video generation nodes for ComfyUI.
+- [Fannovel16/comfyui_controlnet_aux](https://github.com/Fannovel16/comfyui_controlnet_aux) - ControlNet auxiliary preprocessors for ComfyUI.
+- [Kosinkadink/ComfyUI-Advanced-ControlNet](https://github.com/Kosinkadink/ComfyUI-Advanced-ControlNet) - ControlNet scheduling and masking nodes for ComfyUI.
+- [kijai/ComfyUI-KJNodes](https://github.com/kijai/ComfyUI-KJNodes) - Handy utility and experimental nodes for ComfyUI.
+- [kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper) - Run WanVideo generation models inside ComfyUI.
+- [rgthree/rgthree-comfy](https://github.com/rgthree/rgthree-comfy) - ComfyUI usability upgrades and workflow nodes.
+- [pythongosssss/ComfyUI-Custom-Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts) - UI enhancements and experiments for ComfyUI.
+- [yolain/ComfyUI-Easy-Use](https://github.com/yolain/ComfyUI-Easy-Use) - Simplified nodes and presets making ComfyUI easier to use.
+- [1038lab/ComfyUI-RMBG](https://github.com/1038lab/ComfyUI-RMBG) - ComfyUI nodes for AI background removal and segmentation.
+- [Gourieff/ComfyUI-ReActor](https://github.com/Gourieff/ComfyUI-ReActor) - Fast face-swap extension node for ComfyUI.
+- [ssitu/ComfyUI_UltimateSDUpscale](https://github.com/ssitu/ComfyUI_UltimateSDUpscale) - Ultimate SD upscale tiling nodes for ComfyUI.
+- [MrForExample/ComfyUI-3D-Pack](https://github.com/MrForExample/ComfyUI-3D-Pack) - Process 3D meshes and textures inside ComfyUI.
+- [city96/ComfyUI-GGUF](https://github.com/city96/ComfyUI-GGUF) - Run quantized GGUF diffusion models natively inside ComfyUI.
+- [ATH-MaaS/ComfyUI-Copilot](https://github.com/ATH-MaaS/ComfyUI-Copilot) - AI-powered ComfyUI assistant for workflow automation and guidance.
+- [SaladTechnologies/comfyui-api](https://github.com/SaladTechnologies/comfyui-api) - Horizontally scalable ComfyUI API server with async outputs.
+- [Lightricks/ComfyUI-LTXVideo](https://github.com/Lightricks/ComfyUI-LTXVideo) - ComfyUI nodes for LTX-Video text and image to video generation.
+- [nunchux-ai/ComfyUI-nunchaku](https://github.com/nunchux-ai/ComfyUI-nunchaku) - ComfyUI plugin for fast 4-bit quantized diffusion models via Nunchaku.
+- [numz/ComfyUI-SeedVR2_VideoUpscaler](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler) - ComfyUI nodes for SeedVR2 diffusion-based video and image upscaling.
+- [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates) - Official ComfyUI template workflows.
+- [comfyanonymous/ComfyUI_examples](https://github.com/comfyanonymous/ComfyUI_examples) - Examples of ComfyUI workflows.
+- [chflame163/ComfyUI_LayerStyle](https://github.com/chflame163/ComfyUI_LayerStyle) - ComfyUI nodes that composite layers and masks for Photoshop-like effects.
+- [hero8152/Infinite-Canvas](https://github.com/hero8152/Infinite-Canvas) - A canvas supporting ComfyUI, API calls, and ModelScope calls.
+- [AIMixer/ComfyUI_MiniMaxH3_Director](https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director) - Multi-segment director extension for MiniMax H3 in ComfyUI.
+- [pydn/ComfyUI-to-Python-Extension](https://github.com/pydn/ComfyUI-to-Python-Extension) - Extension that translates ComfyUI workflows into executable Python code.
+- [kijai/ComfyUI-SUPIR](https://github.com/kijai/ComfyUI-SUPIR) - SUPIR upscaling wrapper for ComfyUI.
+- [WhatDreamsCost/WhatDreamsCost-ComfyUI](https://github.com/WhatDreamsCost/WhatDreamsCost-ComfyUI) - Custom nodes and workflows for ComfyUI.
+- [WASasquatch/was-node-suite-comfyui](https://github.com/WASasquatch/was-node-suite-comfyui) - Extensive suite of nodes for ComfyUI, covering image processing, logic, and files.
+- [MixLabPro/comfyui-mixlab-nodes](https://github.com/MixLabPro/comfyui-mixlab-nodes) - ComfyUI nodes for workflow-to-app, screen sharing, GPT, 3D, speech recognition and TTS.
+- [NimaNzrii/comfyui-photoshop](https://github.com/NimaNzrii/comfyui-photoshop) - Photoshop plugin that runs ComfyUI image generation inside Photoshop.
+- [kijai/ComfyUI-FramePackWrapper](https://github.com/kijai/ComfyUI-FramePackWrapper) - ComfyUI wrapper for the FramePack video generation model.
+- [huangserva/ComfyUI_MiniMaxH3_Director](https://github.com/huangserva/ComfyUI_MiniMaxH3_Director) - ComfyUI workflow for the MiniMax H3 video generation model.
+- [AlekPet/ComfyUI_Custom_Nodes_AlekPet](https://github.com/AlekPet/ComfyUI_Custom_Nodes_AlekPet) - Custom ComfyUI nodes for painting, pose detection, translation and speech.
+- [zhulu111/ComfyUI_Bxb](https://github.com/zhulu111/ComfyUI_Bxb) - Convert ComfyUI workflows into mini-programs with one click.
+- [jtydhr88/ComfyUI-qwenmultiangle](https://github.com/jtydhr88/ComfyUI-qwenmultiangle) - A custom node for 3D camera angle control in ComfyUI.
+- [T8mars/comfyui-minimax-h3-audio-T8](https://github.com/T8mars/comfyui-minimax-h3-audio-T8) - A ComfyUI extension for MiniMax H3 audio generation.
+- [florestefano1975/comfyui-portrait-master](https://github.com/florestefano1975/comfyui-portrait-master) - Generates portrait prompts for AI image creation within ComfyUI.
+- [chengzeyi/Comfy-WaveSpeed](https://github.com/chengzeyi/Comfy-WaveSpeed) - Inference optimization solution for ComfyUI image generation workflows.
+- [lquesada/ComfyUI-Inpaint-CropAndStitch](https://github.com/lquesada/ComfyUI-Inpaint-CropAndStitch) - ComfyUI nodes for cropping and stitching to accelerate the inpainting process.
+- [smthemex/ComfyUI_Sonic](https://github.com/smthemex/ComfyUI_Sonic) - ComfyUI extension for audio-driven portrait animation.
+- [TTPlanetPig/Comfyui_TTP_Toolset](https://github.com/TTPlanetPig/Comfyui_TTP_Toolset) - Image tiling and modification tools for advanced control in ComfyUI.
+
+**Video generation**
+
+- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - World's first open-source, agentic video production system. 12 production pipelines, 100+ tools.
+- [showlab/Awesome-Video-Diffusion](https://github.com/showlab/Awesome-Video-Diffusion) - A curated list of recent diffusion models for video generation, editing, and various other applications.
+- [hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora) - Open video generation.
+- [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1) - Alibaba's open text/image-to-video generation and video-editing model suite.
+- [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) - Open and advanced large-scale video generative models from Alibaba.
+- [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) - Lightricks' open real-time text-to-video generation model.
+- [mikehalleen/the-halleen-machine](https://github.com/mikehalleen/the-halleen-machine) - Agentic system managing AI video projects via ComfyUI.
+- [genmoai/mochi](https://github.com/genmoai/mochi) - Open-source text-to-video generation models by Genmo.
+- [Tencent-Hunyuan/HunyuanVideo-1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) - Lightweight open video generation model.
+- [Tencent-Hunyuan/HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) - Large-scale open video generation model framework.
+- [SkyworkAI/SkyReels-V2](https://github.com/SkyworkAI/SkyReels-V2) - Infinite-length AI film generation model.
+- [aigc-apps/VideoX-Fun](https://github.com/aigc-apps/VideoX-Fun) - Flexible video generation at any resolution, from text or images.
+- [PKU-YuanGroup/Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan) - Open-source effort to reproduce Sora-class text-to-video.
+- [vita-epfl/Stable-Video-Infinity](https://github.com/vita-epfl/Stable-Video-Infinity) - Infinite-length video generation with error recycling.
+- [thu-ml/TurboDiffusion](https://github.com/thu-ml/TurboDiffusion) - 100-200x faster video diffusion inference.
+- [LudwigKienle/ai-video-production-editor](https://github.com/LudwigKienle/ai-video-production-editor) - Open-source AI video production editor with node pipelines.
+- [LinHao-city/StoryMind](https://github.com/LinHao-city/StoryMind) - LLM storyboard director that plans shots then generates AI films.
+- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - Generates short videos from a topic with an automated LLM workflow.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - HTML-to-video rendering framework built for agents.
+- [meituan-longcat/LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) - Meituan's open video generation model.
+- [edenfunf/reelmimic](https://github.com/edenfunf/reelmimic) - Agent crew that recreates the style of a video you show it.
+- [JayWebtech/autoshorts](https://github.com/JayWebtech/autoshorts) - Local desktop app that turns long recordings into vertical short clips.
+- [browser-use/video-use](https://github.com/browser-use/video-use) - Edit videos with coding agents.
+- [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) - Automated short-video engine using ComfyUI image generation and text-to-speech.
+- [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) - Self-hosted AI tool for making short dramas and motion comics, from script and storyboard to video.
+- [waooAI/waoowaoo](https://github.com/waooAI/waoowaoo) - AI agent platform for controllable film and video production, including storyboards.
+- [HKUDS/ViMax](https://github.com/HKUDS/ViMax) - Agentic video generation that combines director, screenwriter, producer and video generator roles.
+- [linyqh/NarratoAI](https://github.com/linyqh/NarratoAI) - Uses large AI models to narrate and edit videos in one click.
+- [chatfire-AI/huobao-drama](https://github.com/chatfire-AI/huobao-drama) - AI-powered platform for generating short videos from scripts automatically.
+- [Lightricks/LTX-2](https://github.com/Lightricks/LTX-2) - Official Python inference and LoRA training package for the LTX-2 audio-video generation model.
+- [nexu-io/openmotion](https://github.com/nexu-io/openmotion) - Open-source agentic video studio turning reference videos into editable motion graphics.
+- [Emily2040/seedance-2.0](https://github.com/Emily2040/seedance-2.0) - Comprehensive production pipeline for quad-modal AI filmmaking.
+- [dramaclaw/dramaclaw](https://github.com/dramaclaw/dramaclaw) - General-purpose AIGC video engine that turns scripts into finished films, ads and product videos.
+- [yi1108/printfilm](https://github.com/yi1108/printfilm) - AI short-video marketing and short-drama creation platform.
+- [Forget-C/Jellyfish](https://github.com/Forget-C/Jellyfish) - End-to-end workspace that turns scripts into AI-generated short dramas with video export.
+- [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) - Self-hosted AI video workspace that turns novels and scripts into storyboards and videos.
+- [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) - Automated tool for creating stickman-style videos from scripts.
+- [YILS-LIN/short-video-factory](https://github.com/YILS-LIN/short-video-factory) - Beautiful desktop tool for AI batch short-video generation and automated marketing clipping.
+- [AILab-CVC/VideoCrafter](https://github.com/AILab-CVC/VideoCrafter) - Video diffusion models for high-quality text-to-video generation.
+- [MemeCalculate/moyin-creator](https://github.com/MemeCalculate/moyin-creator) - AI-powered film production tool supporting end-to-end video creation.
+- [hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo) - Unified inference and post-training framework for accelerated video generation.
+- [nateraw/stable-diffusion-videos](https://github.com/nateraw/stable-diffusion-videos) - Create videos with Stable Diffusion by exploring the latent space and morphing prompts.
+- [Robbyant/lingbot-world](https://github.com/Robbyant/lingbot-world) - Open-source world models with image-to-video generation.
+- [SandAI-org/MAGI-1](https://github.com/SandAI-org/MAGI-1) - Autoregressive video generation model designed for large-scale generation.
+- [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) - Runs the MiniMax H3 video model on consumer hardware with as little as 8 GB of VRAM.
+- [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) - A starter kit for animating hand-painted cartoons with Claude using p5.js.
+- [MeiGen-AI/MultiTalk](https://github.com/MeiGen-AI/MultiTalk) - Audio-driven model for generating multi-person conversational videos.
+- [SkyworkAI/Matrix-Game](https://github.com/SkyworkAI/Matrix-Game) - Streaming neural rendering for interactive playable games and world models.
+- [fogsightai/fogsight](https://github.com/fogsightai/fogsight) - AI agent and animation engine that turns prompts into animations using LLMs.
+- [glanderness/BeefTV](https://github.com/glanderness/BeefTV) - Video creation workspace with an infinite canvas where an agent helps connect ideas and assets.
+- [xuanyustudio/LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) - Open-source local tool that turns stories into storyboards and short drama videos.
+- [shuyu-labs/BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director) - An industrial-grade AI director platform to generate short videos and dramas from scripts.
+- [test-time-training/ttt-video-dit](https://github.com/test-time-training/ttt-video-dit) - PyTorch implementation for one-minute video generation using test-time training.
+- [showlab/Paper2Video](https://github.com/showlab/Paper2Video) - Generates videos automatically from scientific papers.
+- [fal-ai-community/video-starter-kit](https://github.com/fal-ai-community/video-starter-kit) - Starter kit to enable AI models for video production in the browser.
+- [D3voz/openjutsu](https://github.com/D3voz/openjutsu) - One-click character swap for videos built on ComfyUI and MiniMax H3.
+- [showlab/Code2Video](https://github.com/showlab/Code2Video) - Generates educational videos by writing code with a multi-agent framework.
+- [trykimu/videoeditor](https://github.com/trykimu/videoeditor) - AI-assisted video editing application with creative tools.
+- [Lightricks/LTX-Desktop](https://github.com/Lightricks/LTX-Desktop) - Open-source desktop app for generating videos with LTX models.
+- [PKU-YuanGroup/Helios](https://github.com/PKU-YuanGroup/Helios) - Real-time long video generation model.
+- [jd-opensource/JoyAI-Video-Edit](https://github.com/jd-opensource/JoyAI-Video-Edit) - Real-Time Open-Ended Video Editing with Autoregressive Diffusion.
+- [xhongc/ai_story](https://github.com/xhongc/ai_story) - Automated generation tool for AI videos and short dramas.
+- [Pika-Labs/Pika-H3-Flex](https://github.com/Pika-Labs/Pika-H3-Flex) - Inference code for video and audio generation models.
+- [LingyiChen-AI/AIComicBuilder](https://github.com/LingyiChen-AI/AIComicBuilder) - AI-powered animated comic generator from scripts to videos.
+- [Vchitect/Latte](https://github.com/Vchitect/Latte) - Latent Diffusion Transformer for video generation.
+- [HITsz-TMG/VideoClaw](https://github.com/HITsz-TMG/VideoClaw) - AI fully automated video generation tool that turns ideas into films.
+- [KlingAIResearch/ReCamMaster](https://github.com/KlingAIResearch/ReCamMaster) - Camera-controlled generative rendering from a single video.
+- [Stonewuu/ai-fusion-video](https://github.com/Stonewuu/ai-fusion-video) - Agent-based platform for creating AI short dramas and videos, built on Java and AgentScope.
+- [LingGuoAI/LingGuo-Drama](https://github.com/LingGuoAI/LingGuo-Drama) - Platform that generates mini-dramas and motion comics using AI.
+- [Tencent-Hunyuan/HunyuanWorld-Voyager](https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager) - An interactive RGBD video generation model for 3D reconstruction.
+- [sirioberati/Genjustsu-Open-Source-Workflow](https://github.com/sirioberati/Genjustsu-Open-Source-Workflow) - Open-source AI video replacement workflow combining depth maps, segmentation and audio processing.
+- [tin2tin/Pallaidium](https://github.com/tin2tin/Pallaidium) - Blender add-on for generating video, images, audio and speech inside the Video Editor.
+- [alibaba/lumenx](https://github.com/alibaba/lumenx) - AI short-drama production platform that turns novel text into video, from script to storyboard.
+- [shijue-aid/aid-studio](https://github.com/shijue-aid/aid-studio) - Open-source platform for creating AI anime, short dramas, movies, and comics.
+- [nvidia-cosmos/cosmos-predict2.5](https://github.com/nvidia-cosmos/cosmos-predict2.5) - World foundation model specialized for simulating and predicting future states as video.
+- [PKU-YuanGroup/MagicTime](https://github.com/PKU-YuanGroup/MagicTime) - Time-lapse video generation model for metamorphic simulation.
+- [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge) - AI tool that generates e-commerce short videos.
+- [Francis-Rings/StableAvatar](https://github.com/Francis-Rings/StableAvatar) - StableAvatar: End-to-end video diffusion transformer for infinite-length audio-driven avatar videos.
+- [Soul-AILab/SoulX-LiveAct](https://github.com/Soul-AILab/SoulX-LiveAct) - Inference code for real-time human animation with Neighbor Forcing and ConvKV Memory.
+- [jianjieyiban/JJYB_AI_VideoAutoCut](https://github.com/jianjieyiban/JJYB_AI_VideoAutoCut) - AI video auto-editing tool with offline TTS, narration, and dubbing.
+- [crisng95/flowkit](https://github.com/crisng95/flowkit) - AI agent can create video content better than you.
+- [zcbacxc/movie-narrator](https://github.com/zcbacxc/movie-narrator) - Generates narrated movie recap videos from a single text prompt.
+- [OpenMOSS/MOVA](https://github.com/OpenMOSS/MOVA) - Foundation model that generates synchronized video and audio from prompts.
+- [Anil-matcha/open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) - Local-first AI video recasting with draft review and source-audio restoration.
+- [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman) - AI film studio for rendering images and videos with sound.
+- [nexu-io/motion-anything](https://github.com/nexu-io/motion-anything) - An open-source, chat-driven engine for generating motion graphics and animations.
+- [jipraks/yt-short-clipper](https://github.com/jipraks/yt-short-clipper) - Converts long YouTube videos into short-form clips with AI highlight detection.
+- [nv-tlabs/ardy](https://github.com/nv-tlabs/ardy) - Research code for interactive human motion generation using autoregressive diffusion models.
+- [NVlabs/motionbricks](https://github.com/NVlabs/motionbricks) - Official implementation of a modular latent generative model for scalable real-time motion generation.
+- [0xsline/StoryGen-Atelier](https://github.com/0xsline/StoryGen-Atelier) - AI-assisted storyboard and video generation tool.
+- [VisoMasterFusion/VisoMaster-Fusion](https://github.com/VisoMasterFusion/VisoMaster-Fusion) - Video face swapping and editing software using computer vision.
+- [GVCLab/CutClaw](https://github.com/GVCLab/CutClaw) - Agentic video editing system that synchronizes cuts to music for hours-long content.
+
+**Avatars & lip-sync**
+
+- [KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait) - Animate portraits into talking videos from a single photo.
+- [antgroup/echomimic](https://github.com/antgroup/echomimic) - Lifelike audio-driven portrait animation with editable landmarks.
+- [jixiaozhong/Sonic](https://github.com/jixiaozhong/Sonic) - Audio-driven portrait animation with global audio perception.
+- [antgroup/echomimic_v3](https://github.com/antgroup/echomimic_v3) - Unified multi-modal human animation model with 1.3B parameters.
+- [met4citizen/TalkingHead](https://github.com/met4citizen/TalkingHead) - JavaScript 3D talking heads with real-time lip-sync.
+- [chanjing-ai/Chanjing-Avatar](https://github.com/chanjing-ai/Chanjing-Avatar) - Open-source audio-driven 720p talking-avatar generation on Wan2.1.
+- [AISHIWEILAI/syncanimation](https://github.com/AISHIWEILAI/syncanimation) - Real-time end-to-end audio-driven human animation framework.
+- [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) - Open-source offline toolkit for AI avatars and digital human cloning.
+- [lipku/LiveTalking](https://github.com/lipku/LiveTalking) - Real-time interactive streaming digital human with lip-synced talking avatars.
+- [modstart-lib/aigcpanel](https://github.com/modstart-lib/aigcpanel) - One-stop AI digital human system for avatar video synthesis, voice generation, and voice cloning.
+- [DanielSWolf/rhubarb-lip-sync](https://github.com/DanielSWolf/rhubarb-lip-sync) - Command-line tool that generates 2D mouth animation from voice recordings.
+- [aigc3d/LHM](https://github.com/aigc3d/LHM) - Large animatable human reconstruction model from a single image.
+- [Fantasy-AMAP/fantasy-talking](https://github.com/Fantasy-AMAP/fantasy-talking) - Realistic talking portrait generation via coherent motion synthesis.
+- [GML-MMGroup/GMTalker](https://github.com/GML-MMGroup/GMTalker) - 3D digital human system with speech recognition, synthesis, NLU, and lip animation.
+- [aigc3d/LAM](https://github.com/aigc3d/LAM) - Large Avatar Model for one-shot animatable Gaussian head avatars.
+
+**Image editing, upscaling & restoration**
+
+- [upscayl/upscayl](https://github.com/upscayl/upscayl) - Free open-source AI image upscaler for desktop.
+- [chaiNNer-org/chaiNNer](https://github.com/chaiNNer-org/chaiNNer) - Node-based image processing GUI for chaining upscaling tasks.
+- [k4yt3x/video2x](https://github.com/k4yt3x/video2x) - ML-based video super-resolution and frame interpolation.
+- [riponcm/nextgenUp](https://github.com/riponcm/nextgenUp) - Free local AI image and video upscaler.
+- [Noah-1919/Fottly](https://github.com/Noah-1919/Fottly) - Self-hosted AI image transformation and background removal service.
+- [danielgatis/rembg](https://github.com/danielgatis/rembg) - Remove image backgrounds with AI, via CLI or library.
+- [ZhengPeng7/BiRefNet](https://github.com/ZhengPeng7/BiRefNet) - High-resolution dichotomous image segmentation for matting.
+- [Akascape/Rembg-Fuse](https://github.com/Akascape/Rembg-Fuse) - Free open-source AI background removal plugin for DaVinci Resolve.
+- [pq-yang/MatAnyone](https://github.com/pq-yang/MatAnyone) - Stable video matting with consistent memory propagation.
+- [rizavelioglu/tryoffdiff](https://github.com/rizavelioglu/tryoffdiff) - Virtual try-off: reconstruct garments from photos.
+- [tryonlabs/opentryon](https://github.com/tryonlabs/opentryon) - Open APIs and models for virtual try-on fashion apps.
+- [nxnai/Voost](https://github.com/nxnai/Voost) - Unified diffusion transformer for virtual try-on and try-off.
+- [facefusion/facefusion](https://github.com/facefusion/facefusion) - Industry-leading face swap and manipulation platform.
+- [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) - Real-time face swap for live video from a single image.
+- [Nutlope/logocreator](https://github.com/Nutlope/logocreator) - Free open-source AI logo generator powered by Flux.
+- [Zeyi-Lin/HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) - Lightweight AI ID photo maker.
+- [omnichar/OmniChar](https://github.com/omnichar/OmniChar) - AI character studio for consistent multi-model identity and LoRA training.
+- [zyddnys/manga-image-translator](https://github.com/zyddnys/manga-image-translator) - OCR plus translation pipeline that rewrites text inside images and manga.
+- [AaronFeng753/Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) - Upscales video, images and GIFs and interpolates video frames using Waifu2x, Real-ESRGAN and RIFE.
+- [EutropicAI/Final2x](https://github.com/EutropicAI/Final2x) - Cross-platform image super-resolution desktop tool.
+- [sczhou/ProPainter](https://github.com/sczhou/ProPainter) - Framework for video inpainting and watermark removal using propagation and transformers.
+- [yisol/IDM-VTON](https://github.com/yisol/IDM-VTON) - Improving diffusion models for authentic virtual try-on in the wild.
+- [Bing-su/adetailer](https://github.com/Bing-su/adetailer) - Stable Diffusion WebUI extension that detects, masks and inpaints regions using a detection model.
+- [SystemErrorWang/White-box-Cartoonization](https://github.com/SystemErrorWang/White-box-Cartoonization) - TensorFlow implementation of white-box cartoonization for image-to-image style transfer.
+- [apple-aiml-research/ml-mgie](https://github.com/apple-aiml-research/ml-mgie) - MLLM-guided image editing model from Apple AI/ML research.
+- [robbyant-research/MagicQuill](https://github.com/robbyant-research/MagicQuill) - Intelligent interactive image editing system powered by multimodal language models.
+- [Djdefrag/QualityScaler](https://github.com/Djdefrag/QualityScaler) - Windows app that upscales images and video with AI on AMD, Intel and NVIDIA GPUs.
+- [theamusing/perfectPixel](https://github.com/theamusing/perfectPixel) - Refine and quantize messy AI pixel art into clean, perfect pixels.
+- [Mukosame/Anime2Sketch](https://github.com/Mukosame/Anime2Sketch) - Sketch extractor that turns anime and illustration images into line drawings.
+- [D-Ogi/WatermarkRemover-AI](https://github.com/D-Ogi/WatermarkRemover-AI) - AI-powered tool for removing watermarks from images and videos.
+- [n00mkrad/flowframes](https://github.com/n00mkrad/flowframes) - Windows GUI for video interpolation using AI models.
+- [OpenImagingLab/FlashVSR](https://github.com/OpenImagingLab/FlashVSR) - A real-time diffusion-based streaming video super-resolution framework.
+- [pangxiaobin/image-matting](https://github.com/pangxiaobin/image-matting) - AI image matting, format conversion, compression, and ID photo generation tool.
+- [sakalond/StableGen](https://github.com/sakalond/StableGen) - Blender plugin that generates 3D textures using generative AI like Stable Diffusion.
+- [yossdotpro/removerized](https://github.com/yossdotpro/removerized) - Browser-based AI image toolkit for background removal and upscaling that runs offline.
+- [JingyunLiang/VRT](https://github.com/JingyunLiang/VRT) - Video Restoration Transformer for super-resolution, deblurring and denoising.
+- [scraed/LanPaint](https://github.com/scraed/LanPaint) - Training-free inpainting for Stable Diffusion models with ComfyUI support.
+- [zsyOAOA/InvSR](https://github.com/zsyOAOA/InvSR) - Arbitrary-steps Image Super-resolution via Diffusion Inversion.
+- [zsyOAOA/ResShift](https://github.com/zsyOAOA/ResShift) - Efficient diffusion model for image super-resolution through residual shifting.
+- [withoutbg/withoutbg-python](https://github.com/withoutbg/withoutbg-python) - Python SDK for local and cloud background removal.
+- [wladradchenko/wunjo.wladradchenko.ru](https://github.com/wladradchenko/wunjo.wladradchenko.ru) - An open-source tool for face swapping, lip syncing, and video generation.
+- [okooo5km/HiPixel](https://github.com/okooo5km/HiPixel) - macOS app for AI image super-resolution and upscaling.
+- [open-mmlab/PowerPaint](https://github.com/open-mmlab/PowerPaint) - A versatile image inpainting model for object removal, insertion, and outpainting.
+- [fallenshock/FlowEdit](https://github.com/fallenshock/FlowEdit) - Implementation of inversion-free text-based image editing using pre-trained flow models.
+
+**Training & fine-tuning**
+
+- [Nerogar/OneTrainer](https://github.com/Nerogar/OneTrainer) - GUI and CLI toolkit for training and fine-tuning diffusion models including LoRA.
+- [kohya-ss/sd-scripts](https://github.com/kohya-ss/sd-scripts) - Training scripts for DreamBooth, LoRA, and diffusion fine-tuning.
+- [bmaltais/kohya_ss](https://github.com/bmaltais/kohya_ss) - GUI for Kohya training scripts: DreamBooth, LoRA, and fine-tuning.
+- [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) - Toolkit for fine-tuning diffusion models: LoRA and DreamBooth.
+- [cocktailpeanut/fluxgym](https://github.com/cocktailpeanut/fluxgym) - Dead-simple FLUX LoRA training UI with low VRAM support.
+- [UNfukashigi/SDXL-LoRA-Factory](https://github.com/UNfukashigi/SDXL-LoRA-Factory) - GUI tool making SDXL LoRA training easy and intuitive.
+- [bghira/SimpleTuner](https://github.com/bghira/SimpleTuner) - Fine-tuning toolkit for image, video and audio diffusion models.
+- [Akegarasu/lora-scripts](https://github.com/Akegarasu/lora-scripts) - LoRA and Dreambooth training scripts and GUI for diffusion models, built on kohya-ss's trainer.
+- [KohakuBlueleaf/LyCORIS](https://github.com/KohakuBlueleaf/LyCORIS) - LoRA-style rank adaptation methods for fine-tuning Stable Diffusion.
+- [tdrussell/diffusion-pipe](https://github.com/tdrussell/diffusion-pipe) - Pipeline-parallel training script for diffusion models.
+- [adobe-research/custom-diffusion](https://github.com/adobe-research/custom-diffusion) - Custom Diffusion for multi-concept customization of text-to-image models.
+- [worldbench/DiffusionOPSD](https://github.com/worldbench/DiffusionOPSD) - On-policy self-distillation technique for diffusion models.
+
+**Audio & music generation**
+
+- [Stability-AI/stable-audio-tools](https://github.com/Stability-AI/stable-audio-tools) - Conditional audio and music generation models.
+- [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) - Frontier open music generation with lyrics and song structure.
+- [SonyResearch/Woosh](https://github.com/SonyResearch/Woosh) - Sony's foundation model for sound effect generation.
+- [magenta/magenta-realtime](https://github.com/magenta/magenta-realtime) - Open-weights live music generation model.
+- [xiaomi-research/controlfoley](https://github.com/xiaomi-research/controlfoley) - Controllable video-to-audio generation model.
+- [ace-step/ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) - Local music generation model supporting Mac, AMD, Intel and CUDA devices.
+- [ace-step/ACE-Step](https://github.com/ace-step/ACE-Step) - Music generation foundation model for creating audio from text prompts.
+- [HeartMuLa/heartlib](https://github.com/HeartMuLa/heartlib) - Open-source music generation model and library from HeartMuLa.
+- [timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio) - Local AI song generator with an editable score.
+- [magenta/magenta-js](https://github.com/magenta/magenta-js) - Magenta.js: Music and Art Generation with Machine Learning in the browser.
+- [ardha27/AI-Song-Cover-RVC](https://github.com/ardha27/AI-Song-Cover-RVC) - A toolkit for creating AI song covers using RVC models.
+
+**3D generation**
+
+- [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) - Structured 3D latents for scalable and versatile 3D generation.
+- [Tencent-Hunyuan/HunyuanWorld-1.0](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0) - Generate explorable 3D worlds from text or images.
+- [HKUDS/Paper2Slides](https://github.com/HKUDS/Paper2Slides) - "Paper2Slides: From Paper to Presentation in One Click".
+- [hypit-ai/hypit](https://github.com/hypit-ai/hypit) - Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one.
+- [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) - Toolbox of film styles made in code for Claude Code: 59 ready-to-use cinematic looks.
+- [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion) - Commercial-grade launch films by your coding agent, with music and point-at-frame edits.
+- [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) - Open-source infinite canvas for AI creative work: image and video generation, agent assistant, canvas orchestration and prompt library.
+- [palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro) - macOS video editor built for AI.
+- [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) - Model for 3D generation using native, compact structured latents.
+- [arcsin1/oh-my-ppt](https://github.com/arcsin1/oh-my-ppt) - Describe what you need and let the AI build clean, beautiful HTML slides for you. Local-first.
+- [sarpstar/cinecode](https://github.com/sarpstar/cinecode) - Films made with code: an AI coding agent writes and renders short films, YouTube videos, ads and explainers.
+- [shinyobjectz/raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make — videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU.
+- [openfilm/openfilm](https://github.com/openfilm/openfilm) - The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes.
+- [sebastianstarke/AI4Animation](https://github.com/sebastianstarke/AI4Animation) - Bringing characters to life with computer brains in Unity.
+- [lightningpixel/modly](https://github.com/lightningpixel/modly) - Desktop app that generates 3D models from images or prompts with local AI on your GPU.
+- [DLR-RM/BlenderProc](https://github.com/DLR-RM/BlenderProc) - Procedural Blender pipeline for generating photorealistic training images.
+- [nv-tlabs/lyra](https://github.com/nv-tlabs/lyra) - Open generative 3D world models.
+- [Tencent-Hunyuan/HY-World-2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0) - Multi-modal world model for 3D world reconstruction, generation, and simulation.
+- [huangserva/3DCellForge](https://github.com/huangserva/3DCellForge) - AI-powered interactive 3D model generation, inspection, and presentation studio.
+- [wgsxm/PartCrafter](https://github.com/wgsxm/PartCrafter) - Structured 3D mesh generation using compositional latent diffusion transformers.
+- [ZiYang-xie/WorldGen](https://github.com/ZiYang-xie/WorldGen) - Generate Any 3D Scene in Seconds.
+- [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) - 3D modeling library in Python designed for LLM-driven procedural generation.
+- [AvaLovelace1/BrickGPT](https://github.com/AvaLovelace1/BrickGPT) - Official code for generating physically stable toy brick models from text prompts.
+- [luciddreamer-cvlab/LucidDreamer](https://github.com/luciddreamer-cvlab/LucidDreamer) - Domain-free 3D Gaussian Splatting scene generation from the LucidDreamer paper.
+- [Tencent-Hunyuan/Hunyuan3D-WorldClaw](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw) - Agentic pipeline for generating large 3D open worlds.
+- [Roblox/cube](https://github.com/Roblox/cube) - Foundation model for generating 3D shapes and assets from text.
+- [fastgs/FastGS](https://github.com/fastgs/FastGS) - Accelerated 3D Gaussian Splatting training achieving 100-second training times.
+- [Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) - An open-source image-to-3D pipeline for game assets.
+- [deepopen-com/deepopen-3d-webs](https://github.com/deepopen-com/deepopen-3d-webs) - Image-driven 3D scene generation with Gaussian splatting and camera trajectory control.
+- [mutonby/openshorts](https://github.com/mutonby/openshorts) - Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing.
+- [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) - Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents.
+- [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) - Fast Rust programmatic video framework built for AI-agent iteration, with an agent skill, real-time preview and 30x Remotion rendering.
+- [xiangechen/chili3d](https://github.com/xiangechen/chili3d) - Browser-based 3D CAD for AI-assisted parametric and direct modeling.

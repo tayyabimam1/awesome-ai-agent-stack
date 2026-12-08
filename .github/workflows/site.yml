@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - README.md
+      - categories/**
       - scripts/build_site.py
       - site-data/stars.json
       - web/**

@@ -12,7 +12,7 @@ import {
 export function Home() {
   const data = useData();
   useEffect(() => {
-    if (data) document.title = `Awesome AI Agent Stack: ${Math.floor(data.total / 1000).toLocaleString()},000+ open-source AI agent tools, ranked by stars`;
+    if (data) document.title = `Awesome AI Agent Stack: ${Math.floor(data.total / 1000).toLocaleString()},000+ open-source AI agent tools`;
   }, [data]);
   if (!data) return <div className="px-8 py-16 text-muted">Loading…</div>;
   return <HomeContent data={data} />;

@@ -1,0 +1,286 @@
+## Evaluation, Observability & Code Review
+
+<p><a href="../README.md#contents">← All categories</a> · <a href="https://tayyabimam1.github.io/awesome-ai-agent-stack/evaluation-observability-code-review.html">Browse ranked by stars</a></p>
+
+*Trace, test and red-team agents, and review the code they write.*
+
+**Tracing & observability**
+
+- [langfuse/langfuse](https://github.com/langfuse/langfuse) - Open-source LLM observability: traces, evals, prompt management; self-hostable.
+- [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) - OpenTelemetry-based tracing and evaluation for LLM apps.
+- [traceloop/openllmetry](https://github.com/traceloop/openllmetry) - OpenTelemetry instrumentation for every major LLM library.
+- [raga-ai-hub/RagaAI-Catalyst](https://github.com/raga-ai-hub/RagaAI-Catalyst) - Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features.
+- [evidentlyai/evidently](https://github.com/evidentlyai/evidently) - Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor.
+- [Helicone/helicone](https://github.com/Helicone/helicone) - Open-source LLM observability platform plus AI gateway with caching and cost tracking.
+- [openlit/openlit](https://github.com/openlit/openlit) - OpenTelemetry-native observability and evaluation for AI and coding agents.
+- [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) - CNCF distributed tracing platform; the standard trace backend for production systems.
+- [FailproofAI/failproofai](https://github.com/FailproofAI/failproofai) - Observability and enforcement for AI agents in production.
+- [latitude-dev/latitude-llm](https://github.com/latitude-dev/latitude-llm) - Observability platform for AI agents and LLM apps.
+- [pydantic/logfire](https://github.com/pydantic/logfire) - OpenTelemetry-native observability for AI applications.
+- [lmnr-ai/lmnr](https://github.com/lmnr-ai/lmnr) - LLM observability and evaluation platform (Laminar).
+- [pezzolabs/pezzo](https://github.com/pezzolabs/pezzo) - Prompt management and LLM observability toolkit.
+- [future-agi/future-agi](https://github.com/future-agi/future-agi) - AI evaluation and observability platform.
+- [Arize-ai/openinference](https://github.com/Arize-ai/openinference) - OpenTelemetry instrumentation for AI applications.
+- [traceroot-ai/traceroot](https://github.com/traceroot-ai/traceroot) - Observability for self-improving AI agents.
+- [databufflabs/databuff](https://github.com/databufflabs/databuff) - AI-native APM built on OpenTelemetry.
+- [traceloop/openllmetry-js](https://github.com/traceloop/openllmetry-js) - Open-source LLM observability for JavaScript.
+- [evilmartians/agent-prism](https://github.com/evilmartians/agent-prism) - Trace visualization for AI agent runs.
+- [langfuse/langfuse-js](https://github.com/langfuse/langfuse-js) - Langfuse observability SDK for JavaScript.
+- [langfuse/oss-llmops-stack](https://github.com/langfuse/oss-llmops-stack) - Open-source LLMOps stack with observability.
+- [niklasfrick/spark-dashboard](https://github.com/niklasfrick/spark-dashboard) - GPU and LLM inference monitoring dashboard.
+- [inferock/inferock-bench](https://github.com/inferock/inferock-bench) - LLM cost-tracking proxy with verifiable receipts.
+- [tma1-ai/tma1](https://github.com/tma1-ai/tma1) - Local-first observability for AI agents.
+- [Netis/heron](https://github.com/Netis/heron) - Agent API performance monitoring via packet probe.
+- [splunk/token-meter](https://github.com/splunk/token-meter) - Dashboard for AI agent token usage and cost.
+- [theagentplane/tokenops](https://github.com/theagentplane/tokenops) - Token governance for AI agent fleets.
+- [T-Sunm/rag-ops](https://github.com/T-Sunm/rag-ops) - LLMOps template for RAG applications.
+- [llmops-build/llmops](https://github.com/llmops-build/llmops) - Toolkit for LLM operations.
+- [dunetrace/dunetrace](https://github.com/dunetrace/dunetrace) - Reliability layer for AI agents.
+- [last9/gpu-telemetry](https://github.com/last9/gpu-telemetry) - GPU observability for inference workloads.
+- [overmind-core/overmind](https://github.com/overmind-core/overmind) - Platform for continuously improving AI agents.
+- [alibaba/loongsuite-pilot](https://github.com/alibaba/loongsuite-pilot) - Telemetry collector for coding agents.
+- [slavaZim/episodiq](https://github.com/slavaZim/episodiq) - Economical human-readable logs for agentic trajectories.
+- [comet-ml/opik](https://github.com/comet-ml/opik) - Open-source LLM evaluation and observability platform.
+- [SigNoz/signoz](https://github.com/SigNoz/signoz) - Open-source APM and observability with OpenTelemetry.
+- [grafana/grafana](https://github.com/grafana/grafana) - Dashboards and alerting for metrics, logs and traces.
+- [MonishGosar/opentrajectory](https://github.com/MonishGosar/opentrajectory) - Local-first observability for AI agents and coding-agent workflows.
+- [acailic/agent_debugger](https://github.com/acailic/agent_debugger) - Local-first agent debugger with replay and drift detection.
+- [KNeegcyao/agent-inspect](https://github.com/KNeegcyao/agent-inspect) - DevTools for AI agents: pause, step, and fork counterfactual branches.
+- [umairinayat/AgentTrace](https://github.com/umairinayat/AgentTrace) - Open-source observability platform for tracing multi-agent AI systems.
+- [rajudandigam/agent-inspect](https://github.com/rajudandigam/agent-inspect) - Local-first debugger capturing AI agent execution trees for CI checks.
+- [raghuece455/AgentMesh](https://github.com/raghuece455/AgentMesh) - Self-hosted observability, trace replay, and cost analytics for AI agents.
+- [AgentOps-AI/agentops](https://github.com/AgentOps-AI/agentops) - Python SDK for AI agent monitoring, cost tracking and benchmarking.
+- [getagentseal/codeburn](https://github.com/getagentseal/codeburn) - Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model,.
+- [nullclaw/nullhub](https://github.com/nullclaw/nullhub) - Management console for the Null ecosystem — install, configure, and monitor AI agents, orchestration workflows, task pipelines, and system h.
+- [patoles/agent-flow](https://github.com/patoles/agent-flow) - Real-time visualization of Claude Code agent orchestration — see your agents think, branch, and coordinate as they work.
+- [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) - Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runti.
+- [pinpoint-apm/pinpoint](https://github.com/pinpoint-apm/pinpoint) - APM tool for large-scale distributed systems monitoring.
+- [apache/hertzbeat](https://github.com/apache/hertzbeat) - An AI-powered open source real-time observability system.
+- [microsoft/tensorwatch](https://github.com/microsoft/tensorwatch) - Debugging, monitoring and visualization tool for Python machine learning.
+- [liaohch3/claude-tap](https://github.com/liaohch3/claude-tap) - Captures coding-agent API traffic from Claude Code, Codex CLI and others in a local trace viewer.
+- [parseablehq/parseable](https://github.com/parseablehq/parseable) - Unified observability platform for logs, metrics, traces, and events across apps and agents.
+- [superloglabs/superlog](https://github.com/superloglabs/superlog) - Open-source observability platform with AI agents that diagnose and fix software issues.
+- [furkankly/zoetrope](https://github.com/furkankly/zoetrope) - Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser.
+- [prehisle/relay-pulse](https://github.com/prehisle/relay-pulse) - Enterprise LLM relay service availability monitoring with real-time tracking and dashboard.
+- [sodiumsun/agenttrail](https://github.com/sodiumsun/agenttrail) - Local observability tool for monitoring AI coding agents.
+- [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) - Open-source agent for CI/CD reliability that investigates failures and keeps pipelines healthy.
+- [rustrak/rustrak](https://github.com/rustrak/rustrak) - Self-hosted Sentry alternative in Rust: error tracking, performance, logs and AI agent traces in one small container.
+
+**Evaluation**
+
+- [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) - Test prompts and agents like code; CI-friendly with red-teaming.
+- [confident-ai/deepeval](https://github.com/confident-ai/deepeval) - Pytest-style unit tests for LLM outputs.
+- [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) - Evaluation metrics for RAG pipelines.
+- [openai/evals](https://github.com/openai/evals) - OpenAI's eval framework and registry.
+- [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) - Standard framework for few-shot LLM evaluation.
+- [open-compass/opencompass](https://github.com/open-compass/opencompass) - OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI.
+- [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) - LLM evaluation framework from the UK AI Security Institute with 200+ agentic benchmarks.
+- [microsoft/promptflow](https://github.com/microsoft/promptflow) - Microsoft's toolkit for building, tracing, and evaluating LLM flows and agents.
+- [fivetran/great_expectations](https://github.com/fivetran/great_expectations) - Data validation framework for testing eval datasets and pipeline data quality.
+- [dataelement/bisheng](https://github.com/dataelement/bisheng) - Open-source LLM application DevOps platform with evaluation.
+- [coze-dev/coze-loop](https://github.com/coze-dev/coze-loop) - Agent development and optimization platform with evaluation loops.
+- [microsoft/prompty](https://github.com/microsoft/prompty) - Prompt asset format for creating, managing, and evaluating prompts.
+- [plurai-ai/intellagent](https://github.com/plurai-ai/intellagent) - Diagnose AI agents through synthetic interactions.
+- [JudgmentLabs/judgeval](https://github.com/JudgmentLabs/judgeval) - Continuous improvement stack for AI agent evaluation.
+- [relari-ai/continuous-eval](https://github.com/relari-ai/continuous-eval) - Data-driven evaluation for LLM applications.
+- [rhesis-ai/rhesis](https://github.com/rhesis-ai/rhesis) - Collaboration layer for reviewing agent behavior.
+- [alphadl/AdaRubrics](https://github.com/alphadl/AdaRubrics) - Evaluator for AI agent trajectories.
+- [AgentEvalHQ/AgentEval](https://github.com/AgentEvalHQ/AgentEval) - Evaluation toolkit for .NET AI agents.
+- [HiThink-Research/GAGE](https://github.com/HiThink-Research/GAGE) - Unified evaluation engine for LLMs and multimodal models.
+- [skillberry-ai/cap-evolve](https://github.com/skillberry-ai/cap-evolve) - Optimize agent skills against your own evals.
+- [dokimos-dev/dokimos](https://github.com/dokimos-dev/dokimos) - LLM and agent evaluation for Java and Kotlin.
+- [TIGER-AI-Lab/RewardHarness](https://github.com/TIGER-AI-Lab/RewardHarness) - Self-evolving reward framework for agent evaluation.
+- [evalaiqa/Eval-ai-library](https://github.com/evalaiqa/Eval-ai-library) - AI model evaluation framework with 15+ metrics.
+- [cristianodabc/aludel](https://github.com/cristianodabc/aludel) - LLM evaluation and observability for Elixir.
+- [maida-ai/maida](https://github.com/maida-ai/maida) - Pre-merge behavioral regression gate for AI agents.
+- [ProofAgent-ai/proofagent-harness](https://github.com/ProofAgent-ai/proofagent-harness) - Test harness for AI agents in CI.
+- [tolitius/cupel](https://github.com/tolitius/cupel) - Discover LLMs punching above their weight.
+- [cvs-health/uqlm](https://github.com/cvs-health/uqlm) - Python package for uncertainty quantification and hallucination detection in LLMs.
+- [raindrop-ai/workshop](https://github.com/raindrop-ai/workshop) - Lets coding agents write and run agent evals.
+- [truera/trulens](https://github.com/truera/trulens) - Evaluation and tracking for LLM experiments and AI agents.
+- [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) - LLMOps: prompt playground, management, evals and observability.
+- [Kiln-AI/Kiln](https://github.com/Kiln-AI/Kiln) - Build, evaluate and optimize AI systems with a desktop UI.
+- [open-compass/VLMEvalKit](https://github.com/open-compass/VLMEvalKit) - Evaluation toolkit covering 220+ multimodal models and 80+ benchmarks.
+- [perezjoan/UVLM](https://github.com/perezjoan/UVLM) - Unified Python interface for reproducible vision-language model benchmarking.
+- [google-research/true](https://github.com/google-research/true) - Code and data for re-evaluating factual consistency metrics.
+- [langwatch/langwatch](https://github.com/langwatch/langwatch) - Open platform for LLM evaluations and AI agent testing.
+- [jameswniu/self-hosted-llm-evals-lab](https://github.com/jameswniu/self-hosted-llm-evals-lab) - Self-hosted LLM eval lab with systematic prompt ablation.
+- [sdivyanshu90/build-your-own-llm-evals](https://github.com/sdivyanshu90/build-your-own-llm-evals) - Typed monorepo for reproducible offline LLM and RAG evals.
+- [strands-agents/evals](https://github.com/strands-agents/evals) - Agent evaluation with judges, simulations, traces, and red teaming.
+- [vostride/agent-qa](https://github.com/vostride/agent-qa) - Open-source self-improving QA agent for software teams.
+- [evo-hq/evo](https://github.com/evo-hq/evo) - turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark, then runs tree search with parallel su.
+- [openai/simple-evals](https://github.com/openai/simple-evals) - Simple evaluation framework with benchmarks for language models.
+- [modelscope/evalscope](https://github.com/modelscope/evalscope) - Framework for evaluating and benchmarking the performance of LLMs, VLMs and AIGC models.
+- [llm-as-a-verifier/llm-as-a-verifier](https://github.com/llm-as-a-verifier/llm-as-a-verifier) - Framework that gives fine-grained feedback on agent outputs without extra training.
+- [stanford-crfm/helm](https://github.com/stanford-crfm/helm) - A framework for the holistic evaluation of foundation models and LLMs.
+- [VibiumDev/vibium](https://github.com/VibiumDev/vibium) - A verification and evaluation layer for testing coding agents.
+- [Y-Research-SBU/QuantHarness](https://github.com/Y-Research-SBU/QuantHarness) - An evaluation harness for quantitative reasoning and mathematical capabilities of LLMs.
+- [huggingface/lighteval](https://github.com/huggingface/lighteval) - Toolkit for evaluating LLMs across multiple backends.
+- [huggingface/evaluate](https://github.com/huggingface/evaluate) - Library for evaluating machine learning models and datasets.
+- [Lightning-AI/torchmetrics](https://github.com/Lightning-AI/torchmetrics) - Machine learning metrics for distributed, scalable PyTorch applications.
+- [Cloud-CV/EvalAI](https://github.com/Cloud-CV/EvalAI) - Open-source platform for hosting AI challenges and benchmarking models.
+- [MLGroupJLU/LLM-eval-survey](https://github.com/MLGroupJLU/LLM-eval-survey) - A comprehensive survey paper on the evaluation methods for large language models.
+- [chen-006/meow-llm-detector](https://github.com/chen-006/meow-llm-detector) - Detects if an AI model is real.
+- [nuglifeleoji/Sentry](https://github.com/nuglifeleoji/Sentry) - A study on recovering LLM agent failures at test time.
+- [alibaba/skill-up](https://github.com/alibaba/skill-up) - Evaluate and evolve agent skills and environments.
+- [openai/frontier-evals](https://github.com/openai/frontier-evals) - Benchmark suite for evaluating AI models.
+- [Jwuthri/Tracely-ai](https://github.com/Jwuthri/Tracely-ai) - Trace-native CI/CD for AI agents with automated regression testing.
+- [langchain-ai/openevals](https://github.com/langchain-ai/openevals) - Readymade evaluators for LLM applications.
+- [haowang02/codex-candy-eval](https://github.com/haowang02/codex-candy-eval) - Codex intelligence testing suite.
+- [google/fuzzbench](https://github.com/google/fuzzbench) - Fuzzer benchmarking as a service.
+- [toshas/torch-fidelity](https://github.com/toshas/torch-fidelity) - PyTorch library for high-fidelity metrics for generative models.
+- [agentscope-ai/OpenJudge](https://github.com/agentscope-ai/OpenJudge) - Unified framework for holistic evaluation and quality rewards of AI agents.
+- [sunblaze-ucb/cybergym](https://github.com/sunblaze-ucb/cybergym) - Cybersecurity evaluation framework for assessing AI agents on real-world vulnerability analysis tasks.
+- [langwatch/scenario](https://github.com/langwatch/scenario) - Testing framework for simulating and evaluating agentic codebases.
+- [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) - Runs 20 Claude Code testers on 20 phones in parallel, hunting UI and accessibility bugs.
+
+**Benchmarks**
+
+- [amazon-science/SWE-PolyBench](https://github.com/amazon-science/SWE-PolyBench) - Multilingual benchmark for software engineering agents.
+- [jeinlee1991/chinese-llm-benchmark](https://github.com/jeinlee1991/chinese-llm-benchmark) - Benchmark suite for Chinese large language models.
+- [EvolvingLMMs-Lab/lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) - Evaluation toolkit for large multimodal models.
+- [TIGER-AI-Lab/ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - Benchmark for browser-use AI agents.
+- [OpenBMB/UltraEval-Audio](https://github.com/OpenBMB/UltraEval-Audio) - Benchmark for audio language models.
+- [solis-team/XRepoTest](https://github.com/solis-team/XRepoTest) - Repository-level test generation benchmark.
+- [alibaba-multimodal-industrial-ai/IndustryBench](https://github.com/alibaba-multimodal-industrial-ai/IndustryBench) - Industrial benchmark for multimodal models.
+- [open-compass/GTA](https://github.com/open-compass/GTA) - Benchmark for tool-using AI agents.
+- [reacher-z/HarnessBench](https://github.com/reacher-z/HarnessBench) - Benchmark comparing agent harnesses on online tasks.
+- [PhiloLabs/agentic-vbench](https://github.com/PhiloLabs/agentic-vbench) - Benchmark of post-production agent tasks.
+- [InternScience/SciEvalKit](https://github.com/InternScience/SciEvalKit) - Scientific evaluation toolkit for LLMs.
+- [OpenMOSS/SWE-bench-Science](https://github.com/OpenMOSS/SWE-bench-Science) - Coding agent benchmark for scientific tasks.
+- [LeoYeAI/myclaw-bench](https://github.com/LeoYeAI/myclaw-bench) - Benchmark for OpenClaw agents.
+- [Gen-Verse/PAST-Bench](https://github.com/Gen-Verse/PAST-Bench) - Benchmark for recursive self-improvement in agents.
+- [RISE-UNIBAS/humanities_data_benchmark](https://github.com/RISE-UNIBAS/humanities_data_benchmark) - Benchmark suite for humanities data tasks.
+- [nickname21kmr/gameops-investigator](https://github.com/nickname21kmr/gameops-investigator) - Evals for incident investigation agents.
+- [voratiq/voratiq](https://github.com/voratiq/voratiq) - Benchmark comparing coding agents head-to-head.
+- [Vchitect/VBench](https://github.com/Vchitect/VBench) - Benchmark suite for evaluating video generation models.
+- [sierra-research/tau-bench](https://github.com/sierra-research/tau-bench) - Benchmark for tool-augmented AI agents.
+- [allenai/reward-bench](https://github.com/allenai/reward-bench) - Benchmark for evaluating reward models for language models.
+- [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench) - Benchmark for evaluating AI agents on telecom support tasks.
+- [SWE-bench/SWE-bench](https://github.com/SWE-bench/SWE-bench) - Benchmark harness evaluating models on real-world software issues.
+- [THUDM/AgentBench](https://github.com/THUDM/AgentBench) - Multi-environment benchmark for evaluating LLMs as agents.
+- [UKGovernmentBEIS/inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals) - Maintained evaluation suites built on the Inspect AI framework.
+- [IBM/AssetOpsBench](https://github.com/IBM/AssetOpsBench) - AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for In.
+- [openai/human-eval](https://github.com/openai/human-eval) - Evaluation code and problems for the HumanEval code-generation benchmark.
+- [vectara/hallucination-leaderboard](https://github.com/vectara/hallucination-leaderboard) - Leaderboard comparing how often LLMs hallucinate when summarizing short documents.
+- [CLUEbenchmark/SuperCLUE](https://github.com/CLUEbenchmark/SuperCLUE) - A comprehensive benchmark for foundation models in Chinese.
+- [harbor-framework/terminal-bench-1](https://github.com/harbor-framework/terminal-bench-1) - Benchmark for LLMs on complex tasks in the terminal.
+- [DestinyLinker/MingLi-Bench](https://github.com/DestinyLinker/MingLi-Bench) - Benchmark for evaluating LLMs on traditional Chinese fortune telling.
+- [gkamradt/needle-in-a-haystack](https://github.com/gkamradt/needle-in-a-haystack) - Benchmark measuring LLM retrieval accuracy across context lengths.
+- [opendatalab/OmniDocBench](https://github.com/opendatalab/OmniDocBench) - Benchmark for evaluating document parsing systems (CVPR 2025).
+- [ninjahawk/livenerf](https://github.com/ninjahawk/livenerf) - Benchmark for tracking model capability after release.
+- [benchflow-ai/skillsbench](https://github.com/benchflow-ai/skillsbench) - Benchmark for evaluating how well skills work and how effective agents are at using them.
+- [petergpt/bullshit-benchmark](https://github.com/petergpt/bullshit-benchmark) - Benchmark measuring whether AI models challenge nonsensical prompts instead of confidently answering them.
+- [datacurve-ai/deep-swe](https://github.com/datacurve-ai/deep-swe) - Benchmark measuring frontier coding agents on original, long-horizon engineering tasks.
+- [openai/mle-bench](https://github.com/openai/mle-bench) - Benchmark for measuring how well AI agents perform at machine learning engineering.
+- [NVIDIA/RULER](https://github.com/NVIDIA/RULER) - Benchmark that measures the effective context size of long-context language models.
+- [pinchbench/skill](https://github.com/pinchbench/skill) - A benchmarking system for evaluating LLM models as OpenClaw coding agents.
+- [LiveBench/LiveBench](https://github.com/LiveBench/LiveBench) - A challenging, contamination-free benchmark for evaluating LLMs.
+- [NVIDIA-NeMo/Gym](https://github.com/NVIDIA-NeMo/Gym) - Reinforcement learning environments for evaluating and improving models and agents.
+- [Accio-org/CommerceAgentBench](https://github.com/Accio-org/CommerceAgentBench) - Benchmark for long-horizon agents in e-commerce environments.
+- [sunblaze-ucb/exploitgym](https://github.com/sunblaze-ucb/exploitgym) - Benchmark for evaluating AI agents on real-world exploit development.
+- [pdebench/PDEBench](https://github.com/pdebench/PDEBench) - An extensive benchmark for scientific machine learning and PDE solving.
+- [openai/procgen](https://github.com/openai/procgen) - Procedurally generated game-like environments for benchmarking reinforcement learning agents.
+- [bird-bench/BIRD-Interact](https://github.com/bird-bench/BIRD-Interact) - Interactive benchmark for evaluating text-to-SQL systems.
+
+**Security & red-teaming**
+
+- [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) - Llama Guard and CyberSecEval for safe deployments.
+- [OWASP/www-project-top-10-for-large-language-model-applications](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications) - The OWASP Top 10 for LLM apps; read before shipping an agent with tools.
+- [ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi) - Independent auditing platform for AI agents and models.
+- [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) - AI infrastructure security evaluation and red-teaming platform.
+- [Justin0504/Aegis](https://github.com/Justin0504/Aegis) - Runtime policy enforcement for AI agents.
+- [getagentseal/agentseal](https://github.com/getagentseal/agentseal) - Security toolkit testing agents against prompt injection.
+- [aiverify-foundation/moonshot](https://github.com/aiverify-foundation/moonshot) - Toolkit for LLM evaluation and red-teaming.
+- [AgentSafeLabs/safelabs-eval](https://github.com/AgentSafeLabs/safelabs-eval) - Red-teaming evaluation framework for agents.
+- [techlab-innov/llmtrace](https://github.com/techlab-innov/llmtrace) - Zero-code LLM security and observability proxy.
+- [IBM/ares](https://github.com/IBM/ares) - AI robustness evaluation system.
+- [guardana/guardana](https://github.com/guardana/guardana) - AI security verification platform.
+- [mintesnot-teshome/llm-verify](https://github.com/mintesnot-teshome/llm-verify) - Detect fake AI APIs with behavioral fingerprinting.
+- [AISecurityConsortium/AIGoat](https://github.com/AISecurityConsortium/AIGoat) - AI security playground for red-teaming practice.
+- [regaan/basilisk](https://github.com/regaan/basilisk) - Open-source AI red-teaming framework with prompt evolution.
+- [ToseaAI/llm-fingerprint-detector](https://github.com/ToseaAI/llm-fingerprint-detector) - Verify which LLM an API really serves.
+- [crucible-security/crucible](https://github.com/crucible-security/crucible) - Red-teaming and security testing for LLM agents.
+- [delphisecurity/xaidr](https://github.com/delphisecurity/xaidr) - Runtime security for AI agents.
+- [splx-ai/agentic-radar](https://github.com/splx-ai/agentic-radar) - Security scanner for agentic workflows.
+- [ProjectRecon/awesome-ai-agents-security](https://github.com/ProjectRecon/awesome-ai-agents-security) - Living map of AI agent security resources.
+- [AI45Lab/OpenRT](https://github.com/AI45Lab/OpenRT) - Open red-teaming framework for LLM safety.
+- [PurCL/ASTRA](https://github.com/PurCL/ASTRA) - Attacking-team framework for LLM safety evaluation.
+- [cyberark/FuzzyAI](https://github.com/cyberark/FuzzyAI) - Automated LLM fuzzing tool for finding jailbreaks and vulnerabilities.
+- [lintsinghua/DeepAudit](https://github.com/lintsinghua/DeepAudit) - Multi-agent code security audit with sandboxed PoC verification and report generation.
+- [FunnyWolf/Viper](https://github.com/FunnyWolf/Viper) - Adversary simulation and AI-powered red teaming platform.
+- [bethgelab/foolbox](https://github.com/bethgelab/foolbox) - A toolbox for creating adversarial examples to test neural network robustness.
+- [wuyoscar/Internal-Safety-Collapse](https://github.com/wuyoscar/Internal-Safety-Collapse) - Reproducible workspaces for studying when coding agents and LLMs generate unsafe data.
+- [LoRexxar/Kunlun-M](https://github.com/LoRexxar/Kunlun-M) - Static code analysis for PHP, JavaScript, Python, Go, Java and C/C++ with AI agent integration.
+- [zakirkun/deep-eye](https://github.com/zakirkun/deep-eye) - AI-assisted vulnerability scanner using multiple LLM providers for payload generation and reports.
+- [uber/ADR](https://github.com/uber/ADR) - Observability, security benchmarking and threat detection for enterprise AI agents.
+- [0xSteph/pentest-ai](https://github.com/0xSteph/pentest-ai) - Open-source AI pentester that re-runs each exploit to verify findings and ships replayable proofs.
+- [JoasASantos/NeuroSploit](https://github.com/JoasASantos/NeuroSploit) - AI-powered penetration testing framework that automates offensive security tasks.
+- [larlarua/AutoCVE](https://github.com/larlarua/AutoCVE) - Agent-driven platform for automated CVE discovery and source code auditing.
+- [capitalone/VulnHunter](https://github.com/capitalone/VulnHunter) - Agentic AI security tool for proactive source code analysis.
+- [mrwadams/stride-gpt](https://github.com/mrwadams/stride-gpt) - An AI-powered threat modeling tool based on the STRIDE methodology.
+- [requie/AI-Red-Teaming-Guide](https://github.com/requie/AI-Red-Teaming-Guide) - Comprehensive guide to adversarial testing and security evaluation of AI systems.
+- [s0ld13rr/pentestcode](https://github.com/s0ld13rr/pentestcode) - Multi-agent penetration testing system with persistent engagement state and parallel agents.
+
+**Fairness & governance**
+
+- [Trusted-AI/AIF360](https://github.com/Trusted-AI/AIF360) - Fairness metrics and bias-mitigation algorithms.
+- [verifywise-ai/verifywise](https://github.com/verifywise-ai/verifywise) - AI governance platform with LLM evaluations.
+- [cvs-health/langfair](https://github.com/cvs-health/langfair) - LLM bias and fairness assessments.
+- [SantanderAI/mech-gov-framework](https://github.com/SantanderAI/mech-gov-framework) - Governance regimes for AI systems.
+- [JehanneDussert/govllm](https://github.com/JehanneDussert/govllm) - Continuous LLM governance monitoring for regulated environments.
+- [debiai/DebiAI](https://github.com/debiai/DebiAI) - Bias detection and contextual evaluation for AI projects.
+- [PAIR-code/what-if-tool](https://github.com/PAIR-code/what-if-tool) - Interactive visualization tool for exploring ML model behavior and fairness.
+
+**Code review**
+
+- [aryanbrite/openrabbit](https://github.com/aryanbrite/openrabbit) - AI code review bot posting inline PR feedback.
+- [antongulin/robin](https://github.com/antongulin/robin) - Free AI code reviews on every pull request via Actions.
+- [james2doyle/ante-ci-bot](https://github.com/james2doyle/ante-ci-bot) - CI action running sub-agent reviewers on pull requests.
+- [joeblackwaslike/ai-review-bot](https://github.com/joeblackwaslike/ai-review-bot) - Autonomous multi-agent PR reviewer.
+- [mountainowl/bubo](https://github.com/mountainowl/bubo) - Self-hosted agentic code review for GitHub and GitLab.
+- [nhatvu148/kaniscope-action](https://github.com/nhatvu148/kaniscope-action) - AI code review action with line-anchored inline comments.
+- [pgup-ai/jbot-review-action](https://github.com/pgup-ai/jbot-review-action) - GitHub Action for AI-powered PR reviews.
+- [pgup-ai/jbot-review](https://github.com/pgup-ai/jbot-review) - Agentic PR reviewer as in-repo workflow and GitHub App.
+- [secondsky/z.ai-code-review-bot](https://github.com/secondsky/z.ai-code-review-bot) - PR review bot with deterministic scanners and inline comments.
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - Hybrid deterministic + LLM code review, battle-tested at Alibaba scale.
+- [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) - AI pull-request review, description and improvement suggestions.
+- [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) - Terminal UI for reviewing what your agent just did to git.
+- [sourcery-ai/sourcery](https://github.com/sourcery-ai/sourcery) - AI-powered code review and refactoring for Python.
+- [kodustech/kodus-ai](https://github.com/kodustech/kodus-ai) - AI code review agent for pull requests.
+- [hyhmrright/brooks-lint](https://github.com/hyhmrright/brooks-lint) - AI code reviews grounded in classic engineering books.
+- [HexmosTech/git-lrc](https://github.com/HexmosTech/git-lrc) - AI code reviews delivered on every commit.
+- [codexstar69/bug-hunter](https://github.com/codexstar69/bug-hunter) - Adversarial bug hunter for codebases.
+- [Nayjest/Gito](https://github.com/Nayjest/Gito) - AI code review assistant for Git workflows.
+- [miracodeai/mira](https://github.com/miracodeai/mira) - Self-hosted AI code reviewer.
+- [devarshishimpi/codra](https://github.com/devarshishimpi/codra) - Self-hosted AI code review on Cloudflare Workers.
+- [Juror-AI/juror](https://github.com/Juror-AI/juror) - AI code review agent for GitHub pull requests.
+- [simion/reviewd](https://github.com/simion/reviewd) - Local AI pull request reviewer for the terminal.
+- [openqa-cn/codexqa](https://github.com/openqa-cn/codexqa) - Agent skills for code review and defect scanning.
+- [officefloor/ImpactGate](https://github.com/officefloor/ImpactGate) - Code review driven by change impact analysis.
+- [w1ckedxt/cynical-sally](https://github.com/w1ckedxt/cynical-sally) - Brutally honest AI code reviews with refactoring.
+- [mattzcarey/shippie](https://github.com/mattzcarey/shippie) - Extendable AI code review and QA agent for CI pipelines.
+- [modem-dev/hunk](https://github.com/modem-dev/hunk) - Review-first terminal diff viewer for reviewing agent-written code.
+- [XiaoLuoLYG/GOD](https://github.com/XiaoLuoLYG/GOD) - Govern, Observe, Direct - a real-time control room for agent societies.
+- [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - Next generation e2e testing framework for web and mobile apps.
+- [harbor-framework/harbor](https://github.com/harbor-framework/harbor) - Framework for evaluating and improving agents.
+- [stanford-iris-lab/meta-harness](https://github.com/stanford-iris-lab/meta-harness) - Official code for Meta-Harness, a framework for evaluating and improving agent harnesses.
+- [kenn-io/agentsview](https://github.com/kenn-io/agentsview) - Local-first session search, analytics and token-use statistics for coding agents.
+- [robinebers/openusage](https://github.com/robinebers/openusage) - Free, open-source tracker for your AI subscriptions and usage, so you stop guessing what you are paying for.
+- [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) - Experience-driven black-box cost control for coding agents.
+- [harbor-framework/terminal-bench](https://github.com/harbor-framework/terminal-bench) - Measuring and evolving with the frontier of agent work: a benchmark for agents in terminal environments.
+- [millionco/react-doctor](https://github.com/millionco/react-doctor) - Scanner that catches problems in React code written by AI coding agents.
+- [N4darae/shrt](https://github.com/N4darae/shrt) - A contract-driven gRPC regression harness for AI coding agents, with human-approved baselines.
+- [harveyai/harvey-labs](https://github.com/harveyai/harvey-labs) - A benchmark built to evaluate and improve agent capabilities for supporting legal work.
+- [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - Multi-tier framework for evaluating AI agent skills: quality gates, semantic overlap detection, synthetic datasets and live agent evaluation.
+- [qodo-ai/qodo-cover](https://github.com/qodo-ai/qodo-cover) - AI-powered tool for automated test generation and code coverage enhancement.
+- [anc95/ChatGPT-CodeReview](https://github.com/anc95/ChatGPT-CodeReview) - Probot-based code review bot powered by ChatGPT.
+- [sunmh207/AI-Codereview-Gitlab](https://github.com/sunmh207/AI-Codereview-Gitlab) - Automatic GitLab code review with LLMs, with DingTalk, WeCom and Feishu alerts and a dashboard.
+- [AngusKit/AngusTester](https://github.com/AngusKit/AngusTester) - An AI-native software testing platform.
+- [vercel-labs/openreview](https://github.com/vercel-labs/openreview) - Self-hosted AI code review bot powered by Vercel.
+- [sashiko-dev/sashiko](https://github.com/sashiko-dev/sashiko) - Agentic code review tool for the Linux kernel and other critical systems software.
+- [Gentleman-Programming/gentleman-guardian-angel](https://github.com/Gentleman-Programming/gentleman-guardian-angel) - AI-powered, provider-agnostic code review tool.
+- [testsigmahq/testsigma](https://github.com/testsigmahq/testsigma) - AI-first quality intelligence platform for automated testing and code review.
+- [alexeyw/lot-map](https://github.com/alexeyw/lot-map) - A Claude Code plugin that draws a live map of agent work: every tool call, model step, hook and skill, beside the chat.
+- [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Time travel for AI agents: record, replay, fork and debug any agent run with any model, offline and byte-for-byte.
+- [tigerless-labs/cost-xray](https://github.com/tigerless-labs/cost-xray) - See what Claude Code and Codex send to the API and what each part costs.

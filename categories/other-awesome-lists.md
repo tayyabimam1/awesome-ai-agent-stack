@@ -1,0 +1,265 @@
+## Other Awesome Lists
+
+<p><a href="../README.md#contents">← All categories</a> · <a href="https://tayyabimam1.github.io/awesome-ai-agent-stack/other-awesome-lists.html">Browse ranked by stars</a></p>
+
+*Sibling lists worth mining when you need to go deeper on a niche.*
+
+**Agent & coding-agent lists**
+
+- [ai-for-developers/awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) - AI coding tools.
+- [filipecalegario/awesome-vibe-coding](https://github.com/filipecalegario/awesome-vibe-coding) - Vibe-coding references.
+- [cporter202/ai-agent-tools](https://github.com/cporter202/ai-agent-tools) - AI tools and utilities.
+- [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) - A list of AI autonomous agents.
+- [kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agents) - Awesome list of AI Agents.
+- [yzfly/Awesome-AGI-Agents](https://github.com/yzfly/Awesome-AGI-Agents) - Curated list of AGI and autonomous agent resources.
+- [jim-schwoebel/awesome_ai_agents](https://github.com/jim-schwoebel/awesome_ai_agents) - Curated list of AI agent frameworks and tools.
+- [avinash201199/free-ai-agents-resources](https://github.com/avinash201199/free-ai-agents-resources) - Free AI agent learning hub with curated repos, tutorials, and courses.
+- [jqueryscript/awesome-coding-agent](https://github.com/jqueryscript/awesome-coding-agent) - Curated directory of AI coding agents ranked with stars and licenses.
+- [gabrielmoreira/awesome-ai-rabbit-holes](https://github.com/gabrielmoreira/awesome-ai-rabbit-holes) - Opinionated rabbit-holes into coding agents, AI tooling, and the agent economy.
+- [crazy54/awesome-agentic-atlas](https://github.com/crazy54/awesome-agentic-atlas) - Mega-list of AI agent tools with screenshots, star counts, and install lines.
+- [Dmaner/awesome-agent-projects](https://github.com/Dmaner/awesome-agent-projects) - Catalog of AI agent projects with stars, update dates, and tags.
+- [nibzard/awesome-agentic-patterns](https://github.com/nibzard/awesome-agentic-patterns) - Curated catalogue of agentic AI design patterns.
+- [google-labs-code/jules-awesome-list](https://github.com/google-labs-code/jules-awesome-list) - Curated collection of prompts for the Jules coding agent.
+- [haoruilee/awesome-agent-native-services](https://github.com/haoruilee/awesome-agent-native-services) - Curated catalog of agent-native services with protocol and MCP details.
+- [philfung/awesome-computer-use](https://github.com/philfung/awesome-computer-use) - Curated, opinionated list of papers and libraries for LLM computer use.
+- [buntys2010/awesome-ai-agents](https://github.com/buntys2010/awesome-ai-agents) - Catalog of computer-use and browser agents with reviews and docs links.
+- [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) - A trilingual (Traditional Chinese / English / Simplified Chinese) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources.
+- [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) - List of agent orchestrators.
+- [caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschiHG/awesome-ai-agents-2026) - 🤖 The most comprehensive list of AI agents, frameworks & tools in 2026. 300+ resources · 20+ categories · Updated monthly.
+- [bradAGI/awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents) - Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider.
+- [Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI-Agents) - A collection of autonomous agents 🤖️ powered by LLM.
+- [webfuse-com/awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch) - A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.
+- [RyanAlberts/best-of-Agent-Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses) - 🏆 Ranked list of 167 AI agent harnesses, plus templates, playbooks, MCP, and learning resources. Rescored weekly.
+- [walkinglabs/awesome-harness-engineering](https://github.com/walkinglabs/awesome-harness-engineering) - Curated list of tools and guides for AI agent harness engineering.
+- [AlexAnys/awesome-openclaw-usecases-zh](https://github.com/AlexAnys/awesome-openclaw-usecases-zh) - Chinese collection of 50 real-world OpenClaw use cases for office automation, content and ops.
+- [zjunlp/LLMAgentPapers](https://github.com/zjunlp/LLMAgentPapers) - Curated collection of must-read papers on LLM agents.
+- [slavakurilyak/awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) - Curated list of agentic AI resources.
+- [luo-junyu/Awesome-Agent-Papers](https://github.com/luo-junyu/Awesome-Agent-Papers) - Curated survey of papers on large language model agents.
+- [LMD0311/Awesome-World-Model](https://github.com/LMD0311/Awesome-World-Model) - Collection of World Models for Autonomous Driving, robotics, and related fields.
+- [zchoi/Awesome-Embodied-Robotics-and-Agent](https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent) - Curated list of embodied AI and robotics research with large language models.
+- [kaushikb11/awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) - Curated list of LLM agent frameworks.
+- [steel-dev/awesome-web-agents](https://github.com/steel-dev/awesome-web-agents) - Curated list of tools, frameworks and resources for building AI web agents.
+- [0xsline/awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) - Curated list of DeepSeek Harness plugins and tools.
+- [jxzhangjhu/Awesome-LLM-RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG) - A curated list of advanced retrieval augmented generation (RAG) in Large Language Models.
+- [szenergy/awesome-lidar](https://github.com/szenergy/awesome-lidar) - Curated list of LIDAR manufacturers, datasets, algorithms, frameworks and simulators.
+- [ml-tooling/best-of-jupyter](https://github.com/ml-tooling/best-of-jupyter) - Curated list of Jupyter Notebook, Hub and Lab projects and tools.
+- [e2b-dev/awesome-ai-sdks](https://github.com/e2b-dev/awesome-ai-sdks) - Curated directory of SDKs and tools for building, monitoring, and deploying autonomous AI agents.
+- [rohitg00/awesome-claude-design](https://github.com/rohitg00/awesome-claude-design) - Curated DESIGN.md prompts, skills, and resources for Claude Design.
+- [Anil-matcha/awesome-agent-apis](https://github.com/Anil-matcha/awesome-agent-apis) - Directory of generative-media APIs and third-party agent tools.
+- [benchflow-ai/awesome-evals](https://github.com/benchflow-ai/awesome-evals) - Curated library of resources for building and evaluating AI agents with papers, tools and benchmarks.
+
+**Skills, MCP & Claude lists**
+
+- [Anil-matcha/awesome-muse-connectors](https://github.com/Anil-matcha/awesome-muse-connectors) - Catalog of Muse integrations and connector skills.
+- [Appnova-EU-OU/awesome-remote-mcp-servers](https://github.com/Appnova-EU-OU/awesome-remote-mcp-servers) - Curated list of remote, hosted MCP servers needing no local setup.
+- [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) - Curated list of practical Codex skills for automating CLI and API workflows.
+- [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) - Long-running curated directory of MCP servers and related resources.
+- [Rodert/awesome-skill](https://github.com/Rodert/awesome-skill) - Curated list of practical skills for Codex, Claude Code, and OpenCode.
+- [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) - Curated list of Claude Skills, resources and tools.
+- [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) - Curated collection of agent skills from official dev teams and community.
+- [github/awesome-copilot](https://github.com/github/awesome-copilot) - Community instructions, agents, skills and configurations for Copilot.
+- [yzfly/Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) - Chinese-language curated MCP guides, servers and clients.
+- [webfuse-com/awesome-claude](https://github.com/webfuse-com/awesome-claude) - Curated list of things related to Anthropic Claude.
+- [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) - A curated list of remote MCP servers.
+- [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) - Curated list of AI videos created with Claude Opus 5.5 and their prompts.
+- [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) - Curated list of Claude Skills.
+- [libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills) - Curated list of agent skills, quickstarts, and context tools.
+- [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) - Curated collection of skills and toolkits for video generation agents.
+- [composio-community/awesome-claude-plugins](https://github.com/composio-community/awesome-claude-plugins) - Curated list of plugins extending Claude Code with custom commands, agents, hooks, and MCP servers.
+- [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) - A comprehensive curated directory of Model Context Protocol server implementations.
+- [hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins) - Curated list of AI plugins for assistants like Claude Code, Codex, and Gemini.
+- [rohitg00/awesome-devops-mcp-servers](https://github.com/rohitg00/awesome-devops-mcp-servers) - Curated list of MCP servers focused on DevOps tools and capabilities.
+- [athemeroy/awesome-claude-5-5-videos](https://github.com/athemeroy/awesome-claude-5-5-videos) - Curated list of Claude 5.5 video workflows, demos, prompts, and production evidence.
+
+**AI & ML lists**
+
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) - Memo: An awesome Data Science repository to learn and apply for real world problems.
+- [lukasmasuch/best-of-ml-python](https://github.com/lukasmasuch/best-of-ml-python) - A ranked list of awesome machine learning Python libraries. Updated weekly.
+- [codefuse-ai/Awesome-Code-LLM](https://github.com/codefuse-ai/Awesome-Code-LLM) - [TMLR] A curated list of language modeling researches for code (and other software engineering activities), plus related datasets.
+- [uhub/awesome-llm](https://github.com/uhub/awesome-llm) - Curated list of LLM models, tools and resources.
+- [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) - Curated list of generative AI projects and services.
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) - Curated ML frameworks and libraries by language.
+- [keon/awesome-nlp](https://github.com/keon/awesome-nlp) - Curated list of NLP resources and libraries.
+- [AiHubCN/Awesome-Chinese-LLM](https://github.com/AiHubCN/Awesome-Chinese-LLM) - Curated collection of Chinese LLM resources.
+- [owainlewis/awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) - Curated AI resources for building agentic systems.
+- [xueyufish/awesome-list](https://github.com/xueyufish/awesome-list) - Curated AI list spanning skills, RAG, MLOps, safety, evals, and inference.
+- [Amrithasuresh/awesome-index](https://github.com/Amrithasuresh/awesome-index) - Meta-index of awesome AI lists ranked by stars with descriptions.
+- [rafska/awesome-local-llm](https://github.com/rafska/awesome-local-llm) - Curated list of platforms, tools, and resources for running LLMs locally.
+- [2Anton1/awesome-ai-tools-2026](https://github.com/2Anton1/awesome-ai-tools-2026) - Curated list of 300+ AI tools for writing, coding, design, and video.
+- [ToolkitlyAI/awesome-ai-tools](https://github.com/ToolkitlyAI/awesome-ai-tools) - Curated directory of AI tools organized by category with descriptions.
+- [26medias/awesome-ai-repos](https://github.com/26medias/awesome-ai-repos) - Curated AI repos organized by domain, with stars and language tags.
+- [tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps) - Curated list of LLMOps tools for developers.
+- [dipakkr/awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering) - 🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluatio.
+- [genieincodebottle/generative-ai](https://github.com/genieincodebottle/generative-ai) - Comprehensive resources on Generative AI, including a detailed roadmap, projects, use cases, interview preparation, and coding preparation.
+- [BradyFU/Awesome-Multimodal-Large-Language-Models](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models) - Curated list of papers, datasets and projects on multimodal large language models.
+- [bharathgs/Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) - Curated list of PyTorch models, implementations, libraries, tutorials and papers.
+- [EmbraceAGI/awesome-chatgpt-zh](https://github.com/EmbraceAGI/awesome-chatgpt-zh) - Chinese-language ChatGPT guides, prompt tips, app development guides and curated resources.
+- [deepseek-ai/awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration) - Curated collection of integrations for the DeepSeek API across software and tools.
+- [ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) - Collection of AI, machine learning, and deep learning projects with code.
+- [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) - Curated resources and tools to elevate AI research writing.
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) - A curated list of open-source libraries to deploy, monitor, and scale machine learning.
+- [jtoy/awesome-tensorflow](https://github.com/jtoy/awesome-tensorflow) - A curated list of dedicated TensorFlow resources.
+- [xx025/carrot](https://github.com/xx025/carrot) - Curated navigation directory for practical AI tools and web resources.
+- [terkelg/awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding) - Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.
+- [ty4z2008/Qix](https://github.com/ty4z2008/Qix) - Machine learning, deep learning, PostgreSQL, distributed systems, Node.js, and Golang.
+- [KalyanKS-NLP/llm-engineer-toolkit](https://github.com/KalyanKS-NLP/llm-engineer-toolkit) - A curated list of 120+ LLM libraries category wise.
+- [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) - Curated library of GPT image generation prompts with preview images.
+- [kyrolabs/awesome-langchain](https://github.com/kyrolabs/awesome-langchain) - Curated list of tools and projects built with the LangChain framework.
+- [yzhao062/anomaly-detection-resources](https://github.com/yzhao062/anomaly-detection-resources) - Curated collection of anomaly detection books, papers, videos, and software toolboxes.
+- [ai-collection/ai-collection](https://github.com/ai-collection/ai-collection) - The Generative AI Landscape - A Collection of Awesome Generative AI Applications.
+- [WangRongsheng/awesome-LLM-resources](https://github.com/WangRongsheng/awesome-LLM-resources) - Curated collection of LLM resources covering multimodal generation, agents, coding, training, and inference.
+- [MrNeRF/awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting) - Curated list of papers and resources focused on 3D Gaussian Splatting.
+- [hijkzzz/Awesome-LLM-Strawberry](https://github.com/hijkzzz/Awesome-LLM-Strawberry) - A curated collection of papers and resources on LLM reasoning and OpenAI o1.
+- [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) - Curated list of LLMs, deep learning strategies and tools for financial markets.
+- [mahseema/awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) - Curated list of artificial intelligence tools and applications.
+- [jason718/awesome-self-supervised-learning](https://github.com/jason718/awesome-self-supervised-learning) - A curated list of awesome self-supervised methods.
+- [ikaijua/Awesome-AITools](https://github.com/ikaijua/Awesome-AITools) - Curated collection of AI-related utilities.
+- [lonePatient/awesome-pretrained-chinese-nlp-models](https://github.com/lonePatient/awesome-pretrained-chinese-nlp-models) - Curated list of pretrained Chinese NLP, large language and multimodal models.
+- [xlite-dev/Awesome-LLM-Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) - Curated list of research papers and implementations for LLM and VLM inference.
+- [kelvins/awesome-mlops](https://github.com/kelvins/awesome-mlops) - Curated list of tools and resources for MLOps.
+- [alvinreal/awesome-opensource-ai](https://github.com/alvinreal/awesome-opensource-ai) - Curated list of open-source AI projects, models, tools and infrastructure.
+- [billmei/every-chatgpt-gui](https://github.com/billmei/every-chatgpt-gui) - A comprehensive directory of desktop and web clients for ChatGPT, Claude, and LLMs.
+- [eosphoros-ai/Awesome-Text2SQL](https://github.com/eosphoros-ai/Awesome-Text2SQL) - Curated resources for Text2SQL and related tasks.
+- [jonyzhang2023/awesome-embodied-vla-va-vln](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) - Curated list of research in embodied AI, VLA models, and vision-language navigation.
+- [filipecalegario/awesome-generative-ai](https://github.com/filipecalegario/awesome-generative-ai) - Curated list of generative AI tools, models, and references.
+- [ai-boost/awesome-image-video-prompts](https://github.com/ai-boost/awesome-image-video-prompts) - Curated copy-ready prompts for leading AI video and image models.
+- [Sumanth077/ai-engineering-toolkit](https://github.com/Sumanth077/ai-engineering-toolkit) - A curated list of libraries and frameworks for AI engineers.
+- [Meirtz/Awesome-Context-Engineering](https://github.com/Meirtz/Awesome-Context-Engineering) - Survey and curated list of papers, frameworks and guides on context engineering.
+- [yoloytang/Awesome-LLMs-for-Video-Understanding](https://github.com/yoloytang/Awesome-LLMs-for-Video-Understanding) - Curated list of papers, code and datasets on video understanding with LLMs.
+- [Octoday-Hub/Embodied-AI](https://github.com/Octoday-Hub/Embodied-AI) - Community-driven resource hub for embodied AI, robotics, and research.
+- [jslee02/awesome-robotics-libraries](https://github.com/jslee02/awesome-robotics-libraries) - A curated list of robotics libraries and software.
+- [endymecy/awesome-deeplearning-resources](https://github.com/endymecy/awesome-deeplearning-resources) - A curated list of deep learning papers, tools, and learning materials.
+- [FreedomIntelligence/Awesome-AI4Med](https://github.com/FreedomIntelligence/Awesome-AI4Med) - A curated list of medical LLMs, multimodal systems, and datasets.
+- [i365dev/awesome-seo](https://github.com/i365dev/awesome-seo) - A curated collection of SEO, GEO, and AI search discoverability resources.
+- [FurkanGozukara/Stable-Diffusion](https://github.com/FurkanGozukara/Stable-Diffusion) - A curated list of AI art tools, tutorials, and resources.
+- [MLNLP-World/Top-AI-Conferences-Paper-with-Code](https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code) - A collection of papers with code from top AI conferences.
+- [gjy3035/Awesome-Crowd-Counting](https://github.com/gjy3035/Awesome-Crowd-Counting) - Curated list of resources for crowd counting and analysis.
+- [mbzuai-oryx/Awesome-LLM-Post-training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training) - Curated tutorials, surveys and guides on LLM post-training and reasoning.
+- [yaolifeng0629/Awesome-independent-tools](https://github.com/yaolifeng0629/Awesome-independent-tools) - A collection of the latest tools and resources for independent and AI developers.
+- [benedekrozemberczki/awesome-community-detection](https://github.com/benedekrozemberczki/awesome-community-detection) - A curated list of community detection research papers and implementations.
+- [Yutong-Zhou-cv/Awesome-Text-to-Image](https://github.com/Yutong-Zhou-cv/Awesome-Text-to-Image) - A curated list of resources and papers on text-to-image generation.
+- [eon01/awesome-chatgpt](https://github.com/eon01/awesome-chatgpt) - Curated list of ChatGPT resources, including libraries, SDKs and APIs.
+- [wenhwu/awesome-remote-sensing-change-detection](https://github.com/wenhwu/awesome-remote-sensing-change-detection) - Curated list of datasets and methods for remote sensing change detection.
+- [weihaox/awesome-neural-rendering](https://github.com/weihaox/awesome-neural-rendering) - Curated list of resources for neural rendering and representations.
+- [ChenHsing/Awesome-Video-Diffusion-Models](https://github.com/ChenHsing/Awesome-Video-Diffusion-Models) - Curated list and survey of video diffusion models.
+- [ActiveVisionLab/Awesome-LLM-3D](https://github.com/ActiveVisionLab/Awesome-LLM-3D) - Curated list of multimodal LLM resources in 3D world.
+- [YouMind-OpenLab/awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) - A curated collection of prompts and workflows for Seedance video generation.
+- [wangkai930418/awesome-diffusion-categorized](https://github.com/wangkai930418/awesome-diffusion-categorized) - Curated collection of diffusion model papers categorized by subareas.
+- [tangxyw/RecSysPapers](https://github.com/tangxyw/RecSysPapers) - Collection of industry classics and cutting-edge papers in recommendation, advertising, and search.
+- [HCPLab-SYSU/Embodied_AI_Paper_List](https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List) - Curated list of research papers and resources for embodied AI.
+- [Thinklab-SJTU/awesome-ml4co](https://github.com/Thinklab-SJTU/awesome-ml4co) - Curated list of machine learning papers for combinatorial optimization.
+- [ai4s-research/awesome-ai-for-science](https://github.com/ai4s-research/awesome-ai-for-science) - Curated list of AI tools, libraries, papers, datasets and frameworks for scientific discovery.
+- [leofan90/Awesome-World-Models](https://github.com/leofan90/Awesome-World-Models) - A curated list of papers, code, and resources for world models in AI.
+- [ivan-bilan/The-NLP-Pandect](https://github.com/ivan-bilan/The-NLP-Pandect) - A comprehensive reference for Natural Language Processing topics.
+- [Andrew-Jang/RAGHub](https://github.com/Andrew-Jang/RAGHub) - Community-curated collection of RAG frameworks, projects and resources.
+- [youngfish42/Awesome-FL](https://github.com/youngfish42/Awesome-FL) - Curated academic resources on federated learning: papers, frameworks, datasets and tutorials.
+- [Guang000/Awesome-Dataset-Distillation](https://github.com/Guang000/Awesome-Dataset-Distillation) - Curated list of papers on dataset distillation techniques.
+- [Jack-bo1220/Awesome-Remote-Sensing-Foundation-Models](https://github.com/Jack-bo1220/Awesome-Remote-Sensing-Foundation-Models) - A curated list of remote sensing foundation models.
+- [Gracker/awesome-android-ai-dev-sources](https://github.com/Gracker/awesome-android-ai-dev-sources) - Curated list of tech blogs and resources for Android AI development.
+- [zslucky/awesome-AI-books](https://github.com/zslucky/awesome-AI-books) - Curated collection of AI-related books, PDFs, and learning resources.
+- [mathworks-robotics/awesome-matlab-robotics](https://github.com/mathworks-robotics/awesome-matlab-robotics) - A list of resources for robotics using MATLAB and Simulink.
+- [neomatrix369/awesome-ai-ml-dl](https://github.com/neomatrix369/awesome-ai-ml-dl) - A curated list of resources for AI, machine learning, and deep learning.
+- [zwang4/awesome-machine-learning-in-compilers](https://github.com/zwang4/awesome-machine-learning-in-compilers) - Curated list of research papers on using machine learning for compiler optimization.
+- [amrzv/awesome-colab-notebooks](https://github.com/amrzv/awesome-colab-notebooks) - Collection of Google Colab notebooks for deep learning experiments.
+- [qwdwqfwq/topconf-paper-figure-gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) - A curated gallery of figures and teasers from top machine learning conferences.
+- [lizhe2004/Awesome-LLM-RAG-Application](https://github.com/lizhe2004/Awesome-LLM-RAG-Application) - Curated list of resources for building LLM applications using the RAG pattern.
+- [opendilab/awesome-diffusion-model-in-rl](https://github.com/opendilab/awesome-diffusion-model-in-rl) - Curated list of diffusion model resources for reinforcement learning.
+- [snwfdhmp/awesome-gpt-prompt-engineering](https://github.com/snwfdhmp/awesome-gpt-prompt-engineering) - Curated list of awesome resources for LLM prompt engineering.
+- [HKUSTDial/NL2SQL_Handbook](https://github.com/HKUSTDial/NL2SQL_Handbook) - Continuously updated handbook tracking Text-to-SQL techniques and research.
+- [currentslab/awesome-vector-search](https://github.com/currentslab/awesome-vector-search) - Curated list of vector search libraries, services and research papers.
+- [CHIANGEL/Awesome-LLM-for-RecSys](https://github.com/CHIANGEL/Awesome-LLM-for-RecSys) - Survey and curated papers on large language models for recommender systems.
+- [nivu/ai_all_resources](https://github.com/nivu/ai_all_resources) - A curated list of Best Artificial Intelligence Resources.
+- [felladrin/awesome-ai-web-search](https://github.com/felladrin/awesome-ai-web-search) - List of software for searching the web with AI assistance.
+- [EthicalML/awesome-artificial-intelligence-regulation](https://github.com/EthicalML/awesome-artificial-intelligence-regulation) - Curated map of AI guidelines, principles, ethics codes, standards and regulation.
+- [llm-jp/awesome-japanese-llm](https://github.com/llm-jp/awesome-japanese-llm) - Overview and curated list of Japanese large language models.
+- [Danielskry/Awesome-RAG](https://github.com/Danielskry/Awesome-RAG) - Curated list of Retrieval-Augmented Generation applications and resources.
+- [Yuan-ManX/ai-game-devtools](https://github.com/Yuan-ManX/ai-game-devtools) - A curated list of AI tools for game development including LLMs, world models, and assets.
+- [fendouai/Awesome-TensorFlow-Chinese](https://github.com/fendouai/Awesome-TensorFlow-Chinese) - A curated list of TensorFlow resources in Chinese, including tutorials and projects.
+- [DEEP-PolyU/Awesome-LLM-based-Text2SQL](https://github.com/DEEP-PolyU/Awesome-LLM-based-Text2SQL) - Curated list of LLM text-to-SQL resources.
+- [ATH-MaaS/Awesome-Unified-Multimodal-Models](https://github.com/ATH-MaaS/Awesome-Unified-Multimodal-Models) - Awesome Unified Multimodal Models.
+- [VILA-Lab/Awesome-DLMs](https://github.com/VILA-Lab/Awesome-DLMs) - The official GitHub repo for the survey paper "A Survey on Diffusion Language Models".
+- [liliu-avril/Awesome-Segment-Anything](https://github.com/liliu-avril/Awesome-Segment-Anything) - Comprehensive survey and resource list for the Segment Anything Model.
+- [matteocourthoud/awesome-causal-inference](https://github.com/matteocourthoud/awesome-causal-inference) - A curated list of causal inference libraries, resources, and applications.
+- [602387193c/ComfyUI-wiki](https://github.com/602387193c/ComfyUI-wiki) - A wiki collecting ComfyUI workflows, resources, tutorials, and knowledge.
+- [Eternaldeath/AIProductHome](https://github.com/Eternaldeath/AIProductHome) - A curated list collecting various AI products and tools.
+- [uncbiag/Awesome-Foundation-Models](https://github.com/uncbiag/Awesome-Foundation-Models) - Curated list of foundation models for vision and language tasks.
+- [gpu-mode/awesomeMLSys](https://github.com/gpu-mode/awesomeMLSys) - Curated list for onboarding into ML systems.
+- [PRIV-Creation/Awesome-Controllable-T2I-Diffusion-Models](https://github.com/PRIV-Creation/Awesome-Controllable-T2I-Diffusion-Models) - A collection of resources on controllable text-to-image diffusion models.
+- [Neph0s/awesome-llm-role-playing-with-persona](https://github.com/Neph0s/awesome-llm-role-playing-with-persona) - A curated list of resources and tools for building LLM role-playing personas.
+- [neurreps/awesome-neural-geometry](https://github.com/neurreps/awesome-neural-geometry) - A curated collection of academic papers and resources on the mathematical geometry of neural networks.
+- [zacharywhitley/awesome-ocr](https://github.com/zacharywhitley/awesome-ocr) - Curated list of deep learning resources for optical character recognition.
+- [worldbench/awesome-3d-4d-world-models](https://github.com/worldbench/awesome-3d-4d-world-models) - Survey and curated list of 3D and 4D world modeling research for embodied AI.
+- [yyysjz1997/Awesome-TimeSeries-SpatioTemporal-Diffusion-Model](https://github.com/yyysjz1997/Awesome-TimeSeries-SpatioTemporal-Diffusion-Model) - Curated paper list and survey of diffusion models for time series and spatio-temporal forecasting.
+- [CelaDaniel/free-ai-resources-x](https://github.com/CelaDaniel/free-ai-resources-x) - A curated collection of free AI tools, APIs, datasets, and learning resources.
+
+**Research, security & evaluation lists**
+
+- [ContextJet-ai/awesome-llm-observability](https://github.com/ContextJet-ai/awesome-llm-observability) - 50+ LLM observability tools plus 26 runnable agent skills.
+- [thinkwee/AgentsMeetRL](https://github.com/thinkwee/AgentsMeetRL) - Curated list of agentic reinforcement learning papers and projects.
+- [opendilab/awesome-RLHF](https://github.com/opendilab/awesome-RLHF) - Curated list of reinforcement learning with human feedback resources.
+- [ottosulin/awesome-ai-security](https://github.com/ottosulin/awesome-ai-security) - Curated resources for AI security research.
+- [subinium/Awesome-Scientific-LLM-Benchmarks](https://github.com/subinium/Awesome-Scientific-LLM-Benchmarks) - Accuracy-first list of benchmarks for evaluating LLMs on scientific reasoning.
+- [BerSecHub/awesome-ai-red-team](https://github.com/BerSecHub/awesome-ai-red-team) - Definitive resource list for offensive AI security and LLM red teaming.
+- [awelist/awesome-ai-benchmarks-evaluation](https://github.com/awelist/awesome-ai-benchmarks-evaluation) - Curated list of AI benchmarks, evaluation tools, datasets, and leaderboards.
+- [anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection](https://github.com/anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection) - Free AI security resources: pentesting roadmap and prompt-injection tools.
+- [GT-RIPL/Awesome-LLM-Robotics](https://github.com/GT-RIPL/Awesome-LLM-Robotics) - Comprehensive list of papers using LLMs and VLMs for robotics and RL.
+- [yenanjing/awesome-ai-for-science](https://github.com/yenanjing/awesome-ai-for-science) - Curated list of AI projects automating scientific research and discovery.
+- [JShollaj/awesome-llm-interpretability](https://github.com/JShollaj/awesome-llm-interpretability) - Curated list of LLM interpretability tools, papers and resources.
+- [scadastrangelove/awesome-ai-security-tools](https://github.com/scadastrangelove/awesome-ai-security-tools) - Curated list of public, research and commercial AI security tools.
+- [ydyjya/Awesome-LLM-Safety](https://github.com/ydyjya/Awesome-LLM-Safety) - Curated list of LLM safety papers, articles and resources.
+- [ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts) - Curated prompts, frameworks and papers for LLMs and agents.
+- [jphall663/awesome-machine-learning-interpretability](https://github.com/jphall663/awesome-machine-learning-interpretability) - Curated list of awesome responsible machine learning resources.
+- [atfortes/Awesome-LLM-Reasoning](https://github.com/atfortes/Awesome-LLM-Reasoning) - Curated list of resources on LLM reasoning from chain-of-thought to modern models.
+- [YanjieZe/awesome-humanoid-robot-learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning) - A curated list of papers and resources on humanoid robot learning.
+- [guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising](https://github.com/guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising) - Curated deep learning papers for search, recommendation, and advertising.
+- [TsinghuaC3I/Awesome-RL-for-LRMs](https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs) - A curated list and survey of reinforcement learning for large reasoning models.
+- [Shichun-Liu/Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List) - Curated list of papers from the survey Memory in the Age of AI Agents.
+- [AI-Efficiency/Awesome-Model-Quantization](https://github.com/AI-Efficiency/Awesome-Model-Quantization) - A curated list of papers, benchmarks, and tools for model quantization.
+- [AmberLJC/LLMSys-PaperList](https://github.com/AmberLJC/LLMSys-PaperList) - Curated list of large language model systems research papers.
+- [zjukg/KG-LLM-Papers](https://github.com/zjukg/KG-LLM-Papers) - Curated list of papers integrating knowledge graphs and large language models.
+- [Xnhyacinth/Awesome-LLM-Long-Context-Modeling](https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling) - Curated papers and blogs on long-context modeling for LLMs.
+- [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) - Curated list of reverse-engineering tools and learning resources.
+- [3D-Vision-World/awesome-NeRF-and-3DGS-SLAM](https://github.com/3D-Vision-World/awesome-NeRF-and-3DGS-SLAM) - Aggregates papers, code and videos on NeRF and 3D Gaussian Splatting for SLAM.
+- [CryptoAILab/Awesome-LM-SSP](https://github.com/CryptoAILab/Awesome-LM-SSP) - A curated reading list for large models safety, security, and privacy.
+- [Kobaayyy/Awesome-CVPR2026-CVPR2025-CVPR2024-CVPR2021-CVPR2020-Low-Level-Vision](https://github.com/Kobaayyy/Awesome-CVPR2026-CVPR2025-CVPR2024-CVPR2021-CVPR2020-Low-Level-Vision) - Collection of papers and code for CVPR low-level vision.
+- [huhusmang/Awesome-LLMs-for-Vulnerability-Detection](https://github.com/huhusmang/Awesome-LLMs-for-Vulnerability-Detection) - Curated index of research on LLMs for software vulnerability detection.
+- [OpenMOSS/Awesome-WAM](https://github.com/OpenMOSS/Awesome-WAM) - Curated collection of papers, explainers, and resources on World Action Models for embodied AI.
+- [jiep/offensive-ai-compilation](https://github.com/jiep/offensive-ai-compilation) - Curated list of resources covering offensive AI and adversarial machine learning.
+- [fahadshamshad/awesome-transformers-in-medical-imaging](https://github.com/fahadshamshad/awesome-transformers-in-medical-imaging) - Curated collection of resources on Transformers in medical imaging.
+- [TSCenter/awesome-time-series-papers](https://github.com/TSCenter/awesome-time-series-papers) - Curated list of time series papers and code from top AI venues.
+- [TheShadow29/awesome-grounding](https://github.com/TheShadow29/awesome-grounding) - Curated list of visual grounding research papers.
+- [Kim-Hammar/awesome-rl-for-cybersecurity](https://github.com/Kim-Hammar/awesome-rl-for-cybersecurity) - A curated list of resources for reinforcement learning in cybersecurity.
+- [heathersherry/Knowledge-Graph-Tutorials-and-Papers](https://github.com/heathersherry/Knowledge-Graph-Tutorials-and-Papers) - A curated collection of tutorials and papers about knowledge graphs.
+- [983632847/Awesome-Multimodal-Object-Tracking](https://github.com/983632847/Awesome-Multimodal-Object-Tracking) - Curated list tracking research progress in multimodal single-object tracking.
+- [yueliu1999/Awesome-Deep-Graph-Clustering](https://github.com/yueliu1999/Awesome-Deep-Graph-Clustering) - Curated list of deep graph clustering methods with papers, code and datasets.
+- [darbra/awesome-ai-reverse](https://github.com/darbra/awesome-ai-reverse) - Curated list of AI reverse engineering tools and resources.
+
+**General lists**
+
+- [vonzosten/awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) - An index of the LangChain + LangGraph ecosystem: concepts, projects, tools, templates, and guides for LLM & multi-agent apps.
+- [VoltAgent/awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers) - A curated collection of AI agent research papers released in 2026, covering agent engineering, memory, evaluation, workflows, and autonomous.
+- [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) - Curated collection of remote MCP servers.
+- [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 74 game-dev skills for AI coding agents - Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LOVE, Roblox.
+- [momozi1996/awesome-ai-persona-skills](https://github.com/momozi1996/awesome-ai-persona-skills) - A continuously updated collection of 100+ persona-distillation skills (celebrities, directors, forum legends, classical texts, anime, workplace, relationships) with multi-agent systems.
+- [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) - A curated list of plugins for DeepSeek Harness (dsh).
+- [LLMQuant/awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents) - Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution.
+- [GitHubDaily/GitHubDaily](https://github.com/GitHubDaily/GitHubDaily) - Curated list of interesting and useful GitHub open-source projects.
+- [nhivp/Awesome-Embedded](https://github.com/nhivp/Awesome-Embedded) - A curated list of awesome embedded programming.
+- [agmmnn/awesome-blender](https://github.com/agmmnn/awesome-blender) - Curated list of Blender add-ons, extensions, AI tools, and 3D resources.
+- [sindresorhus/awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) - Awesome list for ChatGPT and related AI tools.
+- [reorx/awesome-chatgpt-api](https://github.com/reorx/awesome-chatgpt-api) - Curated list of apps and tools that allow users to configure their own API keys.
+- [eseckel/ai-for-grant-writing](https://github.com/eseckel/ai-for-grant-writing) - Curated resources for using LLMs to write more competitive grant applications.
+- [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) - A curated list of tools and resources for reverse engineering various platforms.
+- [latentcat/latentbox](https://github.com/latentcat/latentbox) - A collection of awesome-lists for AI, creativity and art.
+- [vmayoral/ros-robotics-companies](https://github.com/vmayoral/ros-robotics-companies) - A curated list of robotics companies using the Robot Operating System (ROS and ROS 2).
+- [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life) - A list of free resources for developers.
+- [knmcguire/best-of-robot-simulators](https://github.com/knmcguire/best-of-robot-simulators) - A curated best-of list of robot simulators, regenerated weekly.
+- [ashishps1/awesome-engineering-articles](https://github.com/ashishps1/awesome-engineering-articles) - A curated collection of 300+ engineering blog articles from top tech companies.
+- [alexgaoth/awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered) - Curated list of 17,000+ open-source tools built by reverse engineering closed systems.
+- [DasterProkio/awesome-ai-companion](https://github.com/DasterProkio/awesome-ai-companion) - A curated list of open-source AI companions and desktop pets.
+- [curieuxjy/Awesome_Quadrupedal_Robots](https://github.com/curieuxjy/Awesome_Quadrupedal_Robots) - An awesome list of quadrupedal robots.
+- [BaiShuanghao/Awesome-Robotics-Manipulation](https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation) - Comprehensive list of robot manipulation papers, codes, and related websites.
+- [jiahaoli57/Call-for-Reviewers](https://github.com/jiahaoli57/Call-for-Reviewers) - Aggregates 'call for reviewers' links from top CS/ML/AI conferences.
+- [shaypal5/awesome-twitter-data](https://github.com/shaypal5/awesome-twitter-data) - A list of Twitter datasets and related resources.
+- [AxiomeCG/awesome-threejs](https://github.com/AxiomeCG/awesome-threejs) - Curated list of ThreeJS resources for creative coding and generative graphics.
+- [reacher-z/Awesome-CUA](https://github.com/reacher-z/Awesome-CUA) - Open, source-backed catalog of computer-use agents: reviewed papers, GUI models, datasets, benchmarks, tools, and reusable data.

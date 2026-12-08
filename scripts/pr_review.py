@@ -79,9 +79,10 @@ def sh(*args, stdin_text=None):
 
 
 def parse_added_readme_entries(diff):
-    """Added `owner/repo` entries from the README.md hunks of a unified diff.
+    """Added `owner/repo` entries from the README.md and categories/*.md hunks.
 
-    Only lines added under a `+++ b/README.md` file section count, so the
+    Only lines added under a `+++ b/README.md` or `+++ b/categories/...md`
+    file section count, so the
     `+++` header lines and other files' additions are ignored. Order is
     preserved, duplicates removed.
     """
@@ -89,7 +90,9 @@ def parse_added_readme_entries(diff):
     in_readme = False
     for line in (diff or "").splitlines():
         if line.startswith("+++ "):
-            in_readme = line.strip() == "+++ b/README.md"
+            path = line.strip()[len("+++ b/"):]
+            in_readme = line.startswith("+++ b/") and (
+                path == "README.md" or (path.startswith("categories/") and path.endswith(".md")))
             continue
         if line.startswith("diff --git "):
             in_readme = False
@@ -330,7 +333,7 @@ def main() -> None:
 
     prompt = (
         f"You are reviewing a pull request on {OWNER}/{REPO}. "
-        "If it looks like a curated awesome-list of AI agent tools (mostly README.md entries), "
+        "If it looks like a curated awesome-list of AI agent tools (mostly entries in categories/*.md or README.md), "
         "apply the README rules below; otherwise review it as a normal code/docs change.\n\n"
         f"PR #{pr}: {meta.get('title', '')}\n"
         f"By: {author} | +{meta.get('additions', 0)} -{meta.get('deletions', 0)} | "

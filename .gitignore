@@ -4,5 +4,7 @@ node_modules/
 web/public/data.json
 web/public/sitemap.xml
 web/public/robots.txt
+web/public/llms.txt
+web/public/*.md
 # built site; deployed to GitHub Pages by .github/workflows/site.yml
 web/dist/

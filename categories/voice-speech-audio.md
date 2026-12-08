@@ -1,0 +1,288 @@
+## Voice, Speech & Audio
+
+<p><a href="../README.md#contents">← All categories</a> · <a href="https://tayyabimam1.github.io/awesome-ai-agent-stack/voice-speech-audio.html">Browse ranked by stars</a></p>
+
+*Speech-to-text, text-to-speech and voice agents.*
+
+**Speech-to-text**
+
+- [openai/whisper](https://github.com/openai/whisper) - Robust Speech Recognition via Large-Scale Weak Supervision.
+- [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) - Port of OpenAI's Whisper model in C/C++.
+- [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) - Faster Whisper transcription with CTranslate2.
+- [m-bain/whisperX](https://github.com/m-bain/whisperX) - WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization).
+- [NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA's toolkit for building production ASR, TTS, and conversational AI.
+- [modelscope/FunASR](https://github.com/modelscope/FunASR) - Alibaba's industrial-grade speech recognition toolkit for production ASR.
+- [facebookresearch/seamless_communication](https://github.com/facebookresearch/seamless_communication) - Foundational models for state-of-the-art speech and text translation.
+- [QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice) - Multilingual ASR with language ID, emotion and audio-event detection.
+- [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) - Offline ASR, TTS, diarization, VAD and enhancement via ONNX Runtime.
+- [k2-fsa/sherpa](https://github.com/k2-fsa/sherpa) - Speech-to-text server framework built on next-gen Kaldi.
+- [speechbrain/speechbrain](https://github.com/speechbrain/speechbrain) - PyTorch toolkit for ASR, diarization and speech processing.
+- [alphacep/vosk-api](https://github.com/alphacep/vosk-api) - Offline speech recognition for mobile, Raspberry Pi and servers.
+- [espnet/espnet](https://github.com/espnet/espnet) - End-to-end speech processing toolkit for ASR, TTS and translation.
+- [PaddlePaddle/PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) - Speech toolkit: streaming ASR/TTS, punctuation, speaker verification.
+- [argmaxinc/argmax-oss-swift](https://github.com/argmaxinc/argmax-oss-swift) - On-device speech AI for Apple Silicon (WhisperKit).
+- [collabora/WhisperLive](https://github.com/collabora/WhisperLive) - A nearly-live implementation of OpenAI Whisper.
+- [speaches-ai/speaches](https://github.com/speaches-ai/speaches) - OpenAI-compatible speech-to-text and text-to-speech inference server.
+- [ahmetoner/whisper-asr-webservice](https://github.com/ahmetoner/whisper-asr-webservice) - Whisper ASR exposed as a webservice API.
+- [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) - Low-latency speech-to-text with VAD and wake-word activation.
+- [linto-ai/whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) - Multilingual ASR with word-level timestamps and confidence scores.
+- [HaujetZhao/CapsWriter-Offline](https://github.com/HaujetZhao/CapsWriter-Offline) - Offline hotkey-driven dictation app with high accuracy and low latency.
+- [moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine) - Very low-latency speech-to-text for voice agents and interfaces.
+- [Picovoice/cheetah](https://github.com/Picovoice/cheetah) - On-device streaming speech-to-text engine.
+- [Picovoice/leopard](https://github.com/Picovoice/leopard) - On-device speech-to-text engine for private local transcription.
+- [kyutai-labs/hibiki](https://github.com/kyutai-labs/hibiki) - Simultaneous speech translation that adapts its flow as you speak.
+- [wenet-e2e/wenet](https://github.com/wenet-e2e/wenet) - Production-first, production-ready end-to-end speech recognition toolkit.
+- [k2-fsa/icefall](https://github.com/k2-fsa/icefall) - Recipes and training pipelines for next-gen Kaldi speech models.
+- [QuentinFuxa/WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) - Real-time local speech-to-text with streaming ASR and speaker diarization.
+- [Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio) - Text-to-speech, speech-to-text and speech-to-speech library built on Apple MLX.
+- [thewh1teagle/vibe](https://github.com/thewh1teagle/vibe) - Offline desktop app for transcribing audio and video with Whisper.
+- [MahmoudAshraf97/whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) - Whisper-based speech recognition with speaker diarization.
+- [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio) - CoreML speech-to-text, text-to-speech and diarization models for Apple apps.
+- [jhj0517/Whisper-WebUI](https://github.com/jhj0517/Whisper-WebUI) - Web UI for generating and translating subtitles with Whisper models.
+- [cjpais/Handy](https://github.com/cjpais/Handy) - Offline, extensible speech-to-text desktop app.
+- [zachlatta/freeflow](https://github.com/zachlatta/freeflow) - Free, fast dictation app; an open alternative to Wispr Flow.
+- [chidiwilliams/buzz](https://github.com/chidiwilliams/buzz) - Offline audio transcription and translation on a personal computer, powered by OpenAI's Whisper.
+- [WEIFENG2333/VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) - LLM-based tool that transcribes, segments, corrects and translates video subtitles.
+- [Uberi/speech_recognition](https://github.com/Uberi/speech_recognition) - Python speech recognition module supporting several online and offline engines and APIs.
+- [nl8590687/ASRT_SpeechRecognition](https://github.com/nl8590687/ASRT_SpeechRecognition) - A deep-learning-based Chinese speech recognition system.
+- [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk) - Voice-to-text app for macOS, an open-source alternative to Superwhisper and Wispr Flow.
+- [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation app for macOS, Windows, and Linux.
+- [TalAter/annyang](https://github.com/TalAter/annyang) - Speech recognition library for adding voice commands to websites.
+- [modelscope/FunClip](https://github.com/modelscope/FunClip) - FunASR-based video transcription, subtitle generation and LLM-assisted clipping with a Gradio UI.
+- [buxuku/SmartSub](https://github.com/buxuku/SmartSub) - Desktop app that generates, translates and dubs video subtitles with local Whisper and FunASR.
+- [jianchang512/stt](https://github.com/jianchang512/stt) - Offline local tool for speech-to-text transcription of audio and video files.
+- [tmoroney/auto-subs](https://github.com/tmoroney/auto-subs) - On-device subtitle generation that connects to DaVinci Resolve, Premiere and After Effects.
+- [cmusphinx/pocketsphinx](https://github.com/cmusphinx/pocketsphinx) - Small speech recognizer library with Python bindings.
+- [SakiRinn/LiveCaptions-Translator](https://github.com/SakiRinn/LiveCaptions-Translator) - Real-time audio and speech translation tool based on Windows LiveCaptions.
+- [IAHispano/Applio](https://github.com/IAHispano/Applio) - High-quality voice conversion tool focused on ease of use and performance.
+- [QwenLM/Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) - Open-source multilingual ASR models from Qwen with language detection and timestamp prediction.
+- [WEIFENG2333/AsrTools](https://github.com/WEIFENG2333/AsrTools) - Batch voice-to-text tool with a user-friendly interface requiring no GPU.
+- [wendy7756/AI-Video-Transcriber](https://github.com/wendy7756/AI-Video-Transcriber) - Tool to transcribe and summarize videos and podcasts using AI.
+- [matthartman/ghost-pepper](https://github.com/matthartman/ghost-pepper) - Private on-device voice models for speech-to-text and meeting transcription on macOS.
+- [rishikanthc/Scriberr](https://github.com/rishikanthc/Scriberr) - Self-hosted AI audio transcription.
+- [Starmel/OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper) - macOS dictation app built on Whisper and Parakeet speech models.
+- [pluja/anysub](https://github.com/pluja/anysub) - Turn audio and video into subtitles with an easy-to-use web UI.
+- [CheshireCC/faster-whisper-GUI](https://github.com/CheshireCC/faster-whisper-GUI) - PySide6 desktop GUI for faster-whisper transcription.
+- [facebookresearch/omnilingual-asr](https://github.com/facebookresearch/omnilingual-asr) - Multilingual speech recognition model for over 1600 languages.
+- [yetone/voice-input-src](https://github.com/yetone/voice-input-src) - Voice input source for AI agents.
+- [OpenMOSS/MOSS-Transcribe-Diarize](https://github.com/OpenMOSS/MOSS-Transcribe-Diarize) - 0.9B model for long-form transcription in 50+ languages with speaker diarization and timestamps.
+- [kaixxx/noScribe](https://github.com/kaixxx/noScribe) - GUI application for automated audio transcription using Whisper and speaker diarization.
+- [handy-computer/transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) - ggml speech-to-text inference covering 16+ model families.
+- [schibsted/WAAS](https://github.com/schibsted/WAAS) - Whisper as a Service: GUI and API with queuing for OpenAI Whisper.
+- [FireRedTeam/FireRedASR](https://github.com/FireRedTeam/FireRedASR) - Open-source industrial-grade ASR models for Mandarin, Chinese dialects, and English.
+- [kadirnar/whisper-plus](https://github.com/kadirnar/whisper-plus) - A faster, smarter implementation of Whisper for speech-to-text.
+- [TypeWhisper/typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac) - Local speech-to-text for macOS with on-device AI, fully private, optional cloud.
+- [k2-fsa/sherpa-ncnn](https://github.com/k2-fsa/sherpa-ncnn) - Real-time speech recognition and voice activity detection library supporting multiple platforms.
+- [peteonrails/voxtype](https://github.com/peteonrails/voxtype) - Push-to-talk voice-to-text dictation for Wayland compositors, running offline.
+- [royshil/obs-localvocal](https://github.com/royshil/obs-localvocal) - OBS plugin for local speech recognition and live captioning with Whisper.
+- [Muesli-HQ/muesli](https://github.com/Muesli-HQ/muesli) - Local meeting transcription and dictation app for macOS that works with agents.
+- [amicalhq/amical](https://github.com/amicalhq/amical) - Open-source, local-first AI dictation app that works offline.
+- [espressif/esp-sr](https://github.com/espressif/esp-sr) - Speech recognition software.
+- [stepfun-ai/Step-Audio2](https://github.com/stepfun-ai/Step-Audio2) - End-to-end multimodal model for audio understanding and conversation.
+- [beyondcode/writeout.ai](https://github.com/beyondcode/writeout.ai) - Web app for transcribing and translating audio files for free.
+- [McCloudS/subgen](https://github.com/McCloudS/subgen) - Automatically generate subtitles from media using OpenAI Whisper.
+- [nyrahealth/CrisperWhisper](https://github.com/nyrahealth/CrisperWhisper) - Speech transcription model with verbatim or cleaned-up output and word-level timestamps.
+- [zackees/transcribe-anything](https://github.com/zackees/transcribe-anything) - Whisper-based transcription app with multiple backends for local files and URLs.
+- [Softcatala/whisper-ctranslate2](https://github.com/Softcatala/whisper-ctranslate2) - A Whisper command line client compatible with the OpenAI client using CTranslate2.
+- [ratwithacompiler/OBS-captions-plugin](https://github.com/ratwithacompiler/OBS-captions-plugin) - A closed captioning plugin for OBS using Google Speech Recognition.
+- [yeyupiaoling/VoiceprintRecognition-Pytorch](https://github.com/yeyupiaoling/VoiceprintRecognition-Pytorch) - Provides voiceprint recognition models like EcapaTdnn and ResNetSE for speaker identification.
+- [goodroot/hyprwhspr](https://github.com/goodroot/hyprwhspr) - Native system-wide speech-to-text dictation for Linux desktops.
+- [soniqo/speech-swift](https://github.com/soniqo/speech-swift) - On-device speech toolkit for Apple Silicon with ASR, TTS, and diarization.
+- [aTrainTranscription/aTrain](https://github.com/aTrainTranscription/aTrain) - GUI application for offline speech transcription and speaker diarization.
+- [Kieirra/murmure](https://github.com/Kieirra/murmure) - Fully local, private speech-to-text with LLM post-processing.
+- [xzf-thu/Mega-ASR](https://github.com/xzf-thu/Mega-ASR) - Foundation ASR model for robust speech recognition in real-world acoustic conditions.
+- [Saik0s/Whisperboard](https://github.com/Saik0s/Whisperboard) - Open-source iOS app for high-quality voice transcription.
+- [pykaldi/pykaldi](https://github.com/pykaldi/pykaldi) - Python wrapper for the Kaldi speech recognition toolkit.
+- [voquill/voquill](https://github.com/voquill/voquill) - Open source voice dictation using Whisper.
+- [VocaHQ/vocalinux](https://github.com/VocaHQ/vocalinux) - Offline voice dictation software for Linux using speech-to-text engines.
+- [HumeAI/tada](https://github.com/HumeAI/tada) - Open source speech language model for speech understanding and generation tasks.
+- [TensorSpeech/TensorFlowASR](https://github.com/TensorSpeech/TensorFlowASR) - TensorFlow 2 library for end-to-end automatic speech recognition with streaming support.
+- [nomily-ai/nomily-app](https://github.com/nomily-ai/nomily-app) - BYOK voice recording app with ASR, diarization, and AI summaries.
+- [dimastatz/whisper-flow](https://github.com/dimastatz/whisper-flow) - Real-time transcription framework using OpenAI Whisper.
+- [233stone/vocotype-cli](https://github.com/233stone/vocotype-cli) - A local privacy-safe voice input tool that converts speech to text and inputs it automatically.
+
+**Text-to-speech & voice cloning**
+
+- [RVC-Boss/GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) - 1 min voice data can also be used to train a good TTS model! (few shot voice cloning).
+- [jamiepine/voicebox](https://github.com/jamiepine/voicebox) - The open-source AI voice studio. Clone, dictate, create.
+- [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) - Open-Source Frontier Voice AI.
+- [2noise/ChatTTS](https://github.com/2noise/ChatTTS) - A generative speech model for daily dialogue.
+- [index-tts/index-tts](https://github.com/index-tts/index-tts) - An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System.
+- [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) - State-of-the-art open-source text-to-speech with rapid voice cloning.
+- [espeak-ng/espeak-ng](https://github.com/espeak-ng/espeak-ng) - Compact open-source speech synthesizer for 100+ languages and accents.
+- [SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) - Flow-matching TTS with faithful zero-shot voice cloning from short samples.
+- [KittenML/KittenTTS](https://github.com/KittenML/KittenTTS) - State-of-the-art TTS under 25MB for CPU and edge devices.
+- [rany2/edge-tts](https://github.com/rany2/edge-tts) - Use Microsoft Edge neural TTS voices from Python with no API key.
+- [yxlllc/DDSP-SVC](https://github.com/yxlllc/DDSP-SVC) - Real-time end-to-end singing voice conversion based on DDSP.
+- [RVC-Project/Retrieval-based-Voice-Conversion-WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - Train a voice conversion model on 10 minutes of audio via web UI.
+- [edwko/OuteTTS](https://github.com/edwko/OuteTTS) - Lightweight interface for the OuteTTS 0.5B/1B voice-cloning models.
+- [QwenLM/Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) - Streaming TTS with voice cloning and natural-language voice design.
+- [KoljaB/RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) - Convert text to speech in realtime with low latency.
+- [snakers4/silero-models](https://github.com/snakers4/silero-models) - Pre-trained TTS models with a simple one-line inference API.
+- [canopyai/Orpheus-TTS](https://github.com/canopyai/Orpheus-TTS) - Llama-based TTS with emotion tags and ~200ms streaming latency.
+- [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) - SOTA open-source TTS with zero-shot voice cloning and emotion control.
+- [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) - Multilingual voice generation with full inference, training and deployment stack.
+- [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) - High-quality voice-cloning TTS supporting 600+ languages.
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) - Fully-local ElevenLabs alternative: cloning, dubbing, dictation, audiobooks.
+- [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) - Convert ebooks to audiobooks with TTS and voice cloning.
+- [kadirnar/voicehub](https://github.com/kadirnar/voicehub) - Unified inference interface across many open TTS models.
+- [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) - Tokenizer-free multilingual text-to-speech model with voice design and cloning.
+- [OpenMOSS/MOSS-TTS](https://github.com/OpenMOSS/MOSS-TTS) - Open-source model family for long-form speech and dialogue synthesis.
+- [OpenMOSS/MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) - 100M-parameter multilingual TTS model for real-time CPU inference.
+- [WhisperSpeech/WhisperSpeech](https://github.com/WhisperSpeech/WhisperSpeech) - Open-source text-to-speech system built by inverting Whisper.
+- [devnen/Chatterbox-TTS-Server](https://github.com/devnen/Chatterbox-TTS-Server) - Self-hosted server and web UI for the Chatterbox TTS model.
+- [shirohata/vc-rs](https://github.com/shirohata/vc-rs) - Real-time RVC voice changer in Rust with GUI and VST3 plugin.
+- [Turing-Mirror/RVC-Fabric](https://github.com/Turing-Mirror/RVC-Fabric) - RVC voice changer studio with a modern GUI.
+- [w-okada/voice-changer](https://github.com/w-okada/voice-changer) - App that changes your voice in real time while you speak.
+- [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) - Clone a voice in five seconds to generate arbitrary speech in real-time.
+- [babysor/MockingBird](https://github.com/babysor/MockingBird) - Voice cloning tool to generate real-time speech from short audio samples.
+- [kyutai-labs/pocket-tts](https://github.com/kyutai-labs/pocket-tts) - Small text-to-speech model designed to run on a CPU.
+- [voicepaw/so-vits-svc-fork](https://github.com/voicepaw/so-vits-svc-fork) - Fork of so-vits-svc for voice conversion with real-time support and an improved interface.
+- [santinic/audiblez](https://github.com/santinic/audiblez) - Generate audiobooks from e-books using text-to-speech models.
+- [fishaudio/Bert-VITS2](https://github.com/fishaudio/Bert-VITS2) - VITS2 text-to-speech backbone using a multilingual BERT.
+- [jasonppy/VoiceCraft](https://github.com/jasonppy/VoiceCraft) - Zero-shot speech editing and text-to-speech for in-the-wild audio.
+- [netease-youdao/EmotiVoice](https://github.com/netease-youdao/EmotiVoice) - Multi-voice, prompt-controlled text-to-speech engine.
+- [boson-ai/higgs-audio](https://github.com/boson-ai/higgs-audio) - Text-audio foundation model from Boson AI.
+- [jianchang512/ChatTTS-ui](https://github.com/jianchang512/ChatTTS-ui) - Local web interface and API for ChatTTS text-to-speech synthesis.
+- [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy) - Python tool that turns multimodal content into multilingual podcast-style audio conversations.
+- [neuphonic/neutts](https://github.com/neuphonic/neutts) - On-device text-to-speech model by Neuphonic.
+- [denizsafak/abogen](https://github.com/denizsafak/abogen) - Generates audiobooks from EPUB, PDF and text files with synchronized captions.
+- [LokerL/tts-vue](https://github.com/LokerL/tts-vue) - Desktop text-to-speech application built with Electron, Vue, and Microsoft Speech Synthesis.
+- [remsky/Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) - Dockerized OpenAI-compatible API for Kokoro-82M text-to-speech on CPU, AMD and NVIDIA GPUs.
+- [ysharma3501/LuxTTS](https://github.com/ysharma3501/LuxTTS) - Text-to-speech voice cloning model that runs at 150x realtime.
+- [MoonInTheRiver/DiffSinger](https://github.com/MoonInTheRiver/DiffSinger) - Singing voice synthesis and text-to-speech via a shallow diffusion mechanism (AAAI 2022).
+- [jing332/tts-server-android](https://github.com/jing332/tts-server-android) - Android system text-to-speech app with custom HTTP requests and support for other local TTS engines.
+- [pnnbao97/VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) - Vietnamese text-to-speech with instant voice cloning and real-time CPU inference.
+- [rsxdalv/TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI) - WebUI for various TTS models.
+- [MisoLabsAI/MisoTTS](https://github.com/MisoLabsAI/MisoTTS) - Emotive 8-billion-parameter text-to-speech model.
+- [AutoArk/GPA](https://github.com/AutoArk/GPA) - One small model that handles speech recognition, text-to-speech and voice conversion.
+- [KevinWang676/Bark-Voice-Cloning](https://github.com/KevinWang676/Bark-Voice-Cloning) - Voice cloning with Bark optimized for Chinese speech.
+- [ag2s20150909/TTS](https://github.com/ag2s20150909/TTS) - A Java-based text-to-speech implementation.
+- [pndurette/gTTS](https://github.com/pndurette/gTTS) - Python library and CLI tool to interface with Google Translate's text-to-speech API.
+- [6drf21e/ChatTTS_colab](https://github.com/6drf21e/ChatTTS_colab) - One-click ChatTTS deployment with streaming output, voice selection and multi-role long audio.
+- [nateshmbhat/pyttsx3](https://github.com/nateshmbhat/pyttsx3) - Offline text-to-speech library for Python.
+- [Edge0-AI/Audio8_TTS](https://github.com/Edge0-AI/Audio8_TTS) - Compact-scale text-to-speech model.
+- [erew123/alltalk_tts](https://github.com/erew123/alltalk_tts) - A comprehensive text-to-speech solution with advanced narrator features based on Coqui TTS.
+- [cosin2077/easyVoice](https://github.com/cosin2077/easyVoice) - Open-source text-to-speech tool supporting very long texts and multi-role voiceover.
+- [leemysw/yovoice](https://github.com/leemysw/yovoice) - Offline local studio for TTS, voice cloning and music generation on macOS and Windows.
+- [DigitalPhonetics/IMS-Toucan](https://github.com/DigitalPhonetics/IMS-Toucan) - A controllable and fast text-to-speech toolkit for over 7000 languages.
+- [RHVoice/RHVoice](https://github.com/RHVoice/RHVoice) - Free open-source speech synthesizer for Russian and other languages.
+- [High-Logic/Genie-TTS](https://github.com/High-Logic/Genie-TTS) - GPT-SoVITS ONNX inference engine and model converter for text-to-speech and voice cloning.
+- [ThioJoe/Auto-Synced-Translated-Dubs](https://github.com/ThioJoe/Auto-Synced-Translated-Dubs) - Translates subtitles and builds a dubbed audio track with AI voices synced to the timings.
+- [vibevoice-community/VibeVoice](https://github.com/vibevoice-community/VibeVoice) - Community fork of VibeVoice for expressive long-form conversational speech synthesis.
+- [ekwek1/soprano](https://github.com/ekwek1/soprano) - Instant, ultra-realistic text-to-speech generation library.
+- [Tencent-Hunyuan/AuK](https://github.com/Tencent-Hunyuan/AuK) - Open foundation model for speech generation and editing.
+- [Enemyx-net/VibeVoice-ComfyUI](https://github.com/Enemyx-net/VibeVoice-ComfyUI) - ComfyUI integration for VibeVoice text-to-speech and voice synthesis.
+- [andimarafioti/faster-qwen3-tts](https://github.com/andimarafioti/faster-qwen3-tts) - Real-time text-to-speech system using Qwen3-TTS.
+- [OpenMOSS/MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) - Multilingual model for long-form multi-speaker dialogue speech with zero-shot voice cloning.
+- [lenML/Speech-AI-Forge](https://github.com/lenML/Speech-AI-Forge) - A project developed around TTS generation model, implementing an API Server and a Gradio-based WebUI.
+- [Ksuriuri/index-tts-vllm](https://github.com/Ksuriuri/index-tts-vllm) - IndexTTS with added vLLM support for faster inference.
+- [hgneng/ekho](https://github.com/hgneng/ekho) - Text-to-speech engine for Chinese, Cantonese, and Tibetan.
+- [nari-labs/dia2](https://github.com/nari-labs/dia2) - A text-to-speech model capable of streaming conversational audio in realtime.
+- [WhiskeyCoder/Qwen3-Audiobook-Converter](https://github.com/WhiskeyCoder/Qwen3-Audiobook-Converter) - Convert documents into high-quality audiobooks using Qwen3 TTS.
+- [k2-fsa/ZipVoice](https://github.com/k2-fsa/ZipVoice) - Zero-shot text-to-speech system using flow matching for fast speech synthesis.
+- [Finrandojin/alexandria-audiobook](https://github.com/Finrandojin/alexandria-audiobook) - AI-powered multi-voice audiobook generator with LLM script annotation, voice cloning, and LoRA training.
+- [Soul-AILab/SoulX-Singer](https://github.com/Soul-AILab/SoulX-Singer) - Zero-shot singing voice synthesis model for high-quality vocal generation.
+- [zai-org/GLM-TTS](https://github.com/zai-org/GLM-TTS) - Controllable and emotion-expressive zero-shot text-to-speech system.
+- [Artrajz/vits-simple-api](https://github.com/Artrajz/vits-simple-api) - HTTP API server for VITS text-to-speech synthesis with extended features.
+- [stepfun-ai/Step-Audio-EditX](https://github.com/stepfun-ai/Step-Audio-EditX) - 3B-parameter LLM model for audio editing and zero-shot text-to-speech with emotion and style control.
+
+**Voice agents**
+
+- [gradio-app/fastrtc](https://github.com/gradio-app/fastrtc) - Turn Python functions into realtime WebRTC audio/video streams.
+- [livekit-examples/agent-starter-react](https://github.com/livekit-examples/agent-starter-react) - Complete voice AI frontend for LiveKit Agents.
+- [kyutai-labs/unmute](https://github.com/kyutai-labs/unmute) - Make any text LLM listen and speak with low latency.
+- [llmrtc/llmrtc](https://github.com/llmrtc/llmrtc) - TypeScript SDK for realtime multimodal voice and vision agents.
+- [fixie-ai/ultravox](https://github.com/fixie-ai/ultravox) - Fast multimodal LLM for real-time voice agents.
+- [livekit/agents](https://github.com/livekit/agents) - Realtime multimodal voice-agent framework on LiveKit's WebRTC infrastructure.
+- [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) - Pipeline framework for voice and multimodal conversational AI agents.
+- [kyutai-labs/moshi](https://github.com/kyutai-labs/moshi) - Real-time full-duplex speech-text model for conversational voice agents.
+- [livekit/livekit](https://github.com/livekit/livekit) - End-to-end realtime WebRTC stack connecting humans and AI agents.
+- [TEN-framework/ten-framework](https://github.com/TEN-framework/ten-framework) - Open-source framework for building conversational voice AI agents.
+- [bolna-ai/bolna](https://github.com/bolna-ai/bolna) - Build production conversational voice AI agents quickly.
+- [roomkit-live/roomkit](https://github.com/roomkit-live/roomkit) - Async Python framework for multi-channel conversation agents.
+- [kyutai-labs/delayed-streams-modeling](https://github.com/kyutai-labs/delayed-streams-modeling) - Kyutai's streaming speech-to-text and text-to-speech models.
+- [kyutai-labs/moshi-finetune](https://github.com/kyutai-labs/moshi-finetune) - Fine-tuning toolkit for the Moshi full-duplex spoken dialogue model.
+- [agent-next/call-use](https://github.com/agent-next/call-use) - Open-source runtime giving AI agents outbound phone-call ability.
+- [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) - Pipeline for building voice agents from open-source models.
+- [GetStream/Agents](https://github.com/GetStream/Agents) - Framework for building real-time voice and vision agents with any model.
+- [dograh-hq/dograh](https://github.com/dograh-hq/dograh) - Open-source self-hosted voice AI platform, alternative to Vapi and Retell.
+- [QwenAudio/qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent) - A realtime voice runtime that keeps Agents talking, working, and present. Real-time Voice Runtime for AI Agents.
+- [xinnan-tech/xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) - Backend service for xiaozhi-esp32 that lets you quickly set up an ESP32 device control server.
+- [KoljaB/RealtimeVoiceChat](https://github.com/KoljaB/RealtimeVoiceChat) - Spoken conversation with AI.
+- [Priler/jarvis](https://github.com/Priler/jarvis) - Offline, privacy-focused voice assistant built in Rust.
+- [ahmedeltaher/Agnentic-Voice-AI-SDK](https://github.com/ahmedeltaher/Agnentic-Voice-AI-SDK) - Android library that adds a voice-driven AI conversation pipeline to any app.
+- [janhq/ichigo](https://github.com/janhq/ichigo) - Local realtime voice AI agent for conversational interactions.
+- [akdeb/ElatoAI](https://github.com/akdeb/ElatoAI) - Realtime voice AI with 100+ models on Arduino ESP32, using secure websockets and edge functions.
+- [mbailey/voicemode](https://github.com/mbailey/voicemode) - Voice conversations with Claude Code using speech-to-text and text-to-speech MCP tools.
+- [joey-zhou/xiaozhi-esp32-server-java](https://github.com/joey-zhou/xiaozhi-esp32-server-java) - Java management platform for ESP32 voice assistants with MCP, STT, TTS, and device monitoring.
+- [ABexit/ASR-LLM-TTS](https://github.com/ABexit/ASR-LLM-TTS) - Speech interaction system chaining ASR, LLM, and TTS models.
+- [modal-labs/quillman](https://github.com/modal-labs/quillman) - Voice chat application utilizing speech recognition and language models.
+- [ardha27/AI-Waifu-Vtuber](https://github.com/ardha27/AI-Waifu-Vtuber) - AI-powered VTuber for streaming with speech recognition, synthesis, and voice cloning.
+- [PromtEngineer/Verbi](https://github.com/PromtEngineer/Verbi) - Modular voice assistant for experimenting with transcription, response generation, and TTS models.
+- [LearnedVector/A-Hackers-AI-Voice-Assistant](https://github.com/LearnedVector/A-Hackers-AI-Voice-Assistant) - Python/PyTorch-based hacker voice assistant.
+- [PatterAI/Patter](https://github.com/PatterAI/Patter) - An open-source voice-AI SDK for builders who want to own the stack.
+- [QwenAudio/Fun-Audio-Chat](https://github.com/QwenAudio/Fun-Audio-Chat) - Large audio language model for natural voice interactions.
+
+**Audio processing & analysis**
+
+- [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) - Audiocraft is a library for audio processing and generation with deep learning. It features the.
+- [Picovoice/porcupine](https://github.com/Picovoice/porcupine) - On-device wake word detection engine.
+- [Picovoice/cobra](https://github.com/Picovoice/cobra) - On-device voice activity detection engine.
+- [Picovoice/falcon](https://github.com/Picovoice/falcon) - On-device speaker diarization engine.
+- [snakers4/silero-vad](https://github.com/snakers4/silero-vad) - Enterprise-grade pre-trained voice activity detector.
+- [juanmc2005/diart](https://github.com/juanmc2005/diart) - Real-time speaker diarization and audio streaming toolkit.
+- [pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio) - Neural building blocks for speaker diarization pipelines.
+- [deezer/spleeter](https://github.com/deezer/spleeter) - Source separation library with pretrained models.
+- [asteroid-team/asteroid](https://github.com/asteroid-team/asteroid) - PyTorch audio source separation toolkit for researchers.
+- [facebookresearch/audioseal](https://github.com/facebookresearch/audioseal) - Localized watermarking for AI-generated speech audio.
+- [iver56/audiomentations](https://github.com/iver56/audiomentations) - Audio data augmentation library for robust real-world ML models.
+- [descriptinc/descript-audio-codec](https://github.com/descriptinc/descript-audio-codec) - State-of-the-art neural audio codec with 90x compression.
+- [lhotse-speech/lhotse](https://github.com/lhotse-speech/lhotse) - Tools for handling speech data in machine learning projects.
+- [librosa/librosa](https://github.com/librosa/librosa) - Python library for audio and music analysis.
+- [MTG/essentia](https://github.com/MTG/essentia) - C++ library for audio analysis, description and synthesis.
+- [pytorch/audio](https://github.com/pytorch/audio) - Audio signal processing and transforms for PyTorch.
+- [gemelo-ai/vocos](https://github.com/gemelo-ai/vocos) - Fast high-quality neural vocoder bridging time and Fourier domains.
+- [smacke/ffsubsync](https://github.com/smacke/ffsubsync) - Automatically synchronize subtitles with video using speech recognition.
+- [AhmadHassan-BTed/NaSuno-SongHumanizer](https://github.com/AhmadHassan-BTed/NaSuno-SongHumanizer) - Neutralize Suno, Udio, and neural fingerprints using perceptual masking.
+- [Rikorose/DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - Noise suppression using deep filtering for speech enhancement.
+- [facebookresearch/sam-audio](https://github.com/facebookresearch/sam-audio) - Code for inference with the Segment Anything Audio model.
+- [libAudioFlux/audioFlux](https://github.com/libAudioFlux/audioFlux) - A library for audio and music analysis and feature extraction.
+- [s3prl/s3prl](https://github.com/s3prl/s3prl) - Self-Supervised Speech Pre-training and Representation Learning Toolkit.
+- [tphakala/birdnet-go](https://github.com/tphakala/birdnet-go) - A self-hosted realtime soundscape analyser for wildlife using local AI inference on Go.
+- [TEN-framework/ten-vad](https://github.com/TEN-framework/ten-vad) - Low-latency, lightweight voice activity detection (VAD) library.
+- [intel/openvino-plugins-ai-audacity](https://github.com/intel/openvino-plugins-ai-audacity) - AI-enabled effects, generators and analyzers for Audacity, built on OpenVINO.
+- [ricky0123/vad](https://github.com/ricky0123/vad) - Voice activity detector for the browser with a simple API, built on Silero VAD.
+- [tsurumeso/vocal-remover](https://github.com/tsurumeso/vocal-remover) - Vocal remover using deep neural networks for audio processing.
+- [wenet-e2e/wespeaker](https://github.com/wenet-e2e/wespeaker) - Toolkit for speaker verification, recognition and diarization, for research and production.
+- [QwenAudio/ThinkSound](https://github.com/QwenAudio/ThinkSound) - A framework for generating audio from any modality guided by chain-of-thought reasoning.
+- [mmorise/World](https://github.com/mmorise/World) - High-quality speech analysis, manipulation and synthesis system.
+- [NVIDIA/audio-flamingo](https://github.com/NVIDIA/audio-flamingo) - PyTorch implementation of audio-understanding language models for captioning, QA and reasoning.
+- [iver56/torch-audiomentations](https://github.com/iver56/torch-audiomentations) - Fast audio data augmentation library in PyTorch.
+- [KinWaiCheuk/nnAudio](https://github.com/KinWaiCheuk/nnAudio) - Audio processing using PyTorch 1D convolution networks for spectrogram conversion.
+
+**Telephony & SIP**
+
+- [signalwire/freeswitch](https://github.com/signalwire/freeswitch) - Software-defined telecom stack for voice and video.
+- [asterisk/asterisk](https://github.com/asterisk/asterisk) - The official Asterisk open-source PBX repository.
+- [OpenSIPS/opensips](https://github.com/OpenSIPS/opensips) - High-performance SIP server for VoIP platforms.
+- [drachtio/drachtio-server](https://github.com/drachtio/drachtio-server) - SIP call processing server controlled via Node.js applications.
+- [kamailio/kamailio](https://github.com/kamailio/kamailio) - Open-source SIP server for large real-time communication platforms.
+- [sipwise/rtpengine](https://github.com/sipwise/rtpengine) - Media proxy for Kamailio SIP deployments.
+- [baresip/baresip](https://github.com/baresip/baresip) - Modular SIP user agent with audio and video support.
+- [pjsip/pjproject](https://github.com/pjsip/pjproject) - Multimedia communication library with a SIP stack.
+- [jambonz/jambonz-feature-server](https://github.com/jambonz/jambonz-feature-server) - Telephony feature server for the Jambonz CPaaS platform.
+- [OpenVoiceOS/ovos-audio](https://github.com/OpenVoiceOS/ovos-audio) - Audio output daemon for the OpenVoiceOS voice assistant.
+- [OHF-Voice/wyoming](https://github.com/OHF-Voice/wyoming) - Peer-to-peer protocol for Home Assistant voice assistants.
+- [hkjarral/AVA-AI-Voice-Agent-for-Asterisk](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk) - An open-source AI Voice Agent that integrates with Asterisk/FreePBX using Audiosocket/RTP/Websocket technology https://demo.agent678.
+- [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) - PersonaPlex code.
+- [Vexa-ai/vexa](https://github.com/Vexa-ai/vexa) - Open-source meeting bots and real-time transcription for Meet, Teams and Zoom.
+- [dscripka/openWakeWord](https://github.com/dscripka/openWakeWord) - Open-source audio wake word (or phrase) detection framework with pre-trained models for voice-enabled apps.
+- [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) - MCP-based voice chatbot on ESP32 hardware.
+- [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) - Ears for coding agents: let AI hear, review and make sound; CPU-only and open source.
+- [abus-aikorea/voice-pro](https://github.com/abus-aikorea/voice-pro) - Voice cloning and speech studio.
+- [video-db/call.md](https://github.com/video-db/call.md) - Turn meetings into live agent loops: record, transcribe and analyze meetings with real-time AI intelligence, before, during and after calls.
+- [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) - Fast macOS dictation app with on-device speech-to-text and a custom trained AI enhancement model.
+- [mumble-voip/mumble](https://github.com/mumble-voip/mumble) - Low-latency, high-quality voice chat software for communities and gaming.
+- [fonoster/fonoster](https://github.com/fonoster/fonoster) - Open-source programmable voice AI platform for telephony.
+- [pipecat-ai/smart-turn](https://github.com/pipecat-ai/smart-turn) - An open source, community-driven, native audio turn detection model.

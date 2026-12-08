@@ -16,7 +16,7 @@ Thanks for helping keep this list useful.
 ```
 
 - Keep descriptions under ~100 characters and say what it *does*, not how great it is.
-- Place the entry in the sub-group of the section where it fits; no need to sort alphabetically.
+- Add the entry to its category's file in [`categories/`](categories/), in the sub-group where it fits; no need to sort alphabetically. Don't edit the category lists in `README.md`: they show each category's 10 most-starred tools and are regenerated from `categories/` by `python scripts/build_site.py`.
 - No star counts, badges, or emoji in entries.
 - Run a spell check.
 

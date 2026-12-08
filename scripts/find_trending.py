@@ -104,7 +104,8 @@ def check(names: list[str]) -> list[dict]:
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")  # stars and non-ASCII descriptions on Windows
     listed = {m.lower() for m in re.findall(r"\(https?://github\.com/([\w.-]+/[\w.-]+?)/?\)",
-                                            README.read_text(encoding="utf-8"))}
+                                            "\n".join(p.read_text(encoding="utf-8") for p in
+                                                      [README, *sorted(README.parent.glob("categories/*.md"))]))}
     found = collect()
     fresh = [n for n in found if n.lower() not in listed]
     cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=365)).isoformat()

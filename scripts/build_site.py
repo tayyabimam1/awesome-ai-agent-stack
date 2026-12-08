@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Turn README.md into the data the React site in web/ renders.
+"""Turn README.md + categories/*.md into the data the React site in web/ renders.
+
+The full list lives in categories/<slug>.md, one file per README section; it is
+the source of truth for entries. README.md keeps every heading, but GitHub only
+renders its first 500 KiB, so each category there is cut to its top entries by
+stars plus a "View all" link. This script rewrites those README blocks
+(sync_readme) and builds the site from the full category files.
 
 Writes into web/public/ (Vite copies it to docs/ on build):
   - data.json     tiers, sections, groups and entries (descriptions as safe HTML)
@@ -16,12 +22,14 @@ import re
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 README = ROOT / "README.md"
+CATEGORIES = ROOT / "categories"
+TOP_N = 10  # entries per category kept in README.md
 PUBLIC = ROOT / "web" / "public"
 STARS_FILE = ROOT / "site-data" / "stars.json"
 
 REPO = "tayyabimam1/awesome-ai-agent-stack"
 REPO_URL = f"https://github.com/{REPO}"
-EDIT_URL = f"{REPO_URL}/edit/main/README.md"
+EDIT_URL = f"{REPO_URL}/tree/main/categories"
 SITE_URL = f"https://{REPO.split('/')[0]}.github.io/{REPO.split('/')[1]}/"
 TAGLINE = ("A curated, layer-by-layer map of open-source tools for building "
            "AI agents, from the coding agent in your terminal down to the "
@@ -32,7 +40,8 @@ SKIP_SECTIONS = {"Contents", "License", "Footnotes"}
 # The stack map. Sections not listed here land in the last tier, so a new
 # README section always shows up somewhere.
 TIERS = [
-    ("How you build", ["coding-agents-harnesses",
+    ("How you build", ["prompts-agent-skill-for-claude-code-codex-and-cursor",
+                       "coding-agents-harnesses",
                        "skills-plugins-context-engineering", "learning-path",
                        "developer-tools-utilities"]),
     ("What you build with", ["agent-frameworks-orchestration", "memory-persistent-context",
@@ -132,6 +141,57 @@ def parse_body(body: str, stars: dict):
     return tagline, [b for b in blocks if b[0] != "group" or b[2]]
 
 
+def read_categories() -> dict:
+    """slug -> (title, body) for every categories/<slug>.md file."""
+    out = {}
+    for f in sorted(CATEGORIES.glob("*.md")):
+        for title, body in parse_sections(f.read_text(encoding="utf-8")):
+            out[slugify(title)] = (title, body)
+    return out
+
+
+def view_all_line(title: str, slug: str) -> str:
+    return f"**[View all {title} tools →](categories/{slug}.md)**"
+
+
+def sync_readme(cats: dict, stars: dict) -> str:
+    """Rewrite each category's README block as tagline + top entries + link.
+
+    Refuses to drop an entry that is only in README.md (someone edited the
+    short list instead of the category file), so no contribution is lost.
+    """
+    text = README.read_text(encoding="utf-8")
+    parts = re.split(r"(?m)^(## .+?)\s*$", text)
+    for i in range(1, len(parts), 2):
+        title = parts[i][3:].strip()
+        slug = slugify(title)
+        if slug not in cats:
+            continue
+        full = cats[slug][1]
+        missing = [m.group(2) for m in map(ENTRY_RE.match, parts[i + 1].splitlines())
+                   if m and m.group(2).startswith("http") and m.group(2) not in full]
+        if missing:
+            raise SystemExit(f"README.md '{title}' has entries missing from categories/{slug}.md: "
+                             f"{', '.join(missing)}. Add them to the category file.")
+        tagline, lines, seen = "", [], set()
+        for line in full.splitlines():
+            if not tagline and not lines and re.fullmatch(r"\*(.+)\*", line.strip()):
+                tagline = line.strip()
+            m = ENTRY_RE.match(line)
+            if m and m.group(2).startswith("http") and m.group(2) not in seen:
+                seen.add(m.group(2))
+                gm = GITHUB_RE.match(m.group(2))
+                key = f"{gm.group(1)}/{gm.group(2)}".rstrip("/").lower() if gm else ""
+                lines.append((-(stars.get(key) or 0), len(lines), line.strip()))
+        top = [l for *_, l in sorted(lines)[:TOP_N]]
+        block = [tagline, "\n".join(top), view_all_line(title, slug)]
+        parts[i + 1] = "\n\n" + "\n\n".join(x for x in block if x) + "\n\n"
+    new = "".join(parts)
+    if new != text:
+        README.write_text(new, encoding="utf-8", newline="\n")
+    return new
+
+
 def tier_of(slug: str) -> int:
     for i, (_, slugs) in enumerate(TIERS):
         if slug in slugs:
@@ -140,15 +200,17 @@ def tier_of(slug: str) -> int:
 
 
 def main() -> None:
-    text = README.read_text(encoding="utf-8")
     stars = {}
     if STARS_FILE.exists():
         stars = {k.lower(): v for k, v in
                  json.loads(STARS_FILE.read_text(encoding="utf-8")).items()}
+    cats = read_categories()
+    text = sync_readme(cats, stars)
 
     sections, total = [], 0
     for title, body in parse_sections(text):
         slug = slugify(title)
+        body = cats.get(slug, (title, body))[1]  # the full list, not README's top entries
         tagline, blocks = parse_body(body, stars)
         out_blocks, i = [], 0
         for b in blocks:
@@ -184,6 +246,28 @@ def main() -> None:
     sm += [f"  <url><loc>{SITE_URL}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls]
     sm.append("</urlset>")
     write(PUBLIC / "sitemap.xml", "\n".join(sm) + "\n")
+
+    # llms.txt (llmstxt.org) + one Markdown file per category, ranked by stars:
+    # small enough for AI search and the agent skill in skills/ to fetch whole.
+    llms = [f"# Awesome AI Agent Stack\n\n> {TAGLINE}\n\n"
+            f"{total:,} open-source tools in {len(sections)} categories. Each link below is "
+            "one category as Markdown, tools ranked by GitHub stars.\n\n## Categories\n"]
+    for s in sections:
+        if not s["count"]:
+            continue
+        md = [f"# {s['title']}\n"]
+        for b in s["blocks"]:
+            if b["type"] != "group":
+                continue
+            md.append(f"\n## {b['title'] or 'Tools'}\n")
+            for e in sorted(b["entries"], key=lambda e: -e["s"]):
+                md.append(f"- [{e['n']}]({e['u']}) - {e['d']}" + (f" ({e['s']:,} stars)" if e["s"] else ""))
+        write(PUBLIC / f"{s['slug']}.md", "\n".join(md) + "\n")
+        tag = re.sub(r"<[^>]+>", "", s["tagline"])
+        llms.append(f"- [{s['title']}]({SITE_URL}{s['slug']}.md): {s['count']} tools. {html.unescape(tag)}".rstrip())
+    llms.append(f"\n## Optional\n\n- [Full README]({REPO_URL}/blob/main/README.md)\n"
+                f"- [Prompts for Claude Code, Codex and Cursor]({REPO_URL}/blob/main/PROMPTS.md)\n")
+    write(PUBLIC / "llms.txt", "\n".join(llms))
     print(f"{len(sections)} sections | {total:,} entries -> web/public/data.json")
 
 

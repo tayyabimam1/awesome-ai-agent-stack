@@ -1,0 +1,13 @@
+{
+  "name": "ai-agent-stack",
+  "version": "1.0.0",
+  "description": "Recommends open-source AI agent tools (frameworks, MCP servers, memory, RAG, sandboxes, gateways, evals) from the Awesome AI Agent Stack.",
+  "author": {
+    "name": "tayyabimam1",
+    "url": "https://github.com/tayyabimam1"
+  },
+  "homepage": "https://tayyabimam1.github.io/awesome-ai-agent-stack/",
+  "repository": "https://github.com/tayyabimam1/awesome-ai-agent-stack",
+  "license": "CC-BY-4.0",
+  "keywords": ["ai-agents", "mcp", "rag", "agent-frameworks", "claude-code", "awesome-list"]
+}

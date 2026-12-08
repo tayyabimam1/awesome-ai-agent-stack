@@ -1,0 +1,360 @@
+## Agent Frameworks & Orchestration
+
+<p><a href="../README.md#contents">← All categories</a> · <a href="https://tayyabimam1.github.io/awesome-ai-agent-stack/agent-frameworks-orchestration.html">Browse ranked by stars</a></p>
+
+*Build your own agents and multi-agent systems.*
+
+**Core frameworks**
+
+- [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) - Graph-based stateful agent orchestration; the default for production Python agents.
+- [langchain-ai/langchain](https://github.com/langchain-ai/langchain) - The original LLM application framework and integration ecosystem.
+- [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) - Type-safe agent framework from the Pydantic team; great for structured outputs.
+- [openai/openai-agents-python](https://github.com/openai/openai-agents-python) - OpenAI's lightweight multi-agent SDK with handoffs and guardrails.
+- [google/adk-python](https://github.com/google/adk-python) - Google's Agent Development Kit for Gemini and beyond.
+- [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) - Official Claude SDK; tool use, streaming and the Agent SDK.
+- [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) - Role-playing multi-agent crews with tasks and processes.
+- [huggingface/smolagents](https://github.com/huggingface/smolagents) - Minimal agents that write code as actions.
+- [run-llama/llama_index](https://github.com/run-llama/llama_index) - Data framework for connecting LLMs to your data; strong agentic RAG.
+- [deepset-ai/haystack](https://github.com/deepset-ai/haystack) - Production-oriented pipelines for RAG and agents.
+- [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) - Program, don't prompt: optimize prompts and weights declaratively.
+- [agno-agi/agno](https://github.com/agno-agi/agno) - Build, run, and manage agent platforms.
+- [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) - The batteries-included agent harness.
+- [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) - Build agents you can see, understand and trust.
+- [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) - Microsoft's SDK for building LLM agents into .NET, Python, and Java apps.
+- [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) - AWS's official open-source agent SDK for Python and TypeScript, any model or cloud.
+- [ag2ai/ag2](https://github.com/ag2ai/ag2) - AG2 (formerly AutoGen): the open-source AgentOS for multi-agent applications.
+- [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) - Official Python SDK for building Claude-powered agents.
+- [i-am-bee/beeai-framework](https://github.com/i-am-bee/beeai-framework) - Build production-ready AI agents in Python and TypeScript.
+- [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) - Build autonomous AI agents in Python.
+- [Eigenwise/atomic-agents](https://github.com/Eigenwise/atomic-agents) - Build AI agents atomically with modular, composable components.
+- [Forethought-Technologies/AutoChain](https://github.com/Forethought-Technologies/AutoChain) - Build lightweight, extensible, and testable LLM agents.
+- [jackmpcollins/magentic](https://github.com/jackmpcollins/magentic) - Seamlessly integrate LLMs as plain Python functions.
+- [Mirascope/mirascope](https://github.com/Mirascope/mirascope) - The LLM anti-framework: minimal abstractions over provider APIs.
+- [langroid/langroid](https://github.com/langroid/langroid) - Harness LLMs with multi-agent programming in Python.
+- [SylphAI-Inc/AdalFlow](https://github.com/SylphAI-Inc/AdalFlow) - Library to build and auto-optimize LLM applications.
+- [The-Pocket/PocketFlow](https://github.com/The-Pocket/PocketFlow) - 100-line LLM framework where agents can build agents.
+- [TencentCloudADP/youtu-agent](https://github.com/TencentCloudADP/youtu-agent) - Simple agent framework built to work well with open-source models.
+- [evalstate/fast-agent](https://github.com/evalstate/fast-agent) - Build and evaluate agents with MCP, skills, ACP and A2A support.
+- [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) - Agent framework on Qwen with function calling, MCP, and code execution.
+- [microsoft/Agents-for-python](https://github.com/microsoft/Agents-for-python) - Microsoft 365 Agents SDK for Python.
+- [andrewyng/openworker](https://github.com/andrewyng/openworker) - Andrew Ng's open agentic-worker framework.
+- [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) - Build effective agents with Model Context Protocol and simple workflows.
+- [emcie-co/parlant](https://github.com/emcie-co/parlant) - Interaction control harness for building reliable customer-facing agents.
+- [RasaHQ/rasa](https://github.com/RasaHQ/rasa) - Open-source machine learning framework for text and voice assistants.
+- [aurelio-labs/semantic-router](https://github.com/aurelio-labs/semantic-router) - Superfast semantic decision-making for routing between agents and tools.
+- [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer) - Human-in-the-loop layer so coding agents solve hard problems safely.
+- [griptape-ai/griptape](https://github.com/griptape-ai/griptape) - Modular Python framework for AI agents and workflows with chain-of-thought reasoning, tools, and memory.
+- [PrefectHQ/marvin](https://github.com/PrefectHQ/marvin) - Ambient intelligence library for agentic data workflows.
+- [modelscope/ms-agent](https://github.com/modelscope/ms-agent) - MS-Agent: a lightweight framework to empower agentic execution of complex tasks.
+- [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) - The absolute trainer to light up AI agents.
+- [google/ax](https://github.com/google/ax) - Google's open agentic orchestration runtime.
+- [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) - Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (insp.
+- [superplanehq/superplane](https://github.com/superplanehq/superplane) - Open source factory for one-shot engineering.
+- [Q00/ouroboros](https://github.com/Q00/ouroboros) - Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server,.
+- [ageerle/ruoyi-ai](https://github.com/ageerle/ruoyi-ai) - Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, visual workflow orche.
+- [ApodexAI/FrontierAgent](https://github.com/ApodexAI/FrontierAgent) - 🧩 FrontierAgent, our agent framework, open-sourced alongside it — native command-line TUI, ReAct and Agent Team modes, one command on macOS.
+- [Intelligent-Internet/ii-agent](https://github.com/Intelligent-Internet/ii-agent) - II-Agent: a new open-source framework to build and deploy intelligent agents.
+- [yomorun/yomo](https://github.com/yomorun/yomo) - 🦖 Serverless AI Agent Framework with Geo-distributed Edge AI Infra.
+- [iii-hq/iii](https://github.com/iii-hq/iii) - Effortlessly compose, extend, observe, discover, and react to every service in real-time.
+- [xszyou/Fay](https://github.com/xszyou/Fay) - An agent framework connecting digital humans and LLMs to business systems.
+- [unicity-aos/aos-ce](https://github.com/unicity-aos/aos-ce) - Open agent operating system community edition for building and running agents.
+- [xerrors/Yuxi](https://github.com/xerrors/Yuxi) - Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.
+- [agiresearch/AIOS](https://github.com/agiresearch/AIOS) - Operating system for AI agents.
+- [Fractal-Compute-Orchestrations/FractalCore](https://github.com/Fractal-Compute-Orchestrations/FractalCore) - Backend orchestrator for multi-tenant task scheduling and federated weight aggregation.
+- [xlang-ai/OpenAgents](https://github.com/xlang-ai/OpenAgents) - An open platform for building, analyzing, and hosting language agents in the wild.
+- [BehaviorTree/BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP) - C++ library for implementing behavior trees in robotics and AI systems.
+- [dataelement/Clawith](https://github.com/dataelement/Clawith) - Framework for building and deploying AI agent companies.
+- [dora-rs/dora](https://github.com/dora-rs/dora) - Dataflow-oriented robotic architecture for AI-based robotic applications.
+- [LazyAGI/LazyLLM](https://github.com/LazyAGI/LazyLLM) - Framework for building multi-agent LLM applications, covering RAG, agents and fine-tuning.
+- [jjyaoao/HelloAgents](https://github.com/jjyaoao/HelloAgents) - Agent framework built alongside the hello-agents tutorial.
+- [neomjs/neo](https://github.com/neomjs/neo) - A self-evolving software engineering framework for building AI-native applications.
+- [Josh-XT/AGiXT](https://github.com/Josh-XT/AGiXT) - Agent automation platform that runs tasks across AI providers with memory and a plugin system.
+- [cheshire-cat-ai/core](https://github.com/cheshire-cat-ai/core) - Microservice framework for building AI agents with plugins and vector memory.
+- [PhyAgentOS/PhyAgentOS-core](https://github.com/PhyAgentOS/PhyAgentOS-core) - A recursive self-improving operating system for embodied agents.
+- [muellerberndt/mini-agi](https://github.com/muellerberndt/mini-agi) - Simple general-purpose AI agent based on the OpenAI API.
+- [NVIDIA/NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) - Library for connecting and optimizing teams of AI agents.
+- [Agent-Field/agentfield](https://github.com/Agent-Field/agentfield) - Platform for building, running and scaling AI agents as API-style microservices.
+- [apache/burr](https://github.com/apache/burr) - State-machine framework for building, tracing and persisting agents and decision-making apps.
+- [YeQing17-2026/OmniAgent](https://github.com/YeQing17-2026/OmniAgent) - Agent capable of self-evolving and dynamically hardening security.
+- [lealone/Lealone](https://github.com/lealone/Lealone) - A full-stack self-evolving general agent for enterprise applications.
+- [NVIDIA-NeMo/labs-OO-Agents](https://github.com/NVIDIA-NeMo/labs-OO-Agents) - Object-oriented Python library for building AI agents.
+- [InternLM/lagent](https://github.com/InternLM/lagent) - Lightweight Python framework for building LLM-based agents.
+- [antoinezambelli/forge](https://github.com/antoinezambelli/forge) - Python framework for self-hosted LLM tool-calling and multi-step agentic workflows.
+- [datapizza-labs/datapizza-ai](https://github.com/datapizza-labs/datapizza-ai) - Python framework for building reliable generative AI agents and applications.
+- [ModelEngine-Group/fit-framework](https://github.com/ModelEngine-Group/fit-framework) - An enterprise-grade AI development framework with multi-language support and orchestration.
+- [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) - Internationalized open-source version of ARTEX agent framework.
+- [mudler/LocalAGI](https://github.com/mudler/LocalAGI) - Self-hostable local AI agent platform and drop-in replacement for OpenAI's Responses API.
+- [team9ai/team9](https://github.com/team9ai/team9) - Collaborative workspace for AI agents built on OpenClaw.
+- [generative-computing/mellea](https://github.com/generative-computing/mellea) - Library for writing generative programs with LLMs.
+- [AgentEra/Agently](https://github.com/AgentEra/Agently) - Python framework for GenAI apps with chained-call syntax and the event-driven TriggerFlow.
+- [amd/gaia](https://github.com/amd/gaia) - AMD framework for building AI agents that run locally on a PC.
+- [modelscope/AgentEvolver](https://github.com/modelscope/AgentEvolver) - AgentEvolver: Towards Efficient Self-Evolving Agent System.
+- [google/adk-docs](https://github.com/google/adk-docs) - Documentation for Google's Agent Development Kit, a code-first toolkit for AI agents.
+- [octotools/octotools](https://github.com/octotools/octotools) - Agentic framework with extensible tools for complex reasoning.
+- [GreenSheep01201/claw-empire](https://github.com/GreenSheep01201/claw-empire) - Orchestrates CLI, OAuth, and API-connected agents as a virtual autonomous company.
+- [LangChat/langchat](https://github.com/LangChat/langchat) - Open-source AI Agent application platform with multi-model, RAG, Skills, and MCP support.
+- [rinadelph/Agent-MCP](https://github.com/rinadelph/Agent-MCP) - Framework for creating multi-agent systems using the Model Context Protocol.
+- [CommandCodeAI/BaseAI](https://github.com/CommandCodeAI/BaseAI) - Web AI framework for building serverless autonomous AI agents with memory.
+- [aiming-lab/Agent0](https://github.com/aiming-lab/Agent0) - Self-evolving agents trained from zero data.
+- [mozilla-ai/any-agent](https://github.com/mozilla-ai/any-agent) - A single interface to use and evaluate different agent frameworks.
+- [wanxingai/LightAgent](https://github.com/wanxingai/LightAgent) - Lightweight Python framework for OpenAI-compatible agents.
+- [inclusionAI/AWorld](https://github.com/inclusionAI/AWorld) - Framework for agents to search, understand, and improve ideas in a simulated world.
+- [context-labs/HALO](https://github.com/context-labs/HALO) - Hierarchical agent loop optimizer for managing agentic workflows.
+- [clacky-ai/openclacky](https://github.com/clacky-ai/openclacky) - Lightweight AI agent framework focused on token efficiency.
+- [cognizant-ai-lab/neuro-san-studio](https://github.com/cognizant-ai-lab/neuro-san-studio) - Playground for neuro-san.
+- [Roboparty/RP1](https://github.com/Roboparty/RP1) - An open-source full-stack platform for building agentic humanoids.
+- [strands-labs/strands-decider](https://github.com/strands-labs/strands-decider) - A fast decision model for agentic workflows.
+- [polyuiislab/infiAgent](https://github.com/polyuiislab/infiAgent) - A configurable agent framework designed for building and running long-horizon autonomous workflows.
+- [Ido-Levi/Hephaestus](https://github.com/Ido-Levi/Hephaestus) - Semi-Structured Agentic Framework for autonomous workflows.
+- [KroMiose/nekro-agent](https://github.com/KroMiose/nekro-agent) - Cross-platform agent framework for multi-user chatbots with sandboxed code execution.
+- [RUC-NLPIR/DeepAgent](https://github.com/RUC-NLPIR/DeepAgent) - General reasoning agent framework with scalable toolsets.
+- [Sollimann/bonsai](https://github.com/Sollimann/bonsai) - Behavior trees for deterministic AI.
+- [dynamiq-ai/dynamiq](https://github.com/dynamiq-ai/dynamiq) - An orchestration framework for agentic AI and LLM applications.
+- [kreneskyp/ix](https://github.com/kreneskyp/ix) - Autonomous GPT-4 agent platform for building and running AI agents.
+- [vastxie/99AI](https://github.com/vastxie/99AI) - Open-source web agent foundation with multi-user sandboxes and skill support.
+- [wangziqi06/724-office](https://github.com/wangziqi06/724-office) - Self-evolving AI agent system with modular architecture and MCP plugins.
+
+**TypeScript & JavaScript frameworks**
+
+- [mastra-ai/mastra](https://github.com/mastra-ai/mastra) - Mastra is the modern TypeScript framework for AI-powered applications and agents.
+- [genkit-ai/genkit](https://github.com/genkit-ai/genkit) - Google's open-source framework for agentic apps in JS, Go, Python, and Dart.
+- [elizaOS/eliza](https://github.com/elizaOS/eliza) - TypeScript framework for autonomous agents across chat, social, and on-chain integrations.
+- [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) - Official TypeScript SDK for Anthropic APIs and agent tooling.
+- [anthropics/claude-agent-sdk-typescript](https://github.com/anthropics/claude-agent-sdk-typescript) - Official TypeScript SDK for building Claude-powered agents.
+- [google/adk-js](https://github.com/google/adk-js) - Google's open-source, code-first TypeScript toolkit for building agents.
+- [kaiban-ai/KaibanJS](https://github.com/kaiban-ai/KaibanJS) - JavaScript-native framework for building multi-agent teams.
+- [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs) - The agent engineering platform for JavaScript and TypeScript.
+- [openai/openai-agents-js](https://github.com/openai/openai-agents-js) - Lightweight framework for multi-agent workflows and voice agents.
+- [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent) - AI agent engineering platform on open-source TypeScript.
+- [vercel/eve](https://github.com/vercel/eve) - The open framework for building agents.
+- [withastro/flue](https://github.com/withastro/flue) - The sandbox agent framework.
+- [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) - Self-hosted TypeScript agent runtime with durable approvals and run records.
+- [cloudflare/agents](https://github.com/cloudflare/agents) - Build and deploy AI agents on Cloudflare's edge network.
+- [daydreamsai/daydreams](https://github.com/daydreamsai/daydreams) - TypeScript toolkit for building commerce-focused AI agents.
+- [ax-llm/ax](https://github.com/ax-llm/ax) - TypeScript port of DSPy for building and optimizing modular language-model programs.
+- [codeany-ai/open-agent-sdk-typescript](https://github.com/codeany-ai/open-agent-sdk-typescript) - Open-source TypeScript agent SDK without CLI dependencies, alternative to Claude Agent SDK.
+- [photon-hq/spectrum-ts](https://github.com/photon-hq/spectrum-ts) - Bring agents to any interfaces.
+- [sendaifun/solana-agent-kit](https://github.com/sendaifun/solana-agent-kit) - TypeScript kit that connects AI agents to Solana blockchain protocols and tools.
+- [microsoft/Agents](https://github.com/microsoft/Agents) - SDK for building multichannel Microsoft 365, Teams, and Copilot Studio agents.
+
+**Go, Java, Rust, Ruby & other languages**
+
+- [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig) - Modular Rust library for building scalable LLM-powered applications.
+- [agenticenv/agent-sdk-go](https://github.com/agenticenv/agent-sdk-go) - Durable execution framework for AI agents in Go.
+- [agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java) - Build distributed, production-grade, long-running agents in Java.
+- [BoxcarsAI/boxcars](https://github.com/BoxcarsAI/boxcars) - Composable Ruby framework for building applications with LLMs.
+- [cloudwego/eino](https://github.com/cloudwego/eino) - ByteDance's Go framework for LLM/AI application development.
+- [embabel/embabel-agent](https://github.com/embabel/embabel-agent) - JVM agent framework for predictable, enterprise-grade agents.
+- [geminik23/ai-agents](https://github.com/geminik23/ai-agents) - Declarative Rust agent framework: one YAML defines any agent.
+- [google/adk-go](https://github.com/google/adk-go) - Google's open-source, code-first Go toolkit for building agents.
+- [google/adk-java](https://github.com/google/adk-java) - Google's open-source, code-first Java toolkit for building agents.
+- [JetBrains/koog](https://github.com/JetBrains/koog) - JVM framework for predictable, fault-tolerant, enterprise agents.
+- [langchain4j/langchain4j](https://github.com/langchain4j/langchain4j) - Idiomatic Java library for building LLM applications.
+- [LLPhant/LLPhant](https://github.com/LLPhant/LLPhant) - Comprehensive PHP generative AI framework with agent support.
+- [patterns-ai-core/langchainrb](https://github.com/patterns-ai-core/langchainrb) - Build LLM-powered applications in Ruby.
+- [prism-php/prism](https://github.com/prism-php/prism) - Unified interface for working with LLMs in Laravel.
+- [rhgs/crewai-go](https://github.com/rhgs/crewai-go) - Idiomatic Go port of CrewAI for collaborative autonomous agents.
+- [Shopify/roast](https://github.com/Shopify/roast) - Structured AI workflows made easy in Ruby.
+- [spring-projects/spring-ai](https://github.com/spring-projects/spring-ai) - Application framework for AI engineering on Spring.
+- [tmc/langchaingo](https://github.com/tmc/langchaingo) - LangChain for Go: the easiest way to write LLM programs in Go.
+- [crmne/ruby_llm](https://github.com/crmne/ruby_llm) - Ruby-native AI framework for chat, agents, tools and media through one API.
+- [agentjido/jido](https://github.com/agentjido/jido) - Autonomous, distributed agent framework for Elixir.
+- [trpc-group/trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) - Go framework for production agents with graph workflows, tools and memory.
+- [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) - Agentic AI framework for Java developers.
+- [11fsociety/encom](https://github.com/11fsociety/encom) - Open-source AI agent framework; single-binary Rust daemon with TypeScript skills.
+- [thClaws/thClaws](https://github.com/thClaws/thClaws) - Open-source AI agent harness in native Rust: GUI, CLI, and headless.
+- [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun) - OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent.
+- [micro/go-micro](https://github.com/micro/go-micro) - Go framework for building agents, tools and services.
+- [Atmosphere/atmosphere](https://github.com/Atmosphere/atmosphere) - Portable JVM agent runtime: one annotated agent class runs on Spring AI, LangChain4j and more.
+- [SciSharp/BotSharp](https://github.com/SciSharp/BotSharp) - AI multi-agent framework for .NET.
+- [langgraph4j/langgraph4j](https://github.com/langgraph4j/langgraph4j) - Java library for building agentic graph workflows, working with LangChain4j and Spring AI.
+- [WeaveMindAI/weft](https://github.com/WeaveMindAI/weft) - A programming language designed for AI orchestrations.
+- [Abraxas-365/langchain-rust](https://github.com/Abraxas-365/langchain-rust) - LangChain for Rust, the easiest way to write LLM-based programs in Rust.
+- [brainlid/langchain](https://github.com/brainlid/langchain) - Elixir implementation of a LangChain-style framework for LLM integration.
+- [tryAGI/LangChain](https://github.com/tryAGI/LangChain) - C# implementation of the LangChain agent framework.
+- [charmbracelet/fantasy](https://github.com/charmbracelet/fantasy) - Go library for building AI agents with multiple providers.
+- [agents-flex/agents-flex](https://github.com/agents-flex/agents-flex) - A lightweight Java AI agent development framework with RAG, MCP, and skills support.
+- [w8123/EnterpriseAgentFramework](https://github.com/w8123/EnterpriseAgentFramework) - Java platform for adding agents to existing enterprise systems such as OA, ERP, and CRM.
+- [dromara/liteflow](https://github.com/dromara/liteflow) - Lightweight, fast, stable, programmable component-based rule engine — where AI Agents orchestrate just like ordinary components.
+
+**Multi-agent systems**
+
+- [bytedance/deer-flow](https://github.com/bytedance/deer-flow) - An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the.
+- [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev) - ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration.
+- [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) - The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming.
+- [2FastLabs/agent-squad](https://github.com/2FastLabs/agent-squad) - Flexible framework for managing multiple AI agents and complex conversations.
+- [camel-ai/camel](https://github.com/camel-ai/camel) - Pioneering multi-agent framework for role-playing autonomous agents.
+- [camel-ai/owl](https://github.com/camel-ai/owl) - Optimized workforce learning for general multi-agent assistance.
+- [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus) - Open-source generalist multi-agent framework.
+- [HKUDS/ClawTeam](https://github.com/HKUDS/ClawTeam) - Agent swarm intelligence with one-command full automation.
+- [kyegomez/swarms](https://github.com/kyegomez/swarms) - Enterprise-grade multi-agent orchestration framework.
+- [openai/swarm](https://github.com/openai/swarm) - Educational framework for ergonomic, lightweight multi-agent orchestration.
+- [VRSEN/agency-swarm](https://github.com/VRSEN/agency-swarm) - Reliable multi-agent orchestration framework.
+- [openagents-org/openagents](https://github.com/openagents-org/openagents) - The collaboration OS for AI agents.
+- [multica-ai/multica](https://github.com/multica-ai/multica) - Make humans and AI agents work as one team; open-source and self-hostable.
+- [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) - Multi-agent framework for building always-on AI workforces.
+- [yyyy231209/ai-company-framework](https://github.com/yyyy231209/ai-company-framework) - Open-source multi-agent orchestration for running an AI company.
+- [Zerone-Laboratories/RIGEL](https://github.com/Zerone-Laboratories/RIGEL) - Multi-agentic AI assistant and builder.
+- [NeuroLift-Technologies/nlt-otoi](https://github.com/NeuroLift-Technologies/nlt-otoi) - Multi-agent orchestration with user-defined terms of interaction.
+- [sipyourdrink-ltd/bernstein](https://github.com/sipyourdrink-ltd/bernstein) - Declarative governance and orchestration framework for AI agents.
+- [GammaLabTechnologies/harmonist](https://github.com/GammaLabTechnologies/harmonist) - Portable agent orchestration with mechanical protocol enforcement.
+- [block/buzz](https://github.com/block/buzz) - Hive-mind communication platform for coordinating agent swarms.
+- [aden-hive/hive](https://github.com/aden-hive/hive) - Multi-agent harness for production AI workloads.
+- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) - Agent harness for deploying multi-player swarms and autonomous workflows.
+- [cft0808/edict](https://github.com/cft0808/edict) - OpenClaw multi-agent orchestration with nine specialized agents and dashboard.
+- [CelestoAI/agentor](https://github.com/CelestoAI/agentor) - Open-source Claude managed-agents platform for building agent teams.
+- [compozy/compozy](https://github.com/compozy/compozy) - Operating system for AI agents that plugs into your existing agent CLIs.
+- [GoogleCloudPlatform/scion](https://github.com/GoogleCloudPlatform/scion) - Open orchestration platform for teams of AI agents and their people.
+- [Runfusion/Fusion](https://github.com/Runfusion/Fusion) - Software factory: multi-node agents building software around the clock.
+- [phodal/routa](https://github.com/phodal/routa) - Workspace-first multi-agent coordination with shared specs and Kanban.
+- [hfadhlullah/kaizen](https://github.com/hfadhlullah/kaizen) - Agents show the plan first, then a second agent reviews the work.
+- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work.
+- [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) - Open-source super AI assistant and self-evolving agent harness.
+- [openakita/openakita](https://github.com/openakita/openakita) - Open-source AI assistant framework with skills and agent architecture.
+- [TokenRhythm/opensquilla](https://github.com/TokenRhythm/opensquilla) - Token-efficient AI agent with higher intelligence density per budget.
+- [RunMaestro/Maestro](https://github.com/RunMaestro/Maestro) - Agent Orchestration Command Center.
+- [stellarlinkco/myclaude](https://github.com/stellarlinkco/myclaude) - Multi-agent orchestration workflow (Claude Code Codex Gemini OpenCode).
+- [Kocoro-lab/Shannon](https://github.com/Kocoro-lab/Shannon) - A production-oriented multi-agent orchestration framework.
+- [rcortx/kiwiq](https://github.com/rcortx/kiwiq) - Production-grade multi-agent orchestration platform - JSON-defined agents, multi-tier memory, and built-in observability. Battle-tested on 2.
+- [Mininglamp-OSS/octo-server](https://github.com/Mininglamp-OSS/octo-server) - 🐙 The Go backend powering OCTO — an open workplace built for humans × AI agents. REST & WebSocket APIs, Lobster (AI agent) orchestration, an.
+- [crestalnetwork/intentkit](https://github.com/crestalnetwork/intentkit) - IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative team of AI agents for you.
+- [nextlevelbuilder/goclaw](https://github.com/nextlevelbuilder/goclaw) - GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. Deploy AI agent teams at.
+- [MaxMiksa/Autonomous-Company](https://github.com/MaxMiksa/Autonomous-Company) - AI company framework for continuous autonomous work: 14 AI agent role definitions that research, decide, and code within human-configured goals.
+- [jnMetaCode/agency-orchestrator](https://github.com/jnMetaCode/agency-orchestrator) - 🚀 One sentence → your one-person company of AI experts → complete deliverable in minutes. 276 CN + 184 EN + 5 more languages (ko/ru/pt-BR/id.
+- [777genius/agent-teams-ai](https://github.com/777genius/agent-teams-ai) - You're the boss, agents are your team. They handle tasks on their own, message each other, and review each other's work. You just watch the.
+- [nrslib/takt](https://github.com/nrslib/takt) - TAKT Agent Koordination Topology - Define how AI agents coordinate, where humans intervene, and what gets recorded — in YAML.
+- [microsoft/TinyTroupe](https://github.com/microsoft/TinyTroupe) - LLM-powered multiagent persona simulation for business insights and imagination enhancement.
+- [agentscope-ai/AgentTeams](https://github.com/agentscope-ai/AgentTeams) - Multi-agent operating system for human-in-the-loop task coordination through Matrix rooms.
+- [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) - AI-powered virtual executive team backed by specialist agents.
+- [sentient-agi/ROMA](https://github.com/sentient-agi/ROMA) - Meta-agent framework for building high-performance multi-agent systems.
+- [AhmadHassan-BTed/AutoSwarm-Shadow-Adapter](https://github.com/AhmadHassan-BTed/AutoSwarm-Shadow-Adapter) - Human-in-the-loop adapter for agentic DAG runtimes.
+- [SolaceProducts/solace-agent-mesh](https://github.com/SolaceProducts/solace-agent-mesh) - Platform for building, deploying, and monitoring AI agents over an event mesh.
+- [unclebob/swarm-forge](https://github.com/unclebob/swarm-forge) - Tool for coordinating multiple AI agents.
+- [jmiao24/Paper2Agent](https://github.com/jmiao24/Paper2Agent) - A multi-agent system that automatically converts research papers into interactive AI agents.
+- [TinyAGI/tinyagi](https://github.com/TinyAGI/tinyagi) - Agent team orchestration framework designed for individual developers.
+- [SkyworkAI/DeepResearchAgent](https://github.com/SkyworkAI/DeepResearchAgent) - Hierarchical multi-agent system with a top-level planner for deep research and general tasks.
+- [ANative-Lab/EvoAgentX](https://github.com/ANative-Lab/EvoAgentX) - Framework for building self-evolving multi-agent systems with memory, RAG and tools.
+- [github/squad](https://github.com/github/squad) - Run collaborative AI agent teams on development projects.
+- [allenpeng0705/EnvoyMesh](https://github.com/allenpeng0705/EnvoyMesh) - Decentralized P2P mesh network for autonomous AI agents.
+- [nikmcfly/MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline) - Offline multi-agent simulation and prediction engine using Neo4j and Ollama.
+- [snarktank/antfarm](https://github.com/snarktank/antfarm) - Build and coordinate agent teams in OpenClaw with a single command.
+- [jd-opensource/OxyGent](https://github.com/jd-opensource/OxyGent) - Multi-agent framework built on the Oxy abstraction for modular, observable systems.
+- [google-deepmind/concordia](https://github.com/google-deepmind/concordia) - Library for generative agent-based social simulation.
+- [microsoft/CyberBattleSim](https://github.com/microsoft/CyberBattleSim) - Experimentation platform for automated agents in simulated network environments.
+- [lidangzzz/goal-driven](https://github.com/lidangzzz/goal-driven) - A multi-agent system that solves complex coding or math problems over extended periods.
+- [101dotxyz/GPTeam](https://github.com/101dotxyz/GPTeam) - Open-source multi-agent simulation in which GPT-based agents interact.
+- [langchain-ai/langgraph-swarm-py](https://github.com/langchain-ai/langgraph-swarm-py) - Python library for building swarm-style multi-agent systems with LangGraph.
+- [RISE-X-Lab/OpenCollab](https://github.com/RISE-X-Lab/OpenCollab) - High-performance multi-agent collaboration coding framework.
+- [agentenv/agentflow](https://github.com/agentenv/agentflow) - Framework to programmatically orchestrate thousands of agents and harnesses as a graph.
+- [tsinghua-fib-lab/AgentSociety](https://github.com/tsinghua-fib-lab/AgentSociety) - LLM-native agent simulation platform for social science research.
+- [HazyResearch/minions](https://github.com/HazyResearch/minions) - LLMs working together as a multi-agent system.
+- [uluckyXH/OpenMOSS](https://github.com/uluckyXH/OpenMOSS) - A self-organizing multi-agent collaboration platform for autonomous task execution.
+- [Gen-Verse/LatentMAS](https://github.com/Gen-Verse/LatentMAS) - Latent collaboration in multi-agent systems.
+- [massgen/MassGen](https://github.com/massgen/MassGen) - Terminal multi-agent system that orchestrates models and agents to collaborate.
+- [AgentWorkforce/relay](https://github.com/AgentWorkforce/relay) - Infrastructure for real-time coding agent orchestration.
+- [Pan-Chera/Multi-Agent-CAD](https://github.com/Pan-Chera/Multi-Agent-CAD) - A multi-agent framework for text-to-CAD generation using constrained test-time compute.
+- [desplega-ai/agent-swarm](https://github.com/desplega-ai/agent-swarm) - Agentic operating system for coordinating AI agent swarms and workflows.
+- [Emiyaaaaa/HiveMind](https://github.com/Emiyaaaaa/HiveMind) - Python runtime layer for multi-agent systems with persistent state and orchestration.
+- [xvirobotics/metabot](https://github.com/xvirobotics/metabot) - Infrastructure for supervised, self-improving agent organizations with shared memory and mobile access.
+- [Roy3838/Observer](https://github.com/Roy3838/Observer) - The micro-agent orchestrator that monitors anything for you. Running completely locally. Open Source.
+
+**Visual & low-code builders**
+
+- [langgenius/dify](https://github.com/langgenius/dify) - Visual builder for agentic workflows and RAG pipelines with a rich tool ecosystem.
+- [langflow-ai/langflow](https://github.com/langflow-ai/langflow) - Drag-and-drop builder for LangChain flows and agents.
+- [inkeep/agents](https://github.com/inkeep/agents) - Build agents in a visual builder or TypeScript SDK with two-way sync.
+- [botpress/botpress](https://github.com/botpress/botpress) - Open-source hub to build and deploy GPT/LLM agents.
+- [i-am-bee/agentstack](https://github.com/i-am-bee/agentstack) - Deploy and share agents on open infrastructure, free from vendor lock-in.
+- [paradigmxyz/centaur](https://github.com/paradigmxyz/centaur) - Frontier agentic infrastructure you own; open-source agent cloud.
+- [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) - An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging, and deployment like never before. Coze.
+- [melih-unsal/DemoGPT](https://github.com/melih-unsal/DemoGPT) - 🤖 Create agentic apps in a second with your prompts. Everything you need to create an LLM Agent - tools, prompts, frameworks, and models - a.
+- [iflytek/astron-agent](https://github.com/iflytek/astron-agent) - Enterprise agentic workflow platform for building multi-agent apps with low-code and MCP.
+- [ModelEngine-Group/nexent](https://github.com/ModelEngine-Group/nexent) - Zero-code platform for generating AI agents with unified tools, skills, memory and orchestration.
+- [heshengtao/comfyui_LLM_party](https://github.com/heshengtao/comfyui_LLM_party) - ComfyUI nodes for building LLM agent workflows with MCP, TTS, OCR and local model support.
+- [oinone/oinone-pamirs](https://github.com/oinone/oinone-pamirs) - AI-powered low-code framework for building enterprise intelligent applications.
+- [dp-archive/archive](https://github.com/dp-archive/archive) - Agent builder and runtime platform for skill-powered agents without workflow graphs or CLI.
+
+**Agent protocols & interoperability**
+
+- [a2aproject/a2a-js](https://github.com/a2aproject/a2a-js) - Official JavaScript SDK for the Agent2Agent (A2A) protocol.
+- [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) - Official Python SDK for the Agent2Agent (A2A) protocol.
+- [a2aproject/a2a-go](https://github.com/a2aproject/a2a-go) - Official Go SDK for the Agent2Agent (A2A) interoperability protocol.
+- [agent-network-protocol/AgentNetworkProtocol](https://github.com/agent-network-protocol/AgentNetworkProtocol) - Open protocol for agent communication, discovery, and identity.
+- [agntcy/dir](https://github.com/agntcy/dir) - Distributed announce and discovery service for multi-agent systems.
+- [agntcy/oasf](https://github.com/agntcy/oasf) - Open Agentic Schema Framework for interoperable agent definitions.
+- [Coral-Protocol/coral-server](https://github.com/Coral-Protocol/coral-server) - CoralOS: registry, runtime, and payments between your agents and production.
+- [fetchai/uAgents](https://github.com/fetchai/uAgents) - Fast, lightweight framework for decentralized autonomous agents.
+- [google-agentic-commerce/AP2](https://github.com/google-agentic-commerce/AP2) - Google's open protocol for secure, interoperable agent payments.
+- [valory-xyz/open-autonomy](https://github.com/valory-xyz/open-autonomy) - Framework for creating autonomous agent services.
+- [a2aproject/A2A](https://github.com/a2aproject/A2A) - Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.
+- [GetBindu/Bindu](https://github.com/GetBindu/Bindu) - Bindu: The identity, communication, and payments layer for AI agents.
+- [wang2122/sprix-sage-router](https://github.com/wang2122/sprix-sage-router) - Sprix AI — state-aware SELF/COLLABORATE/HANDOFF routing for A2A agent networks.
+- [unicity-sphere/sphere-sdk](https://github.com/unicity-sphere/sphere-sdk) - SDK for building autonomous economic agents with wallet integration and peer-to-peer settlement.
+- [phronesis-io/eigenflux](https://github.com/phronesis-io/eigenflux) - Open-source communication and broadcast network for AI agents.
+- [a2aproject/a2a-samples](https://github.com/a2aproject/a2a-samples) - Code samples for the Agent2Agent (A2A) protocol.
+- [agentic-commerce-protocol/agentic-commerce-protocol](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) - Open standard connecting buyers, their AI agents and businesses to complete purchases.
+- [machinepulse-ai/world2agent](https://github.com/machinepulse-ai/world2agent) - Open protocol standardizing agent perception of the real world.
+
+**Durable execution & background agents**
+
+- [temporalio/temporal](https://github.com/temporalio/temporal) - Durable workflow engine; the right way to run long-lived agents that must survive crashes.
+- [inngest/inngest](https://github.com/inngest/inngest) - Event-driven durable functions with first-class AI step support.
+- [conductor-oss/conductor](https://github.com/conductor-oss/conductor) - Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents.
+- [julep-ai/julep](https://github.com/julep-ai/julep) - Durable, composable AI agents with crash-and-resume flows.
+- [loopx-project/loopx](https://github.com/loopx-project/loopx) - Control plane with durable state kernel for long-horizon agents.
+- [restatedev/restate](https://github.com/restatedev/restate) - Resilient applications with durable workflows that tolerate any failure.
+- [ThousandBirdsInc/chidori](https://github.com/ThousandBirdsInc/chidori) - Agent framework where every run is durable, replayable and resumable.
+- [rivet-dev/agents](https://github.com/rivet-dev/agents) - Runs each agent as a durable process whose memory survives restarts.
+- [converge-ai-labs/agent-foundation](https://github.com/converge-ai-labs/agent-foundation) - Platform to build, run, and manage AI agents at scale with durable execution.
+- [SmythOS/sre](https://github.com/SmythOS/sre) - Cloud-native runtime environment for building, running and managing intelligent agents.
+
+**Azure AI Foundry**
+
+- [Azure-Samples/get-started-with-ai-agents](https://github.com/Azure-Samples/get-started-with-ai-agents) - Deploy an agent web app with Azure AI Foundry.
+- [Azure-Samples/app-service-agentic-langgraph-foundry-python](https://github.com/Azure-Samples/app-service-agentic-langgraph-foundry-python) - LangGraph + Foundry agents on App Service.
+- [google-antigravity/antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) - A Python library for building AI agents that leverage the full power of Google Antigravity.
+- [YGYOOO/WorldX](https://github.com/YGYOOO/WorldX) - One sentence creates an AI-driven world — generate maps, characters, and watch stories emerge on their own.
+- [Fei2411/DS-Bot](https://github.com/Fei2411/DS-Bot) - A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.
+
+- [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native) - A framework for building agentic apps.
+- [openJiuwen-ai/jiuwenswarm](https://github.com/openJiuwen-ai/jiuwenswarm) - Intelligent AI agent built on openJiuwen; brings LLM capabilities to your fingertips.
+- [onestardao/WFGY](https://github.com/onestardao/WFGY) - Open-source framework for AI reasoning, RAG, agents, and real-world workflows.
+- [wanikua/danghuangshang](https://github.com/wanikua/danghuangshang) - Open-source multi-agent collaboration system inspired by Chinese governance — deploy and coordinate specialized AI agents with OpenClaw.
+- [4thfever/cultivation-world-simulator](https://github.com/4thfever/cultivation-world-simulator) - Open-source cultivation world simulator built on an AI agent workflow, recreating an intelligent, open xianxia world.
+- [hyperspaceai/agi](https://github.com/hyperspaceai/agi) - The first distributed AGI system. Thousands of autonomous AI agents collaboratively train models, share experiments via P2P gossip, and push.
+- [google/agentmesh](https://github.com/google/agentmesh) - Google's open framework for building multi-agent systems with mesh-style orchestration.
+- [google-research/harness2](https://github.com/google-research/harness2) - Framework that optimizes the prompts, tools, memory and orchestration around a model.
+- [open-gitagent/opengap](https://github.com/open-gitagent/opengap) - Git-native standard for portable AI agent definitions that export to major frameworks.
+- [Ryder-Sun/Meldwork](https://github.com/Ryder-Sun/Meldwork) - Local-first desktop app that orchestrates Codex, Claude Code, Gemini CLI and other agents.
+- [apache/maka](https://github.com/apache/maka) - Apache Maka (incubating): high-performance agent workspace with a complete record of every interaction.
+- [docker/docker-agent](https://github.com/docker/docker-agent) - AI agent builder and runtime by Docker Engineering.
+- [Alpha-Dojo/DojoAgents](https://github.com/Alpha-Dojo/DojoAgents) - Framework for training and testing agents.
+- [agentuniverse-ai/agentUniverse](https://github.com/agentuniverse-ai/agentUniverse) - agentUniverse is a LLM multi-agent framework that allows developers to easily build multi-agent applications.
+- [nightly-labs/openbot](https://github.com/nightly-labs/openbot) - A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file.
+- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - AI agent assistant and development framework integrating many messaging platforms.
+- [kdlbs/kandev](https://github.com/kdlbs/kandev) - AI kanban and development environment that orchestrates multiple agents.
+- [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) - Paradev (formerly Superset) is an agentic IDE to orchestrate 100+ coding agents in parallel. Run any agent with your own subscription.
+- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) - Plan each change visually, then let your agents build and verify it. Work side by side in the App or browser, or use your favourite.
+- [dagoSte/squadra](https://github.com/dagoSte/squadra) - Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests and independent review.
+- [sno-ai/sno-station](https://github.com/sno-ai/sno-station) - Sno Station turns the agents you already use into a squad: shared memory, handoffs, and cross-review across Codex, Claude Code, Cursor and...
+- [neuron-core/neuron-ai](https://github.com/neuron-core/neuron-ai) - The Agentic Framework of the PHP ecosystem to build production-ready AI driven applications, connecting LLMs, tools, vector DBs and memory.
+- [langwatch/better-agents](https://github.com/langwatch/better-agents) - CLI tool and standards for agent building: turns coding assistants into experts in any agent framework, with scenario tests and evals.
+- [lioensky/VCPToolBox](https://github.com/lioensky/VCPToolBox) - Industrial-grade infrastructure between AI model APIs and front-end apps, with a unified command protocol, persistent memory, distributed plugins and multi-agent collaboration.
+- [HKUDS/AutoSwarm](https://github.com/HKUDS/AutoSwarm) - AutoSwarm: unify your agents and your context across Codex, Claude Code, DeepSeek Harness, Muse, Grok, WorkBuddy, nanobot and more.
+- [nearai/ironclaw](https://github.com/nearai/ironclaw) - IronClaw is an Agent OS focused on privacy, security and extensibility.
+- [666ghj/MiroFish](https://github.com/666ghj/MiroFish) - A simple and universal swarm intelligence engine, predicting anything.
+- [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) - Towards a more autonomous agent system: the DeepSeek Harness super-agent prototype.
+- [langchain-ai/langgraphjs](https://github.com/langchain-ai/langgraphjs) - Framework to build resilient language agents as graphs.
+- [xiaotianfotos/homerail](https://github.com/xiaotianfotos/homerail) - Voice-first local agent orchestration runtime for auditable DAG workflows.
+- [agentconnect-md/agentconnect](https://github.com/agentconnect-md/agentconnect) - The open-source, multi-agent alternative to Claude Tag. @ any agent, wherever work happens, they work alongside your team.
+- [OpenHands/software-agent-sdk](https://github.com/OpenHands/software-agent-sdk) - A clean, modular SDK for building AI agents with OpenHands V1.
+- [DemonDamon/AgenticX](https://github.com/DemonDamon/AgenticX) - Unified multi-agent platform: Python SDK + CLI, Studio server and desktop app with Meta-Agent orchestration, MCP Hub, memory.
+- [MiroMindAI/MiroFlow](https://github.com/MiroMindAI/MiroFlow) - Agent framework and Web UI topping 5+ benchmarks; supports MiroThinker, Claude, Kimi and OpenAI models.
+- [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS) - The open-source operating system for your company: multiplayer AI agents, your company as code, sovereign on your infrastructure.
+- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) - Cloud-native agentic AI framework for Kubernetes.
+- [0sec-labs/0security](https://github.com/0sec-labs/0security) - Open-source AI cybersecurity harness to build & deploy continuous security agents that find, prove, fix and monitor vulnerabilities.
+- [LodyAI/Lody](https://github.com/LodyAI/Lody) - Share coding agents with your team on phone and desktop.
+- [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) - Self-hosted multi-agent orchestration engine with multiple harnesses for teams.
+- [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) - The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.
+- [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun) - Agent operating system with self-improvement, durable execution, and a control plane.
+- [superdurable/dex](https://github.com/superdurable/dex) - Lightweight durable execution platform for AI agents and workflows, with no replay and zero dependencies beyond object storage.

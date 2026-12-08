@@ -10,11 +10,15 @@ const NAME = "Awesome AI Agent Stack";
 const OUT = path.resolve(import.meta.dirname, "dist");
 
 const text = (s: string) => s.replace(/<[^>]+>/g, "").replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+// first candidate that fits Google's display limit, else the shortest
+const fit = (max: number, ...c: string[]) => c.find((x) => x.length <= max) ?? c.reduce((a, b) => (b.length < a.length ? b : a));
 const esc = (s: string) => text(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const json = (o: unknown) => JSON.stringify(o).replace(/</g, "\\u003c");
 
 type Entry = { n: string; u: string; d: string; s: number };
 type Group = { type: "group"; title: string; entries: Entry[] };
+type Para = { type: "p"; html: string };
+type Table = { type: "table"; rows: string[][] };
 type Section = { title: string; slug: string; tagline: string; count: number; inMap: boolean; blocks: { type: string }[] };
 
 // GitHub Pages has no SPA rewrites: write one HTML file per category with its own
@@ -54,8 +58,8 @@ function perPageHtml(): Plugin {
       const top = cats.flatMap(entries).filter((e) => e.s).sort((a, b) => b.s - a.s)
         .filter((e, i, a) => a.findIndex((x) => x.u === e.u) === i).slice(0, 30);
       fs.writeFileSync(path.join(OUT, "index.html"), page({
-        title: `${NAME}: ${Math.floor(data.total / 1000).toLocaleString()},000+ open-source AI agent tools, ranked by stars`,
-        desc: `A curated map of ${data.total.toLocaleString()} open-source tools for building AI agents: coding agents, agent frameworks, MCP servers, RAG, memory, local models and more, sorted by category and ranked by GitHub stars.`,
+        title: `${NAME}: ${Math.floor(data.total / 1000).toLocaleString()},000+ open-source AI agent tools`,
+        desc: `${data.total.toLocaleString()} open-source AI agent tools ranked by GitHub stars: coding agents, agent frameworks, MCP servers, RAG, memory and local LLMs.`,
         file: "index.html",
         ld: [{ "@context": "https://schema.org", ...website },
           { "@context": "https://schema.org", "@type": "ItemList", name: "Categories",
@@ -69,11 +73,11 @@ function perPageHtml(): Plugin {
       for (const s of sections) {
         const all = entries(s).slice().sort((a, b) => b.s - a.s);
         const named = all.slice(0, 3).map((e) => e.n.split("/").pop()).join(", ");
-        const desc = s.count
-          ? `${text(s.tagline) || data.tagline} ${s.count} open-source tools ranked by GitHub stars, including ${named}.`
-          : text(s.tagline) || data.tagline;
+        const tag = text(s.tagline), count = `${s.count} open-source tools ranked by GitHub stars, including ${named}.`;
+        const desc = s.count ? fit(160, `${tag} ${count}`, `${tag} ${s.count} open-source tools ranked by GitHub stars.`, count) : fit(160, `${tag} ${data.tagline}`, tag || data.tagline);
         fs.writeFileSync(path.join(OUT, `${s.slug}.html`), page({
-          title: s.count ? `${s.title}: ${s.count} open-source tools ranked by stars | ${NAME}` : `${s.title} | ${NAME}`,
+          title: s.count ? fit(60, `${s.title}: ${s.count} open-source tools | AI Agent Stack`, `${s.title}: ${s.count} open-source tools`, `${s.title}: ${s.count} tools`)
+            : fit(60, `${s.title} | AI Agent Stack`, s.title),
           desc, file: `${s.slug}.html`,
           ld: [{ "@context": "https://schema.org", "@type": "CollectionPage", name: s.title, url: `${SITE}${s.slug}.html`,
             description: desc, isPartOf: website,
@@ -83,7 +87,12 @@ function perPageHtml(): Plugin {
             mainEntity: { "@type": "ItemList", numberOfItems: s.count, itemListElement: all.slice(0, 50).map((e, i) => ({
               "@type": "ListItem", position: i + 1, item: { "@type": "SoftwareSourceCode", name: e.n, codeRepository: e.u, description: text(e.d) } })) } }],
           body: `<p><a href="${BASE}">${NAME}</a></p><h1>${esc(s.title)}</h1><p>${esc(s.tagline)}</p>` +
-            groups(s).map((g) => `${g.title ? `<h2>${esc(g.title)}</h2>` : ""}<ul>${g.entries.map(li).join("")}</ul>`).join(""),
+            s.blocks.map((b) => b.type === "p" ? `<p>${(b as Para).html}</p>`
+              : b.type === "table" ? `<table>${(b as Table).rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</table>`
+              : `${(b as Group).title ? `<h2>${esc((b as Group).title)}</h2>` : ""}<ul>${(b as Group).entries.map(li).join("")}</ul>`).join("") +
+            // cross-links so every category page links to the others (block HTML is already escaped by md_inline)
+            `<h2>More categories</h2><ul>${cats.filter((c) => c.slug !== s.slug).map((c) =>
+              `<li><a href="${BASE}${c.slug}.html">${esc(c.title)}</a> (${c.count} tools)</li>`).join("")}</ul>`,
         }));
       }
       fs.writeFileSync(path.join(OUT, "404.html"), page({

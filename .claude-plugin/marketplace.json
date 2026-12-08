@@ -1,0 +1,18 @@
+{
+  "name": "awesome-ai-agent-stack",
+  "owner": {
+    "name": "tayyabimam1",
+    "url": "https://github.com/tayyabimam1"
+  },
+  "metadata": {
+    "description": "Agent skills from the Awesome AI Agent Stack: pick open-source AI agent tools from a curated list of 6,000+ repos."
+  },
+  "plugins": [
+    {
+      "name": "ai-agent-stack",
+      "source": "./",
+      "description": "Recommends coding agents, frameworks, MCP servers, memory, RAG, sandboxes, gateways and eval tools from the Awesome AI Agent Stack.",
+      "category": "development"
+    }
+  ]
+}

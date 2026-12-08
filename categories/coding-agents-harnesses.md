@@ -1,0 +1,408 @@
+## Coding Agents & Harnesses
+
+<p><a href="../README.md#contents">← All categories</a> · <a href="https://tayyabimam1.github.io/awesome-ai-agent-stack/coding-agents-harnesses.html">Browse ranked by stars</a></p>
+
+*The agent that writes the code. Pick one, learn it deeply.*
+
+**Terminal coding agents**
+
+- [anthropics/claude-code](https://github.com/anthropics/claude-code) - Anthropic's terminal coding agent; the reference harness most of this list is built around.
+- [openai/codex](https://github.com/openai/codex) - OpenAI's lightweight terminal coding agent.
+- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) - Gemini in the terminal with a generous free tier.
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) - Open-source, provider-agnostic coding agent with a polished TUI.
+- [Aider-AI/aider](https://github.com/Aider-AI/aider) - Pair-programming in the terminal with git-native edits; the original open coding agent.
+- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) - Alibaba's open-source terminal coding agent with MCP support.
+- [Twigpine/openclaude](https://github.com/Twigpine/openclaude) - Open Claude Code-compatible harness that runs on any provider.
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - Plugin-first agent harness from DeepSeek.
+- [earendil-works/pi](https://github.com/earendil-works/pi) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI.
+- [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) - Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1.
+- [1jehuang/jcode](https://github.com/1jehuang/jcode) - Memory-efficient terminal coding agent for repo work.
+- [aws/amazon-q-developer-cli](https://github.com/aws/amazon-q-developer-cli) - AWS terminal coding agent with AWS service integration.
+- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - Terminal coding agent with anchored edits and subagents.
+- [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) - Free AI coding agent for the terminal.
+- [CommandCodeAI/command-code](https://github.com/CommandCodeAI/command-code) - Terminal coding agent supporting multiple model providers.
+- [dhanji/g3](https://github.com/dhanji/g3) - Minimal terminal coding agent with multi-model support.
+- [gi-dellav/zerostack](https://github.com/gi-dellav/zerostack) - Lightweight Rust coding agent with Git worktrees and ACP.
+- [github/copilot-cli](https://github.com/github/copilot-cli) - GitHub's terminal coding agent for repo tasks and commands.
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Rust terminal coding agent with MCP, worktrees, and subagents.
+- [gptme/gptme](https://github.com/gptme/gptme) - Terminal agent that codes, browses, and runs autonomously.
+- [Kuberwastaken/claurst](https://github.com/Kuberwastaken/claurst) - Agentic coding assistant for builders who ship.
+- [letta-ai/letta-code](https://github.com/letta-ai/letta-code) - Stateful terminal coding agent with persistent memory.
+- [MayDay-wpf/snow-cli](https://github.com/MayDay-wpf/snow-cli) - Terminal coding agent for OpenAI, Gemini, Claude workflows.
+- [MoonshotAI/kimi-code](https://github.com/MoonshotAI/kimi-code) - Moonshot's terminal coding agent with MCP support.
+- [mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe) - Mistral's terminal coding agent with planning and delegation.
+- [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder) - Local-first terminal coding agent with bring-your-own-model.
+- [neovateai/neovate-code](https://github.com/neovateai/neovate-code) - Terminal coding agent for codegen, fixes, and headless runs.
+- [solvyxtech/molt](https://github.com/solvyxtech/molt) - Coding agent refusing unproven done claims with receipts.
+- [superagent-ai/grok-cli](https://github.com/superagent-ai/grok-cli) - Open-source terminal coding agent for the Grok API.
+- [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) - Minimalist terminal coding agent for SWE tasks.
+- [tailcallhq/forgecode](https://github.com/tailcallhq/forgecode) - Terminal pair programmer with multi-provider model support.
+- [truffle-ai/dexto](https://github.com/truffle-ai/dexto) - Terminal coding agent with local-first tool execution.
+- [vinhnx/VTCode](https://github.com/vinhnx/VTCode) - Rust terminal coding agent with native sandboxing.
+- [vercel-labs/fx](https://github.com/vercel-labs/fx) - Small embeddable Zig coding agent with a Unix-like CLI.
+- [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) - Xiaomi's terminal coding agent with skills and worktrees.
+- [xai-org/grok-build](https://github.com/xai-org/grok-build) - xAI terminal coding agent with full-screen interface.
+- [vstorm-co/pydantic-deepagents](https://github.com/vstorm-co/pydantic-deepagents) - Self-hosted terminal coding assistant and Python framework for deep agents.
+- [charmbracelet/crush](https://github.com/charmbracelet/crush) - Glamourous agentic coding for all.
+- [stakpak/agent](https://github.com/stakpak/agent) - Terminal AI coding agent for agentic software engineering.
+- [Tura-AI/tura](https://github.com/Tura-AI/tura) - Coding agent harness with terminal and editor integrations.
+- [vybestack/llxprt-code](https://github.com/vybestack/llxprt-code) - Multi-provider AI coding assistant CLI for terminal workflows.
+- [fuxicodex/Fuxi](https://github.com/fuxicodex/Fuxi) - FuXi is a fast, self-contained AI coding agent that lives in your terminal — edit code, run commands, and drive tools, with cost-aware routi.
+- [claude-code-best/claude-code](https://github.com/claude-code-best/claude-code) - Runnable and debuggable build of the Claude Code terminal agent.
+- [zai-org/ZCode](https://github.com/zai-org/ZCode) - Extensible coding agent harness from Z.ai.
+- [anus-dev/ANUS](https://github.com/anus-dev/ANUS) - Terminal coding agent that runs on whichever free model is currently available.
+- [shareAI-lab/Kode-CLI](https://github.com/shareAI-lab/Kode-CLI) - Terminal AI agent aimed at general human and computer tasks.
+- [iflow-ai/iflow-cli](https://github.com/iflow-ai/iflow-cli) - Terminal-based coding agent for repository analysis and task automation.
+- [DSH-APP/DSHA](https://github.com/DSH-APP/DSHA) - Run DeepSeek harness and Ubuntu environment on Android without root.
+- [huggingface/tau](https://github.com/huggingface/tau) - Python port of Pi's minimalist coding agent.
+- [google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli) - Terminal CLI that brings the Antigravity agent harness to the command line.
+- [1rgs/nanocode](https://github.com/1rgs/nanocode) - Minimalist terminal-based coding agent harness.
+- [itayinbarr/little-coder](https://github.com/itayinbarr/little-coder) - Coding agent harness tuned for smaller local LLMs.
+- [tanbiralam/claude-code](https://github.com/tanbiralam/claude-code) - Terminal-based agentic coding tool for codebase navigation and task automation.
+- [getkimchi/kimchi](https://github.com/getkimchi/kimchi) - Terminal coding agent with multi-model orchestration.
+- [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) - Open-source terminal coding agent powered by MiniMax.
+- [microsoft/intelligent-terminal](https://github.com/microsoft/intelligent-terminal) - Fork of Windows Terminal with native agent integration through the Agent Client Protocol.
+- [lessweb/deepcode-cli](https://github.com/lessweb/deepcode-cli) - Terminal coding assistant optimized for DeepSeek V4 with reasoning-effort control and Agent Skills.
+- [AntigmaLabs/ante](https://github.com/AntigmaLabs/ante) - Self-contained Rust terminal agent harness, similar to Claude Code or Codex but model-agnostic.
+- [Doorman11991/smallcode](https://github.com/Doorman11991/smallcode) - AI coding agent optimized for small LLMs, scoring 87% on a benchmark with a 4B-active model.
+- [Dicklesworthstone/pi_agent_rust](https://github.com/Dicklesworthstone/pi_agent_rust) - High-performance AI coding agent CLI written in Rust with zero unsafe code.
+- [StartupHakk/OpenMonoAgent.ai](https://github.com/StartupHakk/OpenMonoAgent.ai) - Terminal-native coding agent powered by local LLMs, free and open source.
+- [Twigpine/zero](https://github.com/Twigpine/zero) - Terminal coding agent you control, working with your choice of model on your machine.
+- [lorryjovens-hub/claude-code-rust](https://github.com/lorryjovens-hub/claude-code-rust) - High-performance Rust implementation of Claude Code.
+- [proxysoul/Empryo](https://github.com/proxysoul/Empryo) - AI coding harness for desktop, terminal and CI that edits code by symbol via AST and LSP.
+- [dirac-run/dirac](https://github.com/dirac-run/dirac) - Coding agent focused on efficiency and context curation, using hash-anchored edits.
+- [yusufcanb/tlm](https://github.com/yusufcanb/tlm) - A local CLI copilot powered by Ollama.
+- [tontinton/maki](https://github.com/tontinton/maki) - Efficient AI coding agent extendable by neovim-like Lua plugins.
+- [laude-institute/headlong](https://github.com/laude-institute/headlong) - A bash-based agent microharness with persistent agency and recursive LLMs.
+- [soongenwong/claudecode](https://github.com/soongenwong/claudecode) - Open-source terminal coding agent replicating Claude Code functionality in Rust.
+- [dulikaifazr/Cougar-CLI](https://github.com/dulikaifazr/Cougar-CLI) - An AI programming agent for the command line.
+- [LiuMengxuan04/MiniCode](https://github.com/LiuMengxuan04/MiniCode) - A lightweight terminal coding assistant with Claude Code-like workflow, tool loop, and TUI architecture.
+- [momozi1996/momo-code](https://github.com/momozi1996/momo-code) - AI coding agent that evolves with you.
+- [walter-grace/mac-code](https://github.com/walter-grace/mac-code) - A free local AI coding agent running on Apple Silicon as a Claude Code alternative.
+- [ConardLi/easy-agent](https://github.com/ConardLi/easy-agent) - Terminal coding agent with sandboxing, MCP, and multiple model support.
+- [Harvil1/codeAgent](https://github.com/Harvil1/codeAgent) - Terminal-based coding agent that plans, edits, runs tests, and iterates until tasks complete.
+- [pulseaiclub/phi](https://github.com/pulseaiclub/phi) - Fast terminal-based coding agent with RPC plugins, sub-agents, and MCP support.
+- [OleksandrChekhovskyi/hax](https://github.com/OleksandrChekhovskyi/hax) - A minimalist, terminal-native coding agent written in C.
+
+**IDE, editor & desktop agents**
+
+- [cline/cline](https://github.com/cline/cline) - Autonomous coding agent inside VS Code with human-in-the-loop approvals.
+- [continuedev/continue](https://github.com/continuedev/continue) - Open-source coding agent.
+- [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) - Open-source agentic coding platform for VS Code and JetBrains; the Roo Code successor.
+- [intitni/CopilotForXcode](https://github.com/intitni/CopilotForXcode) - The first GitHub Copilot, Codeium and ChatGPT Xcode Source Editor Extension.
+- [TabbyML/tabby](https://github.com/TabbyML/tabby) - Self-hosted AI coding assistant with autocomplete, chat, and RAG.
+- [avante-corp/avante.nvim](https://github.com/avante-corp/avante.nvim) - Cursor-style AI coding features for Neovim.
+- [baiyuscc13724-max/deepseek-harness-desktop](https://github.com/baiyuscc13724-max/deepseek-harness-desktop) - Desktop client for the DeepSeek Harness coding workbench.
+- [coder/claudecode.nvim](https://github.com/coder/claudecode.nvim) - Neovim bridge making it a first-class Claude Code IDE.
+- [olimorris/codecompanion.nvim](https://github.com/olimorris/codecompanion.nvim) - ACP-based AI chat and coding assistant for Neovim.
+- [PawanOsman/OpenCursor](https://github.com/PawanOsman/OpenCursor) - VS Code coding agent with agentic chat and semantic search.
+- [stagewise-io/stagewise](https://github.com/stagewise-io/stagewise) - Agentic IDE with code editing and app previews.
+- [warpdotdev/warp](https://github.com/warpdotdev/warp) - Agentic terminal combining a modern shell with coding agents.
+- [trypear/pearai-master](https://github.com/trypear/pearai-master) - Open-source AI-native code editor (PearAI).
+- [winfunc/opcode](https://github.com/winfunc/opcode) - Desktop GUI for Claude Code: custom agents and sessions.
+- [zed-industries/zed](https://github.com/zed-industries/zed) - High-performance editor with built-in agentic coding.
+- [editor-code-assistant/eca](https://github.com/editor-code-assistant/eca) - Editor-agnostic AI pair programming server and protocol.
+- [github/CopilotForXcode](https://github.com/github/CopilotForXcode) - GitHub's official Copilot coding assistant for Xcode.
+- [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) - Local-first cross-platform desktop workspace for Claude Code / agents: multi-agent, Git worktrees, code diffs, skill marketplace, multi-mode.
+- [zhukunpenglinyutong/desktop-cc-gui](https://github.com/zhukunpenglinyutong/desktop-cc-gui) - Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI.
+- [CoderLuii/HolyClaude](https://github.com/CoderLuii/HolyClaude) - AI coding workstation: Claude Code + web UI + 8 AI CLIs + headless browser + 50+ tools.
+- [different-ai/openwork](https://github.com/different-ai/openwork) - Open source alternative to Claude Cowork, powered by opencode.
+- [YishenTu/claudian](https://github.com/YishenTu/claudian) - Obsidian plugin that embeds Claude Code, Codex and other agents as a collaborator in your vault.
+- [github/copilot.vim](https://github.com/github/copilot.vim) - Neovim plugin for GitHub Copilot.
+- [conwnet/github1s](https://github.com/conwnet/github1s) - One second to read GitHub code with VS Code.
+- [crynta/terax-ai](https://github.com/crynta/terax-ai) - Lightweight terminal-first AI-native development environment built with Tauri.
+- [vastsa/PI-Desktop](https://github.com/vastsa/PI-Desktop) - Local-first AI coding agent desktop app built on Electron, a Rust core and the pi agent harness.
+- [zhukunpenglinyutong/jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) - JetBrains IDE plugin that provides a GUI for Claude Code and Codex.
+- [op7418/CodePilot](https://github.com/op7418/CodePilot) - Electron desktop client for AI agents with any provider, MCP, skills and phone control.
+- [get-bb/bb](https://github.com/get-bb/bb) - Agent IDE for working with coding agents such as Claude Code and Codex.
+- [omnirush-ai/omnirush-gui](https://github.com/omnirush-ai/omnirush-gui) - Desktop coding agent with free access to frontier models.
+- [ThePrimeagen/99](https://github.com/ThePrimeagen/99) - AI agent plugin for Neovim.
+- [phodal/auto-dev](https://github.com/phodal/auto-dev) - Multi-agent coding development platform built on Kotlin Multiplatform with IntelliJ integration.
+- [kirodotdev/Kiro](https://github.com/kirodotdev/Kiro) - Agentic IDE that works alongside the developer from prototype to production.
+- [zgsm-ai/costrict](https://github.com/zgsm-ai/costrict) - Enterprise AI coding assistant with agent, code review and code completion for IDEs.
+- [zbirenbaum/copilot.lua](https://github.com/zbirenbaum/copilot.lua) - Neovim plugin for GitHub Copilot providing complete API and auto-completion integration.
+- [nickjvandyke/opencode.nvim](https://github.com/nickjvandyke/opencode.nvim) - Neovim plugin to integrate OpenCode LLMs directly into the developer workflow.
+- [twinnydotdev/twinny](https://github.com/twinnydotdev/twinny) - VS Code AI coding assistant with agent mode, completion, chat and edits on local or hosted models.
+- [opensumi/core](https://github.com/opensumi/core) - Framework for building AI-native IDE products, with an MCP client for tool use.
+- [CopilotC-Nvim/CopilotChat.nvim](https://github.com/CopilotC-Nvim/CopilotChat.nvim) - Neovim plugin for chatting with GitHub Copilot.
+- [dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) - Tauri desktop app for DeepSeek Harness with preset plugins and no environment setup.
+- [athasdev/athas](https://github.com/athasdev/athas) - Lightweight Tauri code editor with Git support, AI agents and vim keybindings.
+- [folke/sidekick.nvim](https://github.com/folke/sidekick.nvim) - Neovim plugin providing AI sidekick integration with Claude Code, Copilot, and Gemini CLI.
+- [RAIT-09/obsidian-agent-client](https://github.com/RAIT-09/obsidian-agent-client) - Obsidian plugin that brings ACP agents such as Claude Code, Codex and Gemini CLI into Obsidian.
+- [ggml-org/llama.vim](https://github.com/ggml-org/llama.vim) - Vim plugin for LLM-assisted code and text completion.
+- [Zoo-Code-Org/Zoo-Code](https://github.com/Zoo-Code-Org/Zoo-Code) - Team of AI coding agents inside your code editor.
+- [greggh/claude-code.nvim](https://github.com/greggh/claude-code.nvim) - Neovim plugin for integrating Claude Code AI assistant.
+- [xenodium/agent-shell](https://github.com/xenodium/agent-shell) - Brings AI agents to Emacs with native buffers and key bindings via the Agent Client Protocol.
+- [px0-ai/px0](https://github.com/px0-ai/px0) - Browser-based IDE for reviewing and editing AI-generated code with Git integration.
+- [carlrobertoh/ProxyAI](https://github.com/carlrobertoh/ProxyAI) - An open-source AI copilot plugin for JetBrains IDEs.
+- [hanshuaikang/nezha](https://github.com/hanshuaikang/nezha) - Code editor for the AI agents era with multi-agent support.
+- [egoist/waku](https://github.com/egoist/waku) - Native app for working with all your coding agents.
+- [Rice-dog/code-codex](https://github.com/Rice-dog/code-codex) - Local project file tree and preview companion for Codex Desktop.
+- [ggml-org/llama.vscode](https://github.com/ggml-org/llama.vscode) - VS Code extension for LLM-assisted code and text completion.
+- [dvdsgl/claude-canvas](https://github.com/dvdsgl/claude-canvas) - Give Claude Code an external monitor for enhanced visualization.
+- [chmod777john/swarm-ide](https://github.com/chmod777john/swarm-ide) - IDE built for agent swarms supporting multiple LLMs.
+- [milanglacier/minuet-ai.nvim](https://github.com/milanglacier/minuet-ai.nvim) - Neovim plugin for as-you-type code completion from OpenAI, Gemini, Claude, Ollama and more.
+- [elirantutia/vibeyard](https://github.com/elirantutia/vibeyard) - The IDE built for AI coding agents.
+- [huggingface/llm-vscode](https://github.com/huggingface/llm-vscode) - LLM powered development extension for VSCode.
+- [ai-genie/chatgpt-vscode](https://github.com/ai-genie/chatgpt-vscode) - VS Code extension providing AI pair programming.
+- [aicodeking/pandacode](https://github.com/aicodeking/pandacode) - Desktop workspace for coding agents.
+- [Oleafly/Oleafly](https://github.com/Oleafly/Oleafly) - LaTeX and Typst editor with live collaboration and AI agents.
+- [Kc1t/alethe-agents](https://github.com/Kc1t/alethe-agents) - Desktop workspace for managing multiple coding agents and shells.
+- [huggingface/llm.nvim](https://github.com/huggingface/llm.nvim) - LLM-powered development plugin for Neovim.
+- [madox2/vim-ai](https://github.com/madox2/vim-ai) - AI-powered code assistant for Vim and Neovim.
+- [DeepMyst/Mysti](https://github.com/DeepMyst/Mysti) - AI coding agent team for VS Code where Claude Code and OpenAI Codex collaborate on solutions.
+- [paean-ai/deeptide](https://github.com/paean-ai/deeptide) - Swift-native macOS coding agent built by DeepSeek.
+- [alishobeiri/thread-notebook](https://github.com/alishobeiri/thread-notebook) - AI-powered Jupyter Notebook for generating code and chatting with data.
+- [alchaincyf/fanbox](https://github.com/alchaincyf/fanbox) - A cockpit for vibe coding with file browsing, command agents, and change tracking.
+
+**Autonomous software engineers**
+
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) - Autonomous software-development agent platform with sandboxed execution.
+- [aaif-goose/goose](https://github.com/aaif-goose/goose) - Extensible open-source agent that installs, runs and tests code with any LLM.
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - The project that started the autonomous-agent wave; now a platform for building agents.
+- [ai-christianson/RA.Aid](https://github.com/ai-christianson/RA.Aid) - Autonomous dev agent that plans, edits, and validates.
+- [AndyMik90/Aperant](https://github.com/AndyMik90/Aperant) - Autonomous multi-session AI coding with verification.
+- [aws-samples/remote-swe-agents](https://github.com/aws-samples/remote-swe-agents) - AWS samples for running SWE agents remotely.
+- [bytedance/trae-agent](https://github.com/bytedance/trae-agent) - ByteDance's software engineering agent for repo tasks.
+- [open-inspect/background-agents](https://github.com/open-inspect/background-agents) - Self-hosted background coding system for repo tasks.
+- [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode) - Agentic coding system turning specs into code and sites.
+- [imbue-ai/sculptor](https://github.com/imbue-ai/sculptor) - Imbue's coding agent with verification harnesses.
+- [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe) - Async coding agent working tasks in isolated environments.
+- [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) - Self-improving coding agent for long-running tasks.
+- [Pythagora-io/gpt-pilot](https://github.com/Pythagora-io/gpt-pilot) - AI developer that plans, writes, and debugs whole apps.
+- [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) - Autonomous agent that resolves real GitHub issues.
+- [chaitin/MonkeyCode](https://github.com/chaitin/MonkeyCode) - AI coding platform for teams.
+- [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) - Open-source implementation of AlphaEvolve, an evolutionary coding agent for program discovery.
+- [kuafuai/DevOpsGPT](https://github.com/kuafuai/DevOpsGPT) - Multi-agent system that turns natural-language requirements into working software.
+- [AutoCodeRoverSG/auto-code-rover](https://github.com/AutoCodeRoverSG/auto-code-rover) - Autonomous software engineer that improves codebases using project structure awareness.
+- [yologdev/yoyo-evolve](https://github.com/yologdev/yoyo-evolve) - Coding agent that evolves its own source code with every commit agent-written and test-gated.
+- [magiksoft/aider-desk](https://github.com/magiksoft/aider-desk) - Platform for AI-powered software engineers.
+- [ntegrals/10x](https://github.com/ntegrals/10x) - Open-source agent that speeds AI coding with smart model routing.
+- [strongdm/attractor](https://github.com/strongdm/attractor) - A non-interactive coding agent for use in a software factory.
+- [EuniAI/Prometheus](https://github.com/EuniAI/Prometheus) - Knowledge-graph-driven agent that maps, understands, and repairs codebases.
+- [Agent-Field/SWE-AF](https://github.com/Agent-Field/SWE-AF) - Autonomous fleet of AI agents that plan, code, test, and ship production-grade pull requests.
+- [asklokesh/loki-mode](https://github.com/asklokesh/loki-mode) - Autonomous software factory that generates pull requests from GitHub issues or tasks.
+- [marcus/nightshift](https://github.com/marcus/nightshift) - Uses leftover LLM budget to autonomously generate useful pull requests.
+- [TransformerOptimus/SuperCoder](https://github.com/TransformerOptimus/SuperCoder) - Open-source autonomous software development system that plans and writes code.
+- [diggerhq/opencomputer](https://github.com/diggerhq/opencomputer) - Open-source Devin alternative: a coding agent your team works with in Slack, on its own computers, in your cloud or self-hosted.
+
+**General-purpose agent harnesses**
+
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - Self-improving general-purpose agent with a large skills ecosystem.
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) - Cross-platform agent that operates the OS, not just the editor.
+- [agentlas-ai/Agentlas-OS](https://github.com/agentlas-ai/Agentlas-OS) - Local-first OS staffing specialist agent teams per task.
+- [truefoundry/trueforge](https://github.com/truefoundry/trueforge) - Open-source agent harness that turns an LLM into a working agent runtime.
+- [autonomous-ai/openharness](https://github.com/autonomous-ai/openharness) - Harness to run all your coding agents across all your machines.
+- [androoAGI/starnet](https://github.com/androoAGI/starnet) - Local-first desktop agent harness where agents work in a pixel-art station.
+- [InsForge/InsForge](https://github.com/InsForge/InsForge) - The all-in-one, open-source backend platform for agentic coding. InsForge gives your coding agent database, auth, storage, compute, hosting,.
+- [XiaoDuoYa/codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt) - ChatGPT thinks. Codex works. Use ChatGPT as the planning brain while keeping the Codex harness.
+- [teaql/teaql-agent-kit](https://github.com/teaql/teaql-agent-kit) - A model-mediated harness for reliable agentic software development.
+- [dohooo/helmor](https://github.com/dohooo/helmor) - Open-source local workbench for multi-agent software development.
+- [HKUDS/OpenHarness](https://github.com/HKUDS/OpenHarness) - Open agent harness with a built-in personal agent called Ohmo.
+- [yc-software/qm](https://github.com/yc-software/qm) - Multiplayer agent harness for work.
+- [mindfold-ai/Trellis](https://github.com/mindfold-ai/Trellis) - Agent harness for agentic coding workflows with Claude Code and Codex.
+- [OpenBMB/XAgent](https://github.com/OpenBMB/XAgent) - Autonomous LLM agent for solving complex tasks.
+- [thirdlayerinc/autoagent](https://github.com/thirdlayerinc/autoagent) - Autonomous harness for engineering tasks.
+- [onecli/onecli](https://github.com/onecli/onecli) - Open-source sandboxed agent harness that gives each employee a secured personal agent.
+- [Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness) - Agent harness platform aimed at recursive self-improvement.
+- [yb2460/harness-anything](https://github.com/yb2460/harness-anything) - An AI agent control hub for office software and CLI commands.
+- [ShenSeanChen/waku-agent](https://github.com/ShenSeanChen/waku-agent) - Local-first Python agent harness with an agent loop, memory and evals in readable code.
+- [zhnt/loushang](https://github.com/zhnt/loushang) - AI-native agent harness for coding workflows with multi-model orchestration.
+- [AgnesAI-Labs/agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness) - Pluggable agent harness for Forward Deployed Engineering.
+- [AMAP-ML/LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness) - Harness for long-running computer-use agents with fresh-context runs, durable state and auditing.
+- [exoharness/exo](https://github.com/exoharness/exo) - Recursive agent and harness architecture that can safely edit all aspects of itself at runtime.
+- [razzant/ouroboros](https://github.com/razzant/ouroboros) - Self-creating autonomous AI agent for general-purpose and coding tasks.
+- [openonion/connectonion](https://github.com/openonion/connectonion) - Agent CLI harness for building and running agents from the command line.
+- [valkor-ai/loom](https://github.com/valkor-ai/loom) - Loop engineering framework for agentic software delivery.
+- [ishaan1013/shadow](https://github.com/ishaan1013/shadow) - Background coding agent and real-time web interface.
+- [limecloud/lime](https://github.com/limecloud/lime) - Full-stack AI agent for coding, files, terminals, research and multi-agent workflows.
+- [hesamsheikh/octogent](https://github.com/hesamsheikh/octogent) - An orchestration dashboard for managing Claude Code context and automation.
+- [huiliyi37/Tianshu-harness](https://github.com/huiliyi37/Tianshu-harness) - A terminal coding agent harness that externalizes goals and state to ensure stable delivery.
+- [SaladDay/pi-from-scratch](https://github.com/SaladDay/pi-from-scratch) - 600-line TypeScript implementation of a minimalist AI agent framework.
+- [hoangnb24/repository-harness](https://github.com/hoangnb24/repository-harness) - Turns any repo into an agent-ready workspace for coding agents.
+- [rasbt/mini-coding-agent](https://github.com/rasbt/mini-coding-agent) - A minimal Python implementation explaining the core components of coding agents.
+- [Chorus-AIDLC/Chorus](https://github.com/Chorus-AIDLC/Chorus) - Agent harness for AI-human collaboration and task management.
+- [cuga-project/cuga-agent](https://github.com/cuga-project/cuga-agent) - An open-source generalist agent harness for the enterprise supporting complex tasks.
+- [withkynam/vibecode-pro-max-kit](https://github.com/withkynam/vibecode-pro-max-kit) - Spec-driven coding harness with multiple agents and skills for autonomous feature development.
+- [Onelevenvy/flock](https://github.com/Onelevenvy/flock) - Desktop multi-agent harness in Rust and React, powered by langgraph-rust.
+- [pat-jj/harness-1](https://github.com/pat-jj/harness-1) - Recipe for training long-horizon search agents with a stateful harness.
+- [wk42worldworld/cybercode](https://github.com/wk42worldworld/cybercode) - An AI agent combining Claude Code coding capabilities with Hermes Agent self-evolution.
+- [qiz029/dscode](https://github.com/qiz029/dscode) - A DeepSeek coding agent harness with persistent shell and Chrome MCP integration.
+
+**Multi-agent orchestration on top of coding agents**
+
+- [stablyai/orca](https://github.com/stablyai/orca) - Agentic Development Environment for running fleets of parallel coding agents.
+- [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Teams-first multi-agent orchestration layer for Claude Code.
+- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) - Graph-based multi-agent workflows triggered from a single prompt.
+- [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) - Delegate review or tasks from Claude Code to Codex.
+- [asheshgoplani/agent-deck](https://github.com/asheshgoplani/agent-deck) - Kanban-style TUI for running parallel coding agents.
+- [AutoMaker-Org/automaker](https://github.com/AutoMaker-Org/automaker) - Autonomous coding agent orchestrator for multi-agent builds.
+- [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) - AWS Labs harness for orchestrating CLI coding agents.
+- [Charlie85270/Dorothy](https://github.com/Charlie85270/Dorothy) - TUI dashboard for parallel Claude Code sessions.
+- [coder/xum](https://github.com/coder/xum) - A desktop app for isolated, parallel agentic development.
+- [Dicklesworthstone/ntm](https://github.com/Dicklesworthstone/ntm) - Named tmux manager coordinating AI coding agents.
+- [dagger/container-use](https://github.com/dagger/container-use) - Isolated dev environments for parallel coding agents.
+- [gastownhall/gastown](https://github.com/gastownhall/gastown) - Terminal multi-agent coding orchestrator.
+- [generalaction/emdash](https://github.com/generalaction/emdash) - Open-source agentic development environment for running coding agents in parallel.
+- [getpaseo/paseo](https://github.com/getpaseo/paseo) - Parallel coding agent orchestrator for Claude and Codex.
+- [herdrdev/herdr](https://github.com/herdrdev/herdr) - Agent-aware multiplexer for building agentic coding systems.
+- [johannesjo/parallel-code](https://github.com/johannesjo/parallel-code) - Run multiple coding agents in parallel workspaces.
+- [launchapp-dev/animus-cli](https://github.com/launchapp-dev/animus-cli) - Orchestrator running multi-model dev teams from YAML.
+- [looptroop-ai/LoopTroop](https://github.com/looptroop-ai/LoopTroop) - Local AI coding orchestration for repo-scale work.
+- [madarco/agentbox](https://github.com/madarco/agentbox) - Run coding agents in parallel sandboxed VMs.
+- [mixpeek/amux](https://github.com/mixpeek/amux) - Control plane running dozens of parallel coding agents.
+- [nimbalyst/nimbalyst](https://github.com/nimbalyst/nimbalyst) - Open-source visual workspace for Claude Code, Codex, and OpenCode.
+- [nwiizo/ccswarm](https://github.com/nwiizo/ccswarm) - Swarm manager orchestrating Claude Code sessions in worktrees.
+- [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop AI workforce coordinating coding agents.
+- [penso/arbor](https://github.com/penso/arbor) - Multi-agent coding orchestration in the terminal.
+- [pungme/superagent-desktop](https://github.com/pungme/superagent-desktop) - macOS desktop giving coding agents a browser and simulator.
+- [raysonmeng/agent-bridge](https://github.com/raysonmeng/agent-bridge) - Local bridge for Claude Code and Codex collaboration.
+- [sahithvibudhi/vibe-tree](https://github.com/sahithvibudhi/vibe-tree) - Execute Claude Code tasks in parallel git worktrees.
+- [simion/termic](https://github.com/simion/termic) - Terminal multiplexer for agent coding sessions.
+- [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad) - Manage multiple Claude Code agents from one unified TUI.
+- [standardagents/dmux](https://github.com/standardagents/dmux) - tmux-based multiplexer for parallel agent sessions.
+- [stravu/crystal](https://github.com/stravu/crystal) - Desktop app running parallel Claude Code sessions.
+- [subsy/ralph-tui](https://github.com/subsy/ralph-tui) - TUI runner for Ralph-style autonomous coding loops.
+- [tempestai-dev/tempest](https://github.com/tempestai-dev/tempest) - Tauri desktop running CLI coding agents in parallel.
+- [wainmann/agent-manager](https://github.com/wainmann/agent-manager) - Go TUI running coding agents side by side in tmux.
+- [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) - Desktop cowork app that runs Claude Code, Codex, OpenCode and other agents.
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) - Ghostty-based macOS terminal with vertical tabs and notifications for coding agents.
+- [openchamber/openchamber](https://github.com/openchamber/openchamber) - Agentic development environment built on the OpenCode agent.
+- [alvinunreal/oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim) - Lean multi-agent suite for OpenCode with model mixing and auto delegation.
+- [darrenhinde/OpenAgentsControl](https://github.com/darrenhinde/OpenAgentsControl) - Plan-first agent framework with approval-gated execution for coding workflows.
+- [codeaholicguy/ai-devkit](https://github.com/codeaholicguy/ai-devkit) - Control plane for managing and standardizing AI coding agents.
+- [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) - Get 10X more out of Claude Code, Codex or any coding agent.
+- [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin) - Local multi-agent harness driving your Claude Code and Codex subscriptions.
+- [coleam00/Archon](https://github.com/coleam00/Archon) - Open-source harness builder for AI coding agents.
+- [mattpocock/sandcastle](https://github.com/mattpocock/sandcastle) - Orchestrate sandboxed coding agents in TypeScript.
+- [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) - Meta-harness orchestrating Claude Code, Codex, Cursor, and custom agents.
+- [openai/symphony](https://github.com/openai/symphony) - Turns project work into isolated, autonomous implementation runs.
+- [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) - Run and supervise teams of coding agents from planning to merge.
+- [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) - Git worktree CLI built for running AI coding agents in parallel.
+- [mvschwarz/openrig](https://github.com/mvschwarz/openrig) - Persistent teams of Claude Code, Codex and Pi agents with roles and shared context.
+- [Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios) - Terminal window manager that tracks what your agents are doing.
+- [zeronsh/zeron](https://github.com/zeronsh/zeron) - Native control plane for Claude Code, Codex, Cursor and other coding agents.
+- [SeemSeam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) - Visible multi-agent CLI workspace for mixing Codex, Claude, Gemini, Kimi, Qwen, Cursor, Copilot, Pi, OpenCode, and other AI coding agents.
+- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini.
+- [kungfu-systems/kungfu](https://github.com/kungfu-systems/kungfu) - Your agents don’t hand off the work. Kungfu keeps the same Work moving across Codex, Claude, OpenCode, and your own execution surface.
+- [the-open-engine/zeroshot](https://github.com/the-open-engine/zeroshot) - Runs coding agents as a graph: one agent implements, independent agents review, failures go to repair, and nothing ships until the checks pa.
+- [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) - Layer for Codex CLI that adds hooks, agent teams and HUDs.
+- [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell) - Pi-native workspace for AI-assisted development with parallel coding agents, live tasks, Git diffs, memory and permission controls.
+- [spacering-net/codeg](https://github.com/spacering-net/codeg) - Collaborative multi-agent coding workspace aggregating sessions from various coding agents.
+- [hardbeat920/monocode](https://github.com/hardbeat920/monocode) - Graphical interface for working with coding agents.
+- [code-yeongyu/lazycodex](https://github.com/code-yeongyu/lazycodex) - Agent harness inside Codex that adds project memory, planning, execution and verification.
+- [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) - DeepSeek Harness plugin for multi-agent teams with task assignment and messaging.
+- [moazbuilds/CodeMachine-CLI](https://github.com/moazbuilds/CodeMachine-CLI) - Orchestrate AI coding agents into repeatable, long-running workflows from the CLI.
+- [supabitapp/supacode](https://github.com/supabitapp/supacode) - Command center for running coding agents in git worktrees.
+- [vercel-labs/coding-agent-template](https://github.com/vercel-labs/coding-agent-template) - Multi-agent AI coding platform built on Vercel Sandbox and AI Gateway.
+- [reason-machines/reason-network](https://github.com/reason-machines/reason-network) - Engine for multi-agent communication and coordination between coding agents.
+- [Dicklesworthstone/agentic_coding_flywheel_setup](https://github.com/Dicklesworthstone/agentic_coding_flywheel_setup) - Bootstraps an Ubuntu VPS into a multi-agent AI coding environment in about 30 minutes.
+- [fujibee/agmsg](https://github.com/fujibee/agmsg) - Cross-vendor messaging for CLI coding agents, built with Bash and SQLite.
+- [ShawnPana/smux](https://github.com/ShawnPana/smux) - tmux configuration with terminal automation and agent-to-agent communication.
+- [cline/kanban](https://github.com/cline/kanban) - Local web app that runs CLI agents in parallel.
+
+**Remote control & session monitoring**
+
+- [amantus-ai/vibetunnel](https://github.com/amantus-ai/vibetunnel) - Share terminal agent sessions over the web.
+- [Dimillian/CodexMonitor](https://github.com/Dimillian/CodexMonitor) - macOS menu-bar monitor for Codex CLI sessions.
+- [kbwo/ccmanager](https://github.com/kbwo/ccmanager) - Session manager for Claude Code with usage tracking.
+- [omnara-ai/omnara](https://github.com/omnara-ai/omnara) - Remote monitoring and control for coding agents.
+- [rustykuntz/clideck](https://github.com/rustykuntz/clideck) - Phone-friendly dashboard for CLI coding agents.
+- [slopus/happy](https://github.com/slopus/happy) - Mobile client for monitoring Claude Code sessions.
+- [soul-sol/agent-watch](https://github.com/soul-sol/agent-watch) - Stall detection for background Claude Code and Codex jobs.
+- [tryatlas/atlas](https://github.com/tryatlas/atlas) - Source control for agents that tracks and queries changes from multiple coding agents.
+- [tiann/hapi](https://github.com/tiann/hapi) - App for driving Codex, Claude Code and OpenCode sessions from anywhere.
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) - Visually annotate and review coding agent plans and diffs, and share them.
+- [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) - Use Claude Code on mobile and web via CloudCLI.
+- [stefanprodan/cctop](https://github.com/stefanprodan/cctop) - Live top-style monitor for Claude Code sessions.
+- [tomasz-tomczyk/crit](https://github.com/tomasz-tomczyk/crit) - A feedback loop between you and your agent: review plans and diffs fast.
+- [ewsun22/codex-manager](https://github.com/ewsun22/codex-manager) - Desktop control center for OpenAI Codex sessions.
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - Mobile, web and desktop control surface for the coding agents on your machine.
+- [Louis-CFM/coucou](https://github.com/Louis-CFM/coucou) - Notch companion that watches your coding agents and alerts you.
+- [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect) - Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Feishu/Lark, DingTalk, Slack, Telegram, Disco.
+- [eneskirca/nodeterm](https://github.com/eneskirca/nodeterm) - Node-based terminal manager for AI coding agents — tmux-backed terminals and parallel agent sessions as draggable nodes on an infinite pan/z.
+- [happier-dev/happier](https://github.com/happier-dev/happier) - Web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, ful.
+- [AltanS/collie](https://github.com/AltanS/collie) - Herdr mobile client for iPhone and Android. A self-hosted PWA to drive Claude Code, Pi, Codex and OpenCode in Herdr, tmux or zellij from you.
+- [Ataraxy-Labs/opensessions](https://github.com/Ataraxy-Labs/opensessions) - tmux sidebar for coding agents — Amp, Claude Code, Codex, OpenCode. Per-thread markers, local HTTP API, live session state.
+- [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) - Web interface for using Hermes Agent from a browser or a phone.
+- [its-maestro-baby/maestro](https://github.com/its-maestro-baby/maestro) - Desktop app that runs up to 6 AI coding sessions in parallel, each in its own isolated git worktree.
+- [agegr/pi-web](https://github.com/agegr/pi-web) - Web UI for the pi coding agent.
+- [rullerzhou-afk/clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) - Pixel desktop pet that reflects the activity of Claude Code, Codex, Cursor and other coding agents.
+- [graykode/abtop](https://github.com/graykode/abtop) - htop-style terminal monitor for Claude Code and Codex CLI sessions, tokens and rate limits.
+- [Emanuele-web04/remodex](https://github.com/Emanuele-web04/remodex) - Remote control app for Codex sessions.
+- [zarazhangrui/lark-coding-agent-bridge](https://github.com/zarazhangrui/lark-coding-agent-bridge) - Bridge connecting Feishu and Lark messaging with local Claude Code or Codex CLI sessions.
+- [overwirehq/claude-code-telegram](https://github.com/overwirehq/claude-code-telegram) - Telegram bot enabling remote access to Claude Code with session persistence and full AI assistance.
+- [wxtsky/CodeIsland](https://github.com/wxtsky/CodeIsland) - Notch panel for MacBooks showing live status and approvals for 30+ AI coding tools.
+- [Nexting-ai/nexting](https://github.com/Nexting-ai/nexting) - Remote control for Claude Code, Codex, Grok and Cursor sessions from a phone or wearable.
+- [devswha/ovis](https://github.com/devswha/ovis) - Browser and phone client for herdr: chat and live terminals for Claude Code, Codex and more.
+- [Octane0411/open-vibe-island](https://github.com/Octane0411/open-vibe-island) - Native macOS control center to monitor AI coding agent sessions and approve actions.
+- [deepcoldy/botmux](https://github.com/deepcoldy/botmux) - Bridges Feishu/Lark to AI coding CLIs, giving each chat its own live-streaming session.
+- [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom) - Cloud-based agent harness for running coding agents in isolated environments.
+- [jamro/tiny-engineer](https://github.com/jamro/tiny-engineer) - Desktop robot that visualizes coding-agent activity such as reading, thinking, and writing code.
+- [eliasstravik/shepherdr](https://github.com/eliasstravik/shepherdr) - Plugin for running and monitoring many coding agents across machines from a phone, tablet, or desktop.
+- [K9i-0/ccpocket](https://github.com/K9i-0/ccpocket) - Mobile client to control Codex and Claude coding agents via WebSocket bridge.
+- [marcus/sidecar](https://github.com/marcus/sidecar) - A TUI tool for CLI agents providing diffs, file trees, and task management.
+
+**Account, session & proxy managers**
+
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - Desktop switcher for Claude Code, Codex, OpenCode and friends.
+- [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router) - Route Claude Code requests across models and providers.
+- [heyhuynhgiabuu/proxypal](https://github.com/heyhuynhgiabuu/proxypal) - Expose your chat subscriptions as local OpenAI-compatible endpoints.
+- [badrisnarayanan/antigravity-claude-proxy](https://github.com/badrisnarayanan/antigravity-claude-proxy) - Proxy Antigravity-provided Claude/Gemini models to any client.
+- [starbaser/ccproxy](https://github.com/starbaser/ccproxy) - Hook any Claude Code request, modify responses, route custom models.
+- [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) - Account manager and one-click switcher for Antigravity.
+- [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools) - Multi-account manager for AI IDEs such as Cursor, Windsurf and Codex, with quota monitoring.
+- [SaladDay/cc-switch-cli](https://github.com/SaladDay/cc-switch-cli) - Cross-platform CLI helper for Claude Code, Codex and Gemini CLI.
+- [router-for-me/EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI) - Desktop GUI for CLIProxyAPI that also auto-configures popular AI agents.
+- [farouqaldori/vibe-notch](https://github.com/farouqaldori/vibe-notch) - Minimal macOS session manager for Claude Code notifications without context switching.
+- [Draculabo/AntigravityManager](https://github.com/Draculabo/AntigravityManager) - Desktop application to manage accounts and quotas for AI coding tools through a local gateway.
+- [numman-ali/cc-mirror](https://github.com/numman-ali/cc-mirror) - Creates isolated Claude Code variants on custom providers such as Z.ai, OpenRouter and LiteLLM.
+- [yigitkonur/cli-continues](https://github.com/yigitkonur/cli-continues) - Resumes an AI coding session in another tool such as Claude Code, Codex or Cursor.
+
+**CI & GitHub Actions**
+
+- [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) - Official Claude Code GitHub Action for CI automation.
+- [github/gh-aw](https://github.com/github/gh-aw) - GitHub Agentic Workflows for running agents in CI.
+- [google-github-actions/run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli) - GitHub Action running Gemini CLI in workflows.
+- [openai/codex-action](https://github.com/openai/codex-action) - Official Codex GitHub Action for automated coding tasks.
+
+**App builders**
+
+- [dyad-sh/dyad](https://github.com/dyad-sh/dyad) - Local desktop AI app builder that iterates on full-stack code.
+- [onlook-dev/onlook](https://github.com/onlook-dev/onlook) - Open-source visual editor with AI app generation.
+- [Nutlope/llamacoder](https://github.com/Nutlope/llamacoder) - Open-source Claude Artifacts clone generating apps with Llama.
+- [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) - Turn a screenshot into clean HTML/Tailwind/React.
+- [wandb/openui](https://github.com/wandb/openui) - Lets you describe a UI in plain text and see it rendered live.
+- [cloudflare/vibesdk](https://github.com/cloudflare/vibesdk) - Open-source vibe coding platform for building your own, built on the Cloudflare stack.
+- [convex/chef](https://github.com/convex/chef) - AI app builder that generates a full-stack backend and frontend from natural language.
+- [anymorph-ai/Claudable](https://github.com/anymorph-ai/Claudable) - Open-source web builder that leverages local CLI coding agents to build and deploy apps.
+
+**Protocols & standards**
+
+- [agentsmd/agents.md](https://github.com/agentsmd/agents.md) - Open standard for AGENTS.md agent instructions.
+- [agentclientprotocol/agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) - Protocol connecting editors to coding agents.
+- [unstablebuild/rune](https://github.com/unstablebuild/rune) - the development environment for pros.
+- [wangmiaozero/pi-harness](https://github.com/wangmiaozero/pi-harness) - Superset of the Pi coding agent with a visual workspace, run controls and agent teams.
+- [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) - Multi-agent workflow configs ported across Claude Code, Codex, Copilot, OpenCode and more.
+- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) - CLI tool and template collection for configuring and monitoring Claude Code.
+- [maddada/Ghostex](https://github.com/maddada/Ghostex) - Native agents workspace built in Rust with 20+ agents and mobile apps.
+- [peteromallet/desloppify](https://github.com/peteromallet/desloppify) - Agent harness to make slop code well-engineered and beautiful.
+- [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) - Agent harness for learning difficult things.
+- [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) - Vibe code with pi in a lightweight, real IDE that customises itself around you.
+- [storytold/craft-anything](https://github.com/storytold/craft-anything) - See how any website, app or game works, then have AI build your own version: an open-source, clean-room engine in pure Rust.
+- [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) - The coding harness with Hermes Agent wired into the IDE.
+- [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) - Git. Ship. Done: a spec-driven development core for coding agents.
+- [kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew) - A persistent workspace for development work that self-improves and continues beyond one session.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) - DeepSeek Harness in your pocket: run dsh on your phone locally, or remote-control your computer.
+- [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus) - The native macOS harness for AI agents: any model, persistent memory, autonomous operation.
+- [egoist/kero](https://github.com/egoist/kero) - A cross-platform native terminal app optimized for agents.
+- [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) - Remote access to local DSH, Codex, Cursor, and Claude Code workspaces over a low-latency, end-to-end encrypted P2P network.
+- [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) - Lets your CLI agent pick up work in the background and follow it through on its own, only pinging you when a decision is needed.
+- [snarktank/ralph](https://github.com/snarktank/ralph) - An autonomous AI agent loop that runs repeatedly until all PRD items are complete.
+- [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) - Community-maintained DeepSeek Harness companion: host compatibility, status diagnostics, prompt management, updates and local backup/rollback.
+- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) - An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex, developed and maintained with no human intervention.
+- [yynxxxxx/Codex-X](https://github.com/yynxxxxx/Codex-X) - Visual manager for OpenAI Codex desktop/CLI: provider/API switching, session sync, prompt injection, Skills/MCP management, visual TOML config.
+- [agentclientprotocol/claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) - Adapter that lets any ACP client use the Claude Agent SDK.
+- [eclipse-theia/theia](https://github.com/eclipse-theia/theia) - Eclipse Theia is an open-source platform for building custom IDEs and tools. It includes Theia AI, the vendor-neutral AI harness platform.
+- [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) - OpenCode (Rune) desktop client and embeddable Rune session crates.
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Agent harness leaving decisions to the model: ~200-word prompt, one bash tool, self-edited context, cost and time meter.

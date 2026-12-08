@@ -1,0 +1,346 @@
+## Local Models, Inference & Hardware
+
+<p><a href="../README.md#contents">← All categories</a> · <a href="https://tayyabimam1.github.io/awesome-ai-agent-stack/local-models-inference-hardware.html">Browse ranked by stars</a></p>
+
+*Run, fine-tune and quantize open models on your own hardware.*
+
+**Serving**
+
+- [ollama/ollama](https://github.com/ollama/ollama) - Run models locally with one command; the default for development.
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) - CPU/GPU inference in C++; the engine behind most local tooling.
+- [vllm-project/vllm](https://github.com/vllm-project/vllm) - High-throughput production serving with paged attention.
+- [sgl-project/sglang](https://github.com/sgl-project/sglang) - Fast serving with structured generation and prefix caching.
+- [lmstudio-ai/lms](https://github.com/lmstudio-ai/lms) - CLI for LM Studio's local model server.
+- [bentoml/OpenLLM](https://github.com/bentoml/OpenLLM) - Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud.
+- [mudler/LocalAI](https://github.com/mudler/LocalAI) - LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
+- [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) - Distribute and run LLMs with a single file.
+- [mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) - Universal LLM Deployment Engine with ML Compilation.
+- [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) - NVIDIA's official optimized inference engine for LLMs on CUDA GPUs.
+- [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) - KVCache-centric disaggregated LLM serving platform behind Moonshot AI's Kimi.
+- [microsoft/BitNet](https://github.com/microsoft/BitNet) - Official inference framework for 1-bit LLMs.
+- [lyogavin/airllm](https://github.com/lyogavin/airllm) - AirLLM 70B inference with single 4GB GPU.
+- [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) - Datacenter-scale model serving on your desktop for massive local models.
+- [vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni) - Framework for efficient inference with omni-modality models.
+- [Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy) - Pure-Rust WebGPU inference engine, GGUF-native and OpenAI-API compatible.
+- [PaddlePaddle/FastDeploy](https://github.com/PaddlePaddle/FastDeploy) - High-performance inference and deployment toolkit for LLMs and VLMs.
+- [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp) - Fork of llama.cpp with state-of-the-art quantization formats and faster inference.
+- [containers/ramalama](https://github.com/containers/ramalama) - Serve local AI models through familiar container workflows, from any model source.
+- [sammcj/gollama](https://github.com/sammcj/gollama) - Terminal manager for your Ollama models, written in Go.
+- [sybil-solutions/local-studio](https://github.com/sybil-solutions/local-studio) - Control panel for local vLLM, SGLang, llama.cpp, and exllamav3 servers.
+- [intentee/paddler](https://github.com/intentee/paddler) - Open-source LLM and VLM load balancer for self-hosting at scale.
+- [nobodywho-ooo/nobodywho](https://github.com/nobodywho-ooo/nobodywho) - Inference engine for running LLMs locally and efficiently on any device.
+- [turboderp-org/exllamav3](https://github.com/turboderp-org/exllamav3) - Optimized quantization and inference library for LLMs on consumer GPUs.
+- [GradientHQ/parallax](https://github.com/GradientHQ/parallax) - Distributed model serving framework to build your own AI cluster anywhere.
+- [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni) - High-performance serving framework for audio and unified multimodal models.
+- [openvinotoolkit/model_server](https://github.com/openvinotoolkit/model_server) - Scalable inference server for models optimized with OpenVINO.
+- [foldl/chatllm.cpp](https://github.com/foldl/chatllm.cpp) - Pure C++ implementation of several models for real-time chat on CPU and GPU.
+- [mosecorg/mosec](https://github.com/mosecorg/mosec) - High-performance ML model serving with dynamic batching and CPU/GPU pipelines.
+- [gavamedia/deltafin](https://github.com/gavamedia/deltafin) - Run the full Kimi K3 model on a single device with an OpenAI-compatible server.
+- [EricLBuehler/candle-vllm](https://github.com/EricLBuehler/candle-vllm) - Efficient platform for inference and serving of local LLMs with OpenAI-compatible API.
+- [brontoguana/krasis](https://github.com/brontoguana/krasis) - Hybrid LLM runtime for running larger models on VRAM-limited consumer hardware.
+- [spark-arena/sparkrun](https://github.com/spark-arena/sparkrun) - Launch and manage LLM inference workloads on NVIDIA DGX Spark systems.
+- [localai-org/vllm.cpp](https://github.com/localai-org/vllm.cpp) - Community C++ engine mirroring vLLM with continuous batching and paged KV cache.
+- [thushan/olla](https://github.com/thushan/olla) - Lightweight proxy and load balancer for LLM infrastructure with failover.
+- [mohitsoni48/TurboLLM](https://github.com/mohitsoni48/TurboLLM) - Run any local LLM engine auto-tuned to your GPU with web UI and OpenAI-compatible API.
+- [onnx/turnkeyml](https://github.com/onnx/turnkeyml) - No-code CLI for accelerating ONNX model deployment workflows.
+- [timtoole02/Camelid](https://github.com/timtoole02/Camelid) - Rust-native local inference backend with evidence-gated model compatibility.
+- [wladimiravila/esp32s3-distributed-ai](https://github.com/wladimiravila/esp32s3-distributed-ai) - Distributed LLM inference across ESP32-S3 boards, fully offline.
+- [b4rtaz/distributed-llama](https://github.com/b4rtaz/distributed-llama) - Distributed LLM inference that clusters home devices to run larger models faster.
+- [xLLM-AI/xllm](https://github.com/xLLM-AI/xllm) - High-performance inference engine for LLM, VLM and DiT models on diverse accelerators.
+- [Luce-Org/lucebox](https://github.com/Luce-Org/lucebox) - Speculative LLM inference server tuned for heterogeneous hardware and consumer GPUs.
+- [syv-ai/HyperQwen](https://github.com/syv-ai/HyperQwen) - Serves large Qwen models quickly on consumer 24 GB GPUs.
+- [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) - Pure C++ inference engine for audio models, built on ggml.
+- [shell-nlp/gpt_server](https://github.com/shell-nlp/gpt_server) - Open framework for production deployment of LLMs, embeddings, and rerankers.
+- [kvcache-ai/ktransformers](https://github.com/kvcache-ai/ktransformers) - CPU-GPU heterogeneous inference for giant MoE models on modest hardware.
+- [Tiiny-AI/PowerInfer](https://github.com/Tiiny-AI/PowerInfer) - High-speed LLM serving for local deployment on consumer GPUs.
+- [EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs) - Fast, flexible LLM inference engine in Rust with an OpenAI-compatible API.
+- [huggingface/candle](https://github.com/huggingface/candle) - Minimalist ML framework for Rust with CUDA and inference support.
+- [abetlen/llama-cpp-python](https://github.com/abetlen/llama-cpp-python) - Python bindings for llama.cpp with an OpenAI-compatible API server.
+- [tracel-ai/burn](https://github.com/tracel-ai/burn) - Next-generation deep learning framework for Rust: flexible and portable.
+- [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap) - Reliably hot-swap models behind any OpenAI-compatible local server.
+- [exo-explore/exo](https://github.com/exo-explore/exo) - Run frontier AI models locally across a cluster of everyday devices.
+- [antirez/ds4](https://github.com/antirez/ds4) - Local inference engine for DeepSeek 4 on Metal, CUDA and ROCm.
+- [Niko1221/Strata](https://github.com/Niko1221/Strata) - One-click local inference engine for Qwen models with OpenAI and Anthropic APIs.
+- [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) - Agent inference engine that tunes its kernels to your hardware.
+- [Neroued/ninfer](https://github.com/Neroued/ninfer) - High-performance single-GPU inference for selected models.
+- [JustVugg/colibri](https://github.com/JustVugg/colibri) - Pure C inference engine that runs large mixture-of-experts models by streaming experts from disk.
+- [openai/gpt-oss](https://github.com/openai/gpt-oss) - Open-weight gpt-oss-120b and gpt-oss-20b language models from OpenAI.
+- [QwenLM/Qwen3](https://github.com/QwenLM/Qwen3) - Qwen3 is the large language model series developed by Qwen team, Alibaba Cloud.
+- [QwenLM/Qwen3-Coder](https://github.com/QwenLM/Qwen3-Coder) - Open-weights code language model series from the Qwen team.
+- [apache/tvm](https://github.com/apache/tvm) - An open machine learning compiler framework.
+- [BlinkDL/ChatRWKV](https://github.com/BlinkDL/ChatRWKV) - Open-source ChatGPT-style chatbot powered by the RWKV RNN language model.
+- [Oneflow-Inc/oneflow](https://github.com/Oneflow-Inc/oneflow) - Deep learning framework designed for scalability and efficiency.
+- [google/gemma.cpp](https://github.com/google/gemma.cpp) - Lightweight standalone C++ inference engine for Google's Gemma models.
+- [openxla/xla](https://github.com/openxla/xla) - A machine learning compiler for GPUs, CPUs, and ML accelerators.
+- [turboderp-org/exllamav2](https://github.com/turboderp-org/exllamav2) - A fast inference library for running LLMs locally on modern consumer-class GPUs.
+- [QwenLM/Qwen3.8](https://github.com/QwenLM/Qwen3.8) - Qwen3.8 is the large language model series developed by Qwen team, Alibaba Group.
+- [zai-org/GLM-4.5](https://github.com/zai-org/GLM-4.5) - Open foundation model focused on agentic, reasoning, and coding capabilities.
+- [zml/zml](https://github.com/zml/zml) - Compiler for AI models across any hardware.
+- [huggingface/smollm](https://github.com/huggingface/smollm) - Collection of small language and vision models.
+- [huggingface/optimum](https://github.com/huggingface/optimum) - Hardware optimization tools to accelerate inference and training of Transformers and Diffusers.
+- [evilsocket/cake](https://github.com/evilsocket/cake) - Distributed inference for mobile, desktop and server.
+- [luminal-ai/luminal](https://github.com/luminal-ai/luminal) - Fast ML inference library written in Rust.
+- [pytorch/TensorRT](https://github.com/pytorch/TensorRT) - Compiler that speeds up PyTorch models on NVIDIA GPUs using TensorRT.
+- [thu-pacman/chitu](https://github.com/thu-pacman/chitu) - High-performance LLM inference framework focused on efficiency, flexibility and availability.
+- [mw00/project-maya](https://github.com/mw00/project-maya) - Inference engine and API server for running large MoE models privately on one to 16 GPUs.
+- [xdit-project/xDiT](https://github.com/xdit-project/xDiT) - Scalable inference engine for Diffusion Transformers with massive parallelism support.
+- [apple-aiml-research/ml-ane-transformers](https://github.com/apple-aiml-research/ml-ane-transformers) - Transformer architecture implementation optimized for Apple Neural Engine.
+- [pykeio/ort](https://github.com/pykeio/ort) - Fast ML inference and training for ONNX models in Rust.
+- [microsoft/DirectML](https://github.com/microsoft/DirectML) - High-performance, hardware-accelerated DirectX 12 library for machine learning.
+- [sqliteai/warp](https://github.com/sqliteai/warp) - Embeddable C inference engine streaming model weights from NVMe to run large models beyond RAM.
+- [floneum/kalosm](https://github.com/floneum/kalosm) - Rust library for running controllable, local pre-trained AI models.
+- [tairov/llama2.mojo](https://github.com/tairov/llama2.mojo) - Llama 2 inference in a single file of pure Mojo.
+- [siliconflow/onediff](https://github.com/siliconflow/onediff) - An out-of-the-box acceleration library for diffusion models.
+- [tile-ai/TileRT](https://github.com/tile-ai/TileRT) - Tile-based runtime for ultra-low-latency LLM inference.
+- [jamesob/local-llm](https://github.com/jamesob/local-llm) - Practical notes and scripts for running LLMs locally.
+- [Xilinx/Vitis-AI](https://github.com/Xilinx/Vitis-AI) - Xilinx's development stack for AI inference on Xilinx hardware platforms.
+- [airockchip/rknn-llm](https://github.com/airockchip/rknn-llm) - LLM inference on Rockchip NPU using RKNN toolkit.
+- [StartLuxLabs/StartLux-Decision](https://github.com/StartLuxLabs/StartLux-Decision) - Open decision models for calibrated probability outputs and lightweight reasoning.
+- [LlamaEdge/LlamaEdge](https://github.com/LlamaEdge/LlamaEdge) - Run customized and fine-tuned LLMs locally or on the edge.
+- [RunanywhereAI/trnrt](https://github.com/RunanywhereAI/trnrt) - OpenAI-compatible LLM inference server optimized for AWS Trainium.
+- [1CatAI/1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM) - vLLM fork for LLM inference focused on NVIDIA V100 (SM70) GPUs.
+- [alxndrTL/mamba.py](https://github.com/alxndrTL/mamba.py) - A simple and efficient Mamba implementation in pure PyTorch and MLX.
+- [nod-ai/AMD-SHARK-Studio](https://github.com/nod-ai/AMD-SHARK-Studio) - Web UI for high performance machine learning distribution.
+- [mythrantic/ollama-docker](https://github.com/mythrantic/ollama-docker) - Docker Compose setup for running Ollama with its dependencies in containers.
+- [awaescher/OllamaSharp](https://github.com/awaescher/OllamaSharp) - .NET library for integrating Ollama's local LLM serving into C# applications.
+- [ai-dynamo/nixl](https://github.com/ai-dynamo/nixl) - NVIDIA Inference Xfer Library (NIXL).
+- [kvmem/kvmem](https://github.com/kvmem/kvmem) - Virtualizes KV memory across inference backends for ultra-long-context local AI.
+- [vipshop/cache-dit](https://github.com/vipshop/cache-dit) - PyTorch-native inference engine with cache, parallelism, quantization for diffusion models.
+- [synchopate/llama-modchip](https://github.com/synchopate/llama-modchip) - Run large models on CPU using speculative decoding and optimized kernels.
+- [Soulmate-Halo/heterogeneous-gpu-pd-lab](https://github.com/Soulmate-Halo/heterogeneous-gpu-pd-lab) - Heterogeneous GPU prefill-decode lab for accelerating large-memory hosts with dense compute cards.
+- [weicj/vLLM-2080Ti-Definitive](https://github.com/weicj/vLLM-2080Ti-Definitive) - Optimized vLLM runtime for dual RTX 2080 Ti setups.
+- [lmstudio-ai/mlx-engine](https://github.com/lmstudio-ai/mlx-engine) - LM Studio Apple MLX inference engine.
+- [wici-ai/inferssd](https://github.com/wici-ai/inferssd) - Run models larger than RAM or VRAM by streaming MoE experts from SSD.
+- [jmaczan/tiny-vllm](https://github.com/jmaczan/tiny-vllm) - Build your own high performance LLM inference engine in C++ and CUDA.
+- [rockmatrix-ai/EdgeRock](https://github.com/rockmatrix-ai/EdgeRock) - Multimodal models with constant memory generation and persistent history.
+- [jesdga95/basalt](https://github.com/jesdga95/basalt) - A local inference engine optimized for NVIDIA Blackwell GPUs.
+- [google-ai-edge/litert-torch](https://github.com/google-ai-edge/litert-torch) - PyTorch model conversion with LiteRT.
+- [simplexai-labs/PolyStrata](https://github.com/simplexai-labs/PolyStrata) - Run large AI models on your own PC with OpenAI/Anthropic API on localhost.
+- [NVIDIA/raft](https://github.com/NVIDIA/raft) - CUDA-accelerated primitives for machine learning and information retrieval.
+- [huggingface/optimum-nvidia](https://github.com/huggingface/optimum-nvidia) - Hugging Face library for optimizing and running models on NVIDIA GPUs.
+- [microsoft/Tutel](https://github.com/microsoft/Tutel) - Optimized mixture-of-experts inference library for PyTorch.
+- [tanishqkumar/ssd](https://github.com/tanishqkumar/ssd) - Lightweight inference engine supporting speculative decoding.
+
+**Apple Silicon & MLX**
+
+- [ml-explore/mlx](https://github.com/ml-explore/mlx) - Array framework for machine learning on Apple silicon.
+- [jundot/omlx](https://github.com/jundot/omlx) - LLM inference server for Apple Silicon with continuous batching and SSD caching.
+- [ml-explore/mlx-lm](https://github.com/ml-explore/mlx-lm) - Run large language models on Apple silicon using MLX.
+- [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) - Free on-device AI for Mac: CLI, OpenAI-compatible server, and chat.
+- [Neywa-Labs/mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm) - Inference and fine-tuning of vision-language models on Mac with MLX.
+- [raullenchai/Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) - Fast local AI engine for Apple Silicon with tool calling and prompt caching.
+- [vllm-project/vllm-metal](https://github.com/vllm-project/vllm-metal) - Community hardware plugin that enables vLLM on Apple Silicon.
+- [waybarrios/vllm-mlx](https://github.com/waybarrios/vllm-mlx) - OpenAI-compatible LLM inference server for Apple Silicon built on MLX.
+- [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve) - Native Apple Silicon LLM inference server, OpenAI and Anthropic API compatible.
+- [ml-explore/mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) - Run LLMs and VLMs on Apple silicon from Swift with MLX.
+- [SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM) - Native MLX Swift inference server for Apple Silicon with SSD streaming.
+- [ARahim3/mlx-dspark](https://github.com/ARahim3/mlx-dspark) - Up to 4x faster lossless LLM decoding on Apple Silicon via speculative decoding.
+- [Trans-N-ai/swama](https://github.com/Trans-N-ai/swama) - High-performance MLX-based LLM inference engine for macOS in native Swift.
+- [carloslfu/slotstream](https://github.com/carloslfu/slotstream) - Stream a 105GB mixture-of-experts model from SSD on Macs with 16 to 64GB RAM.
+- [Epistates/pmetal](https://github.com/Epistates/pmetal) - High-performance Apple Silicon framework for local LLM inference and serving.
+- [youssofal/MTPLX](https://github.com/youssofal/MTPLX) - Fast local inference of Qwen models on Apple Silicon Macs using multi-token prediction.
+- [incoai/splash](https://github.com/incoai/splash) - Local inference engine for Apple silicon built around the specific model.
+- [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) - Runs Gemma 4 26B-A4B in about 2 GB of RAM on M-series MacBooks.
+- [ml-explore/mlx-examples](https://github.com/ml-explore/mlx-examples) - Examples demonstrating the MLX framework.
+- [maderix/ANE](https://github.com/maderix/ANE) - Training neural networks on Apple Neural Engine via reverse-engineered APIs.
+- [mizorewww/laya-mlx](https://github.com/mizorewww/laya-mlx) - Native MLX runtime for Laya typed decision models.
+- [antirez/h3.c](https://github.com/antirez/h3.c) - An inference engine designed for Mac computers.
+- [mizorewww/laya-coreml](https://github.com/mizorewww/laya-coreml) - Runs local typed decision models on Apple Core ML and Neural Engine.
+- [ARahim3/mlx-tune](https://github.com/ARahim3/mlx-tune) - Fine-tune LLMs on Apple Silicon with MLX: SFT, DPO, GRPO, vision, TTS, STT and more.
+- [StayLameBro/backburner](https://github.com/StayLameBro/backburner) - Run 27B models on Mac with iPhone assistance over USB-C.
+- [kennss/SiliconScope](https://github.com/kennss/SiliconScope) - Sudoless Apple Silicon system monitor tracking ANE, media engine and memory bandwidth in a SwiftUI GUI.
+
+**On-device, mobile & browser**
+
+- [mlc-ai/web-llm](https://github.com/mlc-ai/web-llm) - High-performance In-browser LLM Inference Engine.
+- [huggingface/transformers.js](https://github.com/huggingface/transformers.js) - State-of-the-art Machine Learning for the web. Run Transformers directly in your browser, with no need for a server!.
+- [OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM) - Small yet powerful on-device language models for phones and PCs.
+- [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) - Production-ready SDKs for running AI models locally on device.
+- [qualcomm/GenieX](https://github.com/qualcomm/GenieX) - Run frontier LLMs and VLMs locally across Qualcomm NPU, GPU, and CPU.
+- [cactus-compute/cactus](https://github.com/cactus-compute/cactus) - Quantization, kernels, and inference runtime for phones, wearables, and robots.
+- [lemonade-sdk/lemonade](https://github.com/lemonade-sdk/lemonade) - Discover and run local AI apps serving optimized LLMs on your GPU or NPU.
+- [RightNow-AI/picolm](https://github.com/RightNow-AI/picolm) - Run a 1-billion-parameter LLM on a $10 board with 256MB of RAM.
+- [withcatai/node-llama-cpp](https://github.com/withcatai/node-llama-cpp) - Node.js bindings for llama.cpp to run AI models locally with JSON schema output.
+- [ROCm/FastFlowLM](https://github.com/ROCm/FastFlowLM) - Run LLMs on AMD Ryzen AI NPUs, purpose-built and deeply optimized.
+- [john-rocky/CoreML-Models](https://github.com/john-rocky/CoreML-Models) - Core ML model zoo for iOS and macOS with conversion scripts and sample apps.
+- [callstackincubator/ai](https://github.com/callstackincubator/ai) - On-device LLM execution in React Native apps with Vercel AI SDK compatibility.
+- [ngxson/wllama](https://github.com/ngxson/wllama) - WebAssembly bindings for llama.cpp enabling in-browser LLM inference.
+- [OpenSparX/MasterAgent](https://github.com/OpenSparX/MasterAgent) - Build AI agents that run 100 percent on-device with sub-100ms Qualcomm NPU latency.
+- [kessler/gemma-gem](https://github.com/kessler/gemma-gem) - Run Google's Gemma model entirely on-device via WebGPU, no cloud needed.
+- [mybigday/llama.rn](https://github.com/mybigday/llama.rn) - React Native bindings for llama.cpp.
+- [shubham0204/SmolChat-Android](https://github.com/shubham0204/SmolChat-Android) - Run any GGUF small language model locally on Android devices.
+- [tetherto/qvac](https://github.com/tetherto/qvac) - Open-source local AI SDK for on-device inference across desktop and mobile.
+- [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) - Run mixture-of-experts models bigger than RAM on a 12GB phone, CPU only.
+- [NotPunchnox/rkllama](https://github.com/NotPunchnox/rkllama) - Ollama alternative for Rockchip NPUs to run AI models on Rockchip devices.
+- [NVIDIA/TensorRT-Edge-LLM](https://github.com/NVIDIA/TensorRT-Edge-LLM) - Lightweight C++ LLM and VLM inference software for physical AI at the edge.
+- [zolotukhin/zinc](https://github.com/zolotukhin/zinc) - Zig inference engine for local LLM inference on AMD GPUs and Apple Silicon.
+- [NightMean/OlliteRT](https://github.com/NightMean/OlliteRT) - Turn an Android phone into an OpenAI-compatible local LLM inference server.
+- [xybrid-ai/xybrid](https://github.com/xybrid-ai/xybrid) - Cross-platform on-device AI toolkit for phones, desktops, and edge devices.
+- [dineshsoudagar/local-llms-on-android](https://github.com/dineshsoudagar/local-llms-on-android) - Guide to running Gemma, Qwen, and LLaMA locally on Android with LiteRT and ONNX.
+- [eleiton/ollama-intel-arc](https://github.com/eleiton/ollama-intel-arc) - Run Ollama, Stable Diffusion, and Whisper on Intel Arc GPUs.
+- [Picovoice/picollm](https://github.com/Picovoice/picollm) - On-device LLM inference powered by X-bit quantization.
+- [google-ai-edge/LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) - Google inference framework for running LLMs on edge and mobile devices.
+- [software-mansion/react-native-executorch](https://github.com/software-mansion/react-native-executorch) - On-device AI inference library for React Native built on ExecuTorch.
+- [sauravpanda/BrowserAI](https://github.com/sauravpanda/BrowserAI) - Run local LLMs and speech models directly in the browser via WebGPU.
+- [SciSharp/LLamaSharp](https://github.com/SciSharp/LLamaSharp) - C# and .NET bindings for llama.cpp to run LLMs locally.
+- [off-grid-ai/OGAM](https://github.com/off-grid-ai/OGAM) - Offline mobile AI app for chat, vision, speech and image generation on-device.
+- [Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid) - Free open-source app for running llama.cpp models locally on mobile and desktop.
+- [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Local AI app and inference engine for running open-weight LLMs privately.
+- [cactus-compute/needle](https://github.com/cactus-compute/needle) - Tiny 2-bit tool-calling model for running agents on small devices.
+- [alibaba/MNN](https://github.com/alibaba/MNN) - Blazing-fast lightweight inference engine for on-device and edge AI.
+- [Tencent/ncnn](https://github.com/Tencent/ncnn) - High-performance neural network inference optimized for mobile.
+- [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) - Optimize and deploy AI inference across Intel hardware.
+- [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) - Cross-platform ML solutions for live and streaming media.
+- [apple/coremltools](https://github.com/apple/coremltools) - Tools for Core ML model conversion, editing, and validation.
+- [dusty-nv/jetson-containers](https://github.com/dusty-nv/jetson-containers) - Machine learning containers for NVIDIA Jetson edge deployment.
+- [pytorch/executorch](https://github.com/pytorch/executorch) - On-device AI across mobile and embedded for PyTorch models.
+- [Edge0-AI/Edge0](https://github.com/Edge0-AI/Edge0) - Streaming mixture-of-experts inference with SSD expert offload on any device.
+- [tensorflow/tfjs](https://github.com/tensorflow/tfjs) - WebGL-accelerated JavaScript library for training and deploying machine learning models.
+- [ggml-org/ggml](https://github.com/ggml-org/ggml) - Tensor library for machine learning, used for local on-device model inference.
+- [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) - Showcase of on-device machine learning and generative AI use cases.
+- [aidlearning/AidLearning-FrameWork](https://github.com/aidlearning/AidLearning-FrameWork) - AIoT platform enabling deep learning inference and Linux environments on Android.
+- [xororz/local-dream](https://github.com/xororz/local-dream) - Android app that runs Stable Diffusion locally with Snapdragon NPU, CPU or GPU acceleration.
+- [google-ai-edge/LiteRT](https://github.com/google-ai-edge/LiteRT) - Google's on-device runtime for ML and GenAI on edge platforms, successor to TensorFlow Lite.
+- [tensorflow/tflite-micro](https://github.com/tensorflow/tflite-micro) - Runs ML models on microcontrollers, DSPs and other low-power embedded targets.
+- [sonos/tract](https://github.com/sonos/tract) - Self-contained Rust inference engine for TensorFlow and ONNX models.
+- [google/XNNPACK](https://github.com/google/XNNPACK) - Floating-point neural network inference operators optimized for mobile, server and web CPUs.
+- [vitoplantamura/OnnxStream](https://github.com/vitoplantamura/OnnxStream) - Lightweight C++ ONNX inference library that runs Stable Diffusion XL and Mistral 7B in low memory.
+- [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm) - Run Llama and other large language models offline on iOS and MacOS using GGML.
+- [mil-tokyo/webdnn](https://github.com/mil-tokyo/webdnn) - High-speed deep neural network execution framework for web browsers.
+- [UbiquitousLearning/mllm](https://github.com/UbiquitousLearning/mllm) - Runs multimodal LLMs quickly on mobile devices.
+- [DT42/BerryNet](https://github.com/DT42/BerryNet) - Deep learning gateway for Raspberry Pi and edge devices.
+- [Neywa-Labs/nativ](https://github.com/Neywa-Labs/nativ) - Nativ is an open-source local AI app for Mac that runs open models on Apple Silicon.
+- [facebookresearch/MobileLLM](https://github.com/facebookresearch/MobileLLM) - Optimizes sub-billion parameter language models for on-device use.
+- [Capsize-Games/airunner](https://github.com/Capsize-Games/airunner) - Offline inference engine for art generation, voice conversations and LLM chatbots.
+- [margelo/react-native-fast-tflite](https://github.com/margelo/react-native-fast-tflite) - High-performance TensorFlow Lite library for React Native with GPU acceleration for on-device ML.
+- [jncraton/languagemodels](https://github.com/jncraton/languagemodels) - Explore LLMs in 512MB of RAM.
+- [receptron/laya](https://github.com/receptron/laya) - Run the Laya decision model from Node.js and TypeScript using ONNX Runtime.
+- [jegly/Box](https://github.com/jegly/Box) - Offline Android AI suite for running local LLMs and vision models via LiteRT and llama.cpp.
+
+**KV cache, kernels & speculative decoding**
+
+- [LMCache/LMCache](https://github.com/LMCache/LMCache) - KV cache layer that accelerates LLM serving across inference engines.
+- [flashinfer-ai/flashinfer](https://github.com/flashinfer-ai/flashinfer) - Kernel library with high-performance attention kernels for LLM serving.
+- [thu-ml/SageAttention](https://github.com/thu-ml/SageAttention) - Quantized attention kernels 2-5x faster than FlashAttention without accuracy loss.
+- [rednote-machine-learning/RedKnot](https://github.com/rednote-machine-learning/RedKnot) - Efficient long-context LLM serving with head-aware KV cache reuse.
+- [0xSero/turboquant](https://github.com/0xSero/turboquant) - Near-optimal KV cache quantization for LLM inference with vLLM integration.
+- [Zefan-Cai/KVCache-Factory](https://github.com/Zefan-Cai/KVCache-Factory) - Unified implementations of KV cache compression methods for autoregressive models.
+- [Zefan-Cai/R-KV](https://github.com/Zefan-Cai/R-KV) - Redundancy-aware KV cache compression for reasoning models.
+- [sgl-project/SpecForge](https://github.com/sgl-project/SpecForge) - Train speculative decoding models and port them to SGLang serving.
+- [scrya-com/rotorquant](https://github.com/scrya-com/rotorquant) - KV cache compression via block-diagonal rotation with llama.cpp integration.
+- [ModelEngine-Group/unified-cache-management](https://github.com/ModelEngine-Group/unified-cache-management) - Persist and reuse KV cache to speed up your LLM serving.
+- [SafeAILab/EAGLE](https://github.com/SafeAILab/EAGLE) - Speculative decoding implementation (EAGLE-1/2/3) for faster LLM inference.
+- [ovg-project/kvcached](https://github.com/ovg-project/kvcached) - Virtualized elastic KV cache for dynamic GPU sharing across LLM servers.
+- [deepseek-ai/FlashMLA](https://github.com/deepseek-ai/FlashMLA) - DeepSeek's efficient multi-head latent attention kernels.
+- [tile-ai/tilelang](https://github.com/tile-ai/tilelang) - Language for writing high-performance GPU and accelerator kernels.
+- [Dao-AILab/flash-attention](https://github.com/Dao-AILab/flash-attention) - Memory-efficient exact attention kernels for training and running transformers.
+- [triton-lang/triton](https://github.com/triton-lang/triton) - Language and compiler for writing custom GPU kernels for machine learning.
+- [facebookresearch/xformers](https://github.com/facebookresearch/xformers) - Hackable, optimized and composable building blocks for Transformer models.
+- [deepseek-ai/DeepGEMM](https://github.com/deepseek-ai/DeepGEMM) - BLAS kernel library for GPUs.
+- [deepseek-ai/DeepSpec](https://github.com/deepseek-ai/DeepSpec) - Full-stack codebase for training and evaluating speculative decoding algorithms.
+- [z-lab/dflash](https://github.com/z-lab/dflash) - Block diffusion method for flash speculative decoding.
+- [facebookincubator/AITemplate](https://github.com/facebookincubator/AITemplate) - Python framework that renders neural networks into fast CUDA and HIP C++ code for GPU inference.
+- [mirage-project/mirage](https://github.com/mirage-project/mirage) - Compiler that turns LLM inference into a single persistent megakernel.
+- [RightNow-AI/autokernel](https://github.com/RightNow-AI/autokernel) - Agent loop that turns a PyTorch model into optimized Triton GPU kernels automatically.
+- [eagle-hq/EAGLE-4](https://github.com/eagle-hq/EAGLE-4) - Official inference code for EAGLE-4 speculative decoding to accelerate LLM token generation.
+- [thu-ml/SpargeAttn](https://github.com/thu-ml/SpargeAttn) - A training-free sparse attention that accelerates any model inference.
+- [NVIDIA/kvpress](https://github.com/NVIDIA/kvpress) - LLM KV cache compression made easy.
+- [Tencent/hpc-ops](https://github.com/Tencent/hpc-ops) - High Performance LLM Inference Operator Library.
+- [flagos-ai/FlagGems](https://github.com/flagos-ai/FlagGems) - Triton-based operator library providing optimized kernels for large language model inference.
+- [NVlabs/Fast-dLLM](https://github.com/NVlabs/Fast-dLLM) - Training-free acceleration for diffusion LLMs using KV cache and parallel decoding.
+- [tonbistudio/turboquant-pytorch](https://github.com/tonbistudio/turboquant-pytorch) - PyTorch implementation of TurboQuant for LLM KV cache compression.
+
+**Quantization & compression**
+
+- [bitsandbytes-foundation/bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) - K-bit quantization for PyTorch to run large models on limited VRAM.
+- [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) - Unified library of quantization, pruning, and distillation for model deployment.
+- [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) - Production-grade LLM compression toolkit built for vLLM inference.
+- [intel/neural-compressor](https://github.com/intel/neural-compressor) - Low-bit quantization and sparsity toolkit for PyTorch, TensorFlow, and ONNX.
+- [intel/auto-round](https://github.com/intel/auto-round) - Post-training quantization toolkit for high-accuracy low-bit LLM inference.
+- [Tencent/AngelSlim](https://github.com/Tencent/AngelSlim) - Model compression toolkit engineered for usability and efficiency.
+- [PaddlePaddle/PaddleSlim](https://github.com/PaddlePaddle/PaddleSlim) - Open-source library for deep model compression and architecture search.
+- [Vahe1994/AQLM](https://github.com/Vahe1994/AQLM) - Extreme LLM compression via additive quantization with official PyTorch code.
+- [ModelCloud/GPTQModel](https://github.com/ModelCloud/GPTQModel) - LLM quantization toolkit with hardware acceleration for NVIDIA, AMD, and Intel.
+- [nunchux-ai/nunchaku](https://github.com/nunchux-ai/nunchaku) - 4-bit quantization for diffusion models that absorbs outliers with low-rank components.
+- [VainF/Torch-Pruning](https://github.com/VainF/Torch-Pruning) - Structural pruning library for deep learning models including LLMs and vision models.
+- [pytorch/ao](https://github.com/pytorch/ao) - PyTorch-native quantization and sparsity for training and inference.
+- [adapter-hub/adapters](https://github.com/adapter-hub/adapters) - A Unified Library for Parameter-Efficient and Modular Transfer Learning.
+- [qualcomm/aimet](https://github.com/qualcomm/aimet) - Library for quantization and compression of neural networks.
+- [tensorflow/model-optimization](https://github.com/tensorflow/model-optimization) - TensorFlow and Keras toolkit for model quantization and pruning.
+- [openvinotoolkit/nncf](https://github.com/openvinotoolkit/nncf) - A neural network compression framework that applies quantization and pruning to optimize model inference.
+
+**Training & fine-tuning**
+
+- [h2oai/h2o-llmstudio](https://github.com/h2oai/h2o-llmstudio) - No-code GUI for LLM finetuning.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth) - Fine-tune and run LLMs locally, fast and memory-efficient.
+- [huggingface/transformers](https://github.com/huggingface/transformers) - The model library; everything starts here.
+- [huggingface/peft](https://github.com/huggingface/peft) - LoRA and other parameter-efficient fine-tuning methods.
+- [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) - Config-driven fine-tuning for many architectures.
+- [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) - Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024).
+- [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) - DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
+- [hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI) - Making large AI models cheaper, faster and more accessible.
+- [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) - Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.
+- [Lightning-AI/litgpt](https://github.com/Lightning-AI/litgpt) - Hackable LLM training and finetuning codebase.
+- [meta-pytorch/torchtune](https://github.com/meta-pytorch/torchtune) - PyTorch-native LLM finetuning library.
+- [allenai/open-instruct](https://github.com/allenai/open-instruct) - Open toolkit for instruction-tuning language models.
+- [huggingface/alignment-handbook](https://github.com/huggingface/alignment-handbook) - Robust recipes for training aligned language models.
+- [huggingface/open-r1](https://github.com/huggingface/open-r1) - Open reproduction of DeepSeek-R1 reasoning training.
+- [pytorch/pytorch](https://github.com/pytorch/pytorch) - Tensors and neural networks in Python with GPU acceleration.
+- [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) - Google's open-source machine learning framework.
+- [NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM) - Research framework for training large transformer models at scale.
+- [BlinkDL/RWKV-LM](https://github.com/BlinkDL/RWKV-LM) - RNN-based language model with transformer-style parallel training and linear-time inference.
+- [ludwig-ai/ludwig](https://github.com/ludwig-ai/ludwig) - Low-code framework for building custom LLMs, neural networks and other AI models.
+- [OptimalScale/LMFlow](https://github.com/OptimalScale/LMFlow) - Extensible toolkit for finetuning and inference of large foundation models.
+- [EleutherAI/gpt-neox](https://github.com/EleutherAI/gpt-neox) - Model-parallel autoregressive transformer training library for GPUs, built on Megatron and DeepSpeed.
+- [ymcui/Chinese-LLaMA-Alpaca-2](https://github.com/ymcui/Chinese-LLaMA-Alpaca-2) - Chinese LLaMA-2 and Alpaca-2 language models with 64K long context training.
+- [apple/corenet](https://github.com/apple/corenet) - Apple's library for training deep neural networks.
+- [allenai/OLMo](https://github.com/allenai/OLMo) - Modeling, training, evaluation, and inference codebase for the open OLMo language model.
+- [linkedin/Liger-Kernel](https://github.com/linkedin/Liger-Kernel) - Triton kernels for LLM training.
+- [pytorch/torchtitan](https://github.com/pytorch/torchtitan) - PyTorch-native platform for training generative AI models.
+- [CrazyBoyM/llama3-Chinese-chat](https://github.com/CrazyBoyM/llama3-Chinese-chat) - Chinese-tuned version of the Llama 3 model.
+- [IDEA-CCNL/Fengshenbang-LM](https://github.com/IDEA-CCNL/Fengshenbang-LM) - Open-source Chinese foundational large language models for AIGC and cognitive intelligence.
+- [FlagAI-Open/FlagAI](https://github.com/FlagAI-Open/FlagAI) - Toolkit for training, fine-tuning and running large-scale AI models.
+- [deepseek-ai/DualPipe](https://github.com/deepseek-ai/DualPipe) - Bidirectional pipeline parallelism algorithm for overlapping computation and communication during training.
+- [dreamzero0/dreamzero](https://github.com/dreamzero0/dreamzero) - Code for training, fine-tuning, and evaluating DreamZero models.
+- [stochasticai/xTuring](https://github.com/stochasticai/xTuring) - Library for fine-tuning and personalizing open-source LLMs, from data prep to LoRA.
+- [AI-Hypercomputer/maxtext](https://github.com/AI-Hypercomputer/maxtext) - JAX library for training and fine-tuning large language models.
+- [lucidrains/lion-pytorch](https://github.com/lucidrains/lion-pytorch) - PyTorch implementation of the Lion optimizer discovered by Google Brain.
+- [2U1/Qwen-VL-Series-Finetune](https://github.com/2U1/Qwen-VL-Series-Finetune) - Open-source implementation for fine-tuning Qwen-VL series models.
+- [flexflow/flexflow-train](https://github.com/flexflow/flexflow-train) - Framework for automatically discovering parallelization strategies for distributed deep learning training.
+- [allenai/Olmo-core](https://github.com/allenai/Olmo-core) - PyTorch building blocks and utilities for training and fine-tuning the OLMo language models.
+- [alibaba/Pai-Megatron-Patch](https://github.com/alibaba/Pai-Megatron-Patch) - Large scale training framework for LLMs and VLMs.
+- [Bolin97/GongBU](https://github.com/Bolin97/GongBU) - Platform for domain-specific LLM fine-tuning.
+- [arcee-ai/DistillKit](https://github.com/arcee-ai/DistillKit) - An open source toolkit for LLM distillation.
+- [NVIDIA-NeMo/Automodel](https://github.com/NVIDIA-NeMo/Automodel) - A distributed training library that simplifies fine-tuning large language and vision models on PyTorch.
+- [volcengine/veScale](https://github.com/volcengine/veScale) - Byted PyTorch Distributed for Hyperscale Training of LLMs and RLs.
+
+**Hardware fit & benchmarks**
+
+- [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) - One command to find which models fit your hardware.
+- [signerless/llm-checker](https://github.com/signerless/llm-checker) - Scan your hardware and get exact runnable-model recommendations.
+- [Andyyyy64/whichllm](https://github.com/Andyyyy64/whichllm) - Benchmark local LLMs on your own hardware to find the one that actually runs.
+- [noonghunna/club-3090](https://github.com/noonghunna/club-3090) - Community recipes for serving LLMs on RTX 3090, 4090, and 5090 GPUs.
+- [gengchaogit/llm_speedtest](https://github.com/gengchaogit/llm_speedtest) - Speed test tool for local LLM inference.
+- [uncSoft/anubis-oss](https://github.com/uncSoft/anubis-oss) - Local LLM testing and benchmarking for Apple Silicon.
+- [SemiAnalysisAI/InferenceX](https://github.com/SemiAnalysisAI/InferenceX) - Open-source inference benchmarking platform comparing LLM serving across hardware.
+- [vllm-project/guidellm](https://github.com/vllm-project/guidellm) - Benchmark and optimize LLM deployments for real-world inference needs.
+- [peonist-ai/halogen-flash-server](https://github.com/peonist-ai/halogen-flash-server) - The fastest way to run Qwen3.8-Flash-Next on Strix Halo (gfx1151): AMD ROCm LLM inference engine.
+- [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) - Speed-of-light LLM inference engine.
+- [ggml-org/Llama-macOS](https://github.com/ggml-org/Llama-macOS) - Local LLM app for macOS from the ggml team.
+- [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) - DeepSeek's inference engine.
+- [trymirai/uzu](https://github.com/trymirai/uzu) - LLM inference engine for Apple Silicon.
+- [apple/coreai-models](https://github.com/apple/coreai-models) - Model export recipes, Python primitives and Swift runtime utilities for on-device AI.
+- [Mesh-LLM/mesh-llm](https://github.com/Mesh-LLM/mesh-llm) - Distributed AI/LLM for the people: share compute privately or publicly to power your agents and chat.
+- [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup) - Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.
+- [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) - The 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM, in portable C99.
+- [ashhart/TensorFold](https://github.com/ashhart/TensorFold) - LLM Inference Engine for Metal, CUDA and Vulkan.
+- [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) - Driver patch to unlock full tensor throughput on consumer GPUs for AI workloads.
+- [google-coral/coralnpu](https://github.com/google-coral/coralnpu) - A machine learning accelerator core designed for energy-efficient AI at the edge.
+- [fastmachinelearning/hls4ml](https://github.com/fastmachinelearning/hls4ml) - Machine learning on FPGAs using HLS.
+- [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) - Non-autoregressive System 1 decision engine: typed choice, score and yes/no decisions over text, image, audio and video in one pass.
+- [jaredpalmer/kev](https://github.com/jaredpalmer/kev) - Small Jev-like decision models built on Qwen that you can train and run yourself, for fast typed agent decisions.
+- [TheoLeeCJ/SemIf-OpenJev](https://github.com/TheoLeeCJ/SemIf-OpenJev) - Semantic ifs from open models: typed decisions for agent routing and checks, read directly from model probabilities.
+- [TianyuCodings/NanoJev](https://github.com/TianyuCodings/NanoJev) - A 0.6B parallel decision model replica of Jev: states and questions in, probability distributions out, zero token decoding.
+- [bespokelabsai/nimble](https://github.com/bespokelabsai/nimble) - Open Jev alternative: data, model and training recipe for local typed decisions and model evaluation.
+- [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) - Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
+- [slvDev/esp32-ai](https://github.com/slvDev/esp32-ai) - 28.9M-parameter LLM running fully on an ESP32-S3 microcontroller at 9.88 tok/s, using Per-Layer Embeddings to fit in flash.

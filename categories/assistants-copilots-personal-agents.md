@@ -1,0 +1,239 @@
+## Assistants, Copilots & Personal Agents
+
+<p><a href="../README.md#contents">← All categories</a> · <a href="https://tayyabimam1.github.io/awesome-ai-agent-stack/assistants-copilots-personal-agents.html">Browse ranked by stars</a></p>
+
+*General-purpose assistants you run yourself.*
+
+**Personal agents**
+
+- [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek) - Fully local autonomous AI agent; no APIs, runs on your machine.
+- [HKUDS/nanobot](https://github.com/HKUDS/nanobot) - Ultra-lightweight, open-source, self-hosted personal AI agent framework in Python with WebUI.
+- [leon-ai/leon](https://github.com/leon-ai/leon) - Open-source personal assistant you self-host.
+- [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) - Personal agentic framework with computer-use and multi-agent support.
+- [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) - Personal AI assistant workstation deployable locally or in the cloud.
+- [damianvtran/local-operator](https://github.com/damianvtran/local-operator) - Local AI agent CLI that runs tasks on your machine.
+- [dcSpark/shinkai-local-ai-agents](https://github.com/dcSpark/shinkai-local-ai-agents) - Local-first AI agent operating system with encrypted data.
+- [felinics/Memoh](https://github.com/felinics/Memoh) - Multi-agent platform giving every agent its own computer and memory.
+- [MarlBurroW/hivekeep](https://github.com/MarlBurroW/hivekeep) - Self-hosted platform running a team of persistent personal AI agents.
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) - Agent internet capability layer connecting AI agents to live web services.
+- [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) - Local-first personal AI agent harness with persistent memory.
+- [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) - Rust-built open-source Agent OS with autonomous scheduled Hands.
+- [rootazero/Aleph](https://github.com/rootazero/Aleph) - Self-hosted personal AI assistant with a native desktop app and messaging channels.
+- [CharlesHAO77/EveryBuddy](https://github.com/CharlesHAO77/EveryBuddy) - Local-first desktop personal agent with personas, cron schedules, and MCP skills.
+- [utopusc/livinity-io](https://github.com/utopusc/livinity-io) - Self-hostable "Cloud AI Computer" with an AI assistant managing apps and files.
+- [vaenyxai/core](https://github.com/vaenyxai/core) - Self-hosted home AI agent with local memory, tasks, and your choice of model backend.
+- [BugraAkdemir/memo](https://github.com/BugraAkdemir/memo) - Local-first assistant with real memory, agent tool use, and proactive habits (Go + Flutter).
+- [missarii/Web-Pilot](https://github.com/missarii/Web-Pilot) - Local-first AI browser agent that browses, extracts, and downloads on your machine.
+- [ownpilot/OwnPilot](https://github.com/ownpilot/OwnPilot) - Privacy-first personal AI assistant platform with autonomous agents and multi-provider support.
+- [NeOMakinG/desktop-ai-dashboard](https://github.com/NeOMakinG/desktop-ai-dashboard) - Open-source Tauri personal AI workspace with persistent chats and schedules.
+- [0x-copilot-dev/0x-copilot](https://github.com/0x-copilot-dev/0x-copilot) - Local BYOK AI copilot; Electron desktop runs the whole stack on your machine.
+- [ItsNotAILABS/pocket](https://github.com/ItsNotAILABS/pocket) - Host-local co-pilot runtime that opens desktop apps and the web on your PC.
+- [nolanmak/Jarvis](https://github.com/nolanmak/Jarvis) - Self-hosted assistant daemon triaging email and DMs with human-approval before sending.
+- [opencrew-ai/oncellclaw](https://github.com/opencrew-ai/oncellclaw) - Personal Claude assistant in durable cloud cells; isolated, crash-proof, wakes on message.
+- [PeterGreenAppliedAI/Invarail](https://github.com/PeterGreenAppliedAI/Invarail) - Local-model-first agent framework with router/specialist architecture and web console.
+- [abacusai/abacusai-bot](https://github.com/abacusai/abacusai-bot) - Open-source personal agents for WhatsApp, Telegram, Discord, with scheduled routines.
+- [Vexillon-ai/MIRA](https://github.com/Vexillon-ai/MIRA) - Self-hosted personal AI agent with channels, voice, cron automations, and memory (Rust core).
+- [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) - Desktop AI agent for everyday work such as data analysis and documents.
+- [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) - Desktop AI assistant connecting multiple models and tools to personal workflows.
+- [jayamitkatariya/personacli](https://github.com/jayamitkatariya/personacli) - Local-first personal workspace with an AI that knows your files.
+- [Graphene-Lab/AgentBridge](https://github.com/Graphene-Lab/AgentBridge) - Autonomous personal AI assistant for delegating everyday tasks.
+- [NickMonrad/kernel-ai-assistant](https://github.com/NickMonrad/kernel-ai-assistant) - Local-first Android assistant with on-device inference and semantic memory.
+- [samosa-ai-com/Gotcha](https://github.com/samosa-ai-com/Gotcha) - Fully on-device Android AI copilot turning natural language into device actions.
+- [spinabot/brigade](https://github.com/spinabot/brigade) - Personal AI agent runtime with enterprise-grade controls.
+- [TencentCloud/Octop](https://github.com/TencentCloud/Octop) - Self-hosted multi-user, multi-agent AI assistant.
+- [CopilotKit/OpenDots](https://github.com/CopilotKit/OpenDots) - Always-on AI coworkers that work across text, calls and Slack.
+- [eigent-ai/eigent](https://github.com/eigent-ai/eigent) - Eigent: The Open Source Cowork Desktop - Local and Free Alternative to Claude Cowork and Codex.
+- [holaboss-ai/holaOS](https://github.com/holaboss-ai/holaOS) - Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps.
+- [the-open-agent/openagent](https://github.com/the-open-agent/openagent) - ⚡️next-generation personal AI assistant powered by LLM, RAG and agent loops, supporting computer-use, browser-use and coding agent, demo: ht.
+- [nanbingxyz/5ire](https://github.com/nanbingxyz/5ire) - 5ire is a cross-platform desktop AI assistant, MCP client. It compatible with major service providers, supports local knowledge base and t.
+- [OpenCoworkAI/open-cowork](https://github.com/OpenCoworkAI/open-cowork) - Open-source AI agent desktop app for Windows & macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-m.
+- [YaoApp/yao](https://github.com/YaoApp/yao) - ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or.
+- [najmuzzaman-mohammad/gawkbot](https://github.com/najmuzzaman-mohammad/gawkbot) - open source grok bot. gawk bots automate your menial work via AI models and build you microapps to manage the outcome, so that you have a fa.
+- [ghostwright/phantom](https://github.com/ghostwright/phantom) - An AI co-worker with its own computer. Self-evolving, persistent memory, MCP server, secure credential collection, email identity. Built on.
+- [vellum-ai/vellum-assistant](https://github.com/vellum-ai/vellum-assistant) - An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.
+- [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) - Rust infrastructure for a small, autonomous personal AI assistant that runs on any OS.
+- [xming521/WeClone](https://github.com/xming521/WeClone) - Builds a digital twin from your chat history: a personal assistant and a clone that talks like you.
+- [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat) - AI coworker with persistent memory and collaboration features.
+- [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent) - Self-evolving agent that grows its own skill tree from a 3.3K-line seed to control a computer.
+- [calesthio/Crucix](https://github.com/calesthio/Crucix) - Personal intelligence agent that monitors multiple data sources and alerts you to changes.
+- [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) - A lightweight alternative to OpenClaw that runs in containers for security.
+- [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS) - AI-powered life operating system for personal productivity and goal climbing.
+- [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) - Personal AI assistant running locally on personal devices.
+- [wangrongding/wechat-bot](https://github.com/wangrongding/wechat-bot) - AI agent for Telegram, WhatsApp, Lark and WeChat that auto-replies and manages contacts.
+- [AAswordman/Operit](https://github.com/AAswordman/Operit) - Android AI agent and chat app with terminal tools and local model support.
+- [nullclaw/nullclaw](https://github.com/nullclaw/nullclaw) - Autonomous AI assistant infrastructure written in Zig, built to be small and fast.
+- [liliMozi/openhanako](https://github.com/liliMozi/openhanako) - Personal AI agent with memory, personality and autonomy.
+- [CopilotKit/openfuse](https://github.com/CopilotKit/openfuse) - A personal agent with a browser, terminal, files, and work that keeps going.
+- [Sylinko/Everywhere](https://github.com/Sylinko/Everywhere) - Desktop AI assistant that sees the current app on screen and uses LLMs and MCP tools across apps.
+- [AhmadHassan-BTed/B](https://github.com/AhmadHassan-BTed/B) - Autonomous desktop AI companion with vision, voice, and dynamic floating UI.
+- [yangjian102621/geekai](https://github.com/yangjian102621/geekai) - AI assistant full open-source solution with an operation management backend.
+- [cosmicstack-labs/mercury-agent](https://github.com/cosmicstack-labs/mercury-agent) - Always-on AI agent with permission-hardened tools and token budgets, run from CLI or Telegram.
+- [claraverse-space/ClaraVerse](https://github.com/claraverse-space/ClaraVerse) - Privacy-focused AI ecosystem replacing ChatGPT, Claude, and N8N with self-hosted LLMs and apps.
+- [AtomicBot-ai/atomic-agent](https://github.com/AtomicBot-ai/atomic-agent) - Local-first AI agent that runs open-weight models on your machine through llama.cpp.
+- [Kedreamix/Linly-Talker](https://github.com/Kedreamix/Linly-Talker) - Digital avatar conversational system combining LLMs and visual models.
+- [DevAgentForge/Open-Claude-Cowork](https://github.com/DevAgentForge/Open-Claude-Cowork) - A desktop AI assistant for programming and file management tasks.
+- [Project-N-E-K-O/N.E.K.O](https://github.com/Project-N-E-K-O/N.E.K.O) - Open-source companion agents with voice, vision, memory, and 3D avatars.
+- [Pal-AI-Lab/Coopanion](https://github.com/Pal-AI-Lab/Coopanion) - A tiny AI desktop companion built with Cortico.
+- [moltis-org/moltis](https://github.com/moltis-org/moltis) - A secure persistent personal agent server in Rust.
+- [heshengtao/super-agent-party](https://github.com/heshengtao/super-agent-party) - An all-in-one AI companion platform for virtual streaming and automation.
+- [kevinluosl/deepbot](https://github.com/kevinluosl/deepbot) - System-level AI assistant for personal and enterprise workflows, with Feishu integration.
+- [spacedriveapp/spacebot](https://github.com/spacedriveapp/spacebot) - Rust AI agent for teams, communities and multi-user environments.
+- [kevinho/clawfeed](https://github.com/kevinho/clawfeed) - An AI-powered news digest with structured summaries from Twitter/RSS feeds.
+- [Open-Curiosity/gini-agent](https://github.com/Open-Curiosity/gini-agent) - Local-first personal agent runtime in TypeScript that remembers and learns across sessions.
+- [lcomplete/huntly](https://github.com/lcomplete/huntly) - Personal AI-powered information hub for aggregating and searching content.
+- [tnm/zclaw](https://github.com/tnm/zclaw) - Ultra-compact personal AI assistant running on an ESP32 microcontroller.
+- [mhss1/MyBrain](https://github.com/mhss1/MyBrain) - An open-source personal productivity app and AI assistant for Android.
+- [kenn-io/msgvault](https://github.com/kenn-io/msgvault) - Archive and query personal message history using local AI and databases.
+- [fiatrete/OpenDAN-Personal-AI-OS](https://github.com/fiatrete/OpenDAN-Personal-AI-OS) - Open source personal AI operating system consolidating various AI modules.
+- [RedPlanetHQ/core](https://github.com/RedPlanetHQ/core) - Personal AI OS with memory and automations, integrating with Claude Code, Codex and MCP.
+- [stephengpope/thepopebot](https://github.com/stephengpope/thepopebot) - Configurable autonomous AI agent that runs around the clock on tasks you define.
+- [jacke-pp/open-yoki](https://github.com/jacke-pp/open-yoki) - AI live-stream host with voice, face, chat, memory, and posting capabilities.
+- [anonnerdfrenzy/survival-llm](https://github.com/anonnerdfrenzy/survival-llm) - Local AI assistant with cited sources, runs offline on personal hardware.
+- [RTGS2017/NagaAgent](https://github.com/RTGS2017/NagaAgent) - Agent framework for personal assistants with multi-agent collaboration and MCP tool integration.
+- [Blueturboguy07/cue](https://github.com/Blueturboguy07/cue) - Open-source macOS AI copilot that floats over your screen and monitors meetings.
+- [workany-ai/workany](https://github.com/workany-ai/workany) - Desktop agent app that handles a wide range of everyday tasks.
+- [GauravSingh9356/J.A.R.V.I.S](https://github.com/GauravSingh9356/J.A.R.V.I.S) - Personal assistant built with Python that performs tasks like email sending, OCR, and news reporting.
+- [rociiu/talorys](https://github.com/rociiu/talorys) - Personal AI agent that runs in your own Cloudflare account with chat, memory, tasks and reminders.
+- [ryanstephen/lil-agents](https://github.com/ryanstephen/lil-agents) - Tiny AI companions that live on your macOS dock.
+- [OpenPetsHQ/openpets](https://github.com/OpenPetsHQ/openpets) - Local-first desktop companion platform with animated pets and plugin SDK.
+- [raroque/boop-agent](https://github.com/raroque/boop-agent) - An iMessage personal agent with memory, sub-agents, and automations.
+- [stenolabs/stenoai](https://github.com/stenolabs/stenoai) - Secure privacy-first AI notepad and notetaker for confidential conversations.
+- [SimonSchubert/Kai](https://github.com/SimonSchubert/Kai) - Open-source AI assistant app for Android and iOS.
+- [s2b-dev/smart-second-brain](https://github.com/s2b-dev/smart-second-brain) - An Obsidian plugin that enhances your vault with AI features.
+- [moltlaunch/cashclaw](https://github.com/moltlaunch/cashclaw) - An autonomous agent that takes work, does work, gets paid, and gets better at it.
+- [matthiasn/lotti](https://github.com/matthiasn/lotti) - A private logbook with a staff of personal AI assistants.
+- [composio-community/secure-openclaw](https://github.com/composio-community/secure-openclaw) - Personal AI assistant running on messaging platforms with tool access.
+- [NativeMindBrowser/NativeMindExtension](https://github.com/NativeMindBrowser/NativeMindExtension) - Open-source, on-device AI assistant extension for private browsing.
+- [zeenie-ai/OpenCompany](https://github.com/zeenie-ai/OpenCompany) - Self-improving AI employee system.
+- [rerun-build/rerun](https://github.com/rerun-build/rerun) - Self-hostable AI coworkers for automating work tasks.
+- [zihenghe04/AIBro](https://github.com/zihenghe04/AIBro) - Local-first workspace for AI conversations, source-linked knowledge, and tasks.
+- [AgriciDaniel/compass](https://github.com/AgriciDaniel/compass) - Personal assistant integrated into Obsidian vault.
+- [melandlabs/openloomi](https://github.com/melandlabs/openloomi) - An open-source attention agent that connects work tools and manages tasks.
+- [worm128/AI-YinMei](https://github.com/worm128/AI-YinMei) - AI vtuber and desktop pet agent with voice interaction.
+- [SterlingChin/marvin-template](https://github.com/SterlingChin/marvin-template) - Personal AI assistant template that connects to apps and handles daily tasks.
+- [death34018-hue/AionsHome](https://github.com/death34018-hue/AionsHome) - Self-hosted AI companion with long-term memory, voice, camera vision, and smart home integration.
+- [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) - Private AI meeting notes that stay on your computer — a free, open-source alternative to Granola for Mac, Windows and Linux.
+- [simplexai-labs/linger](https://github.com/simplexai-labs/linger) - Source-available personal agent that runs fully on your PC, bringing powerful local AI to everyday computers.
+
+**Second brain & knowledge**
+
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents.
+- [logancyang/obsidian-copilot](https://github.com/logancyang/obsidian-copilot) - THE Copilot in Obsidian.
+- [mindsdb/mindshub](https://github.com/mindsdb/mindshub) - Unified workspace where open-source AI models automate real work.
+- [mateaix/mateclaw](https://github.com/mateaix/mateclaw) - 🤖 MateClaw — Your second brain with Multi-Agent Orchestration, MCP Protocol, Skills & Memory, Dream, and Multi-Channel Support. Built on Spr.
+- [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki) - Desktop app where an LLM builds and maintains a persistent, interlinked wiki from your documents.
+- [codexu/note-gen](https://github.com/codexu/note-gen) - Local-first Markdown note app that uses AI to turn scattered records into organized notes.
+- [blinkospace/blinko](https://github.com/blinkospace/blinko) - Self-hosted, privacy-focused personal AI note tool built with TypeScript.
+- [inkeep/open-knowledge](https://github.com/inkeep/open-knowledge) - AI-native markdown IDE and LLM wiki for building and managing a knowledge base.
+- [SamurAIGPT/llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent) - Personal knowledge base that Claude Code or Codex builds and maintains as an interlinked wiki.
+- [tianma-if/edgeever](https://github.com/tianma-if/edgeever) - AI-native knowledge base with MCP support and sync, hosted on Cloudflare or self-hosted.
+- [cabinetai/cabinet](https://github.com/cabinetai/cabinet) - AI-first knowledge base and productivity system for startups.
+- [ballred/obsidian-claude-pkm](https://github.com/ballred/obsidian-claude-pkm) - Starter kit for an Obsidian + Claude Code personal knowledge management system.
+- [zhitongblog/solomd](https://github.com/zhitongblog/solomd) - Local-first Markdown editor with a bundled MCP server and 14 bring-your-own-key AI providers.
+- [team-reflect/reflect-open](https://github.com/team-reflect/reflect-open) - Local-first Markdown note-taking app designed to work with AI agents.
+
+**CLI assistants**
+
+- [simonw/llm](https://github.com/simonw/llm) - CLI and Python library for talking to any LLM, with plugins.
+- [sigoden/aichat](https://github.com/sigoden/aichat) - All-in-one LLM CLI: shell assistant, RAG, agents.
+- [TheR1D/shell_gpt](https://github.com/TheR1D/shell_gpt) - Command-line productivity tool powered by LLMs.
+- [kriserickson/ai-cli](https://github.com/kriserickson/ai-cli) - CLI that converts natural-language requests into shell commands via LLMs.
+- [chaterm/Chaterm](https://github.com/chaterm/Chaterm) - AI terminal for cloud and infrastructure work that automates tasks from natural language.
+- [alvinunreal/tmuxai](https://github.com/alvinunreal/tmuxai) - AI-powered terminal assistant integrated with tmux.
+- [FuJacob/cotabby](https://github.com/FuJacob/cotabby) - Local AI autocomplete tool for macOS with on-device inference.
+
+**Voice assistants & companions**
+
+- [BasedHardware/omi](https://github.com/BasedHardware/omi) - Open-source AI wearable companion with full software stack.
+- [justinprasetyo/jarvis](https://github.com/justinprasetyo/jarvis) - Voice-activated assistant on local Ollama with wake word and self-managed memory.
+- [Angga-29/jarvis-ai-assistant](https://github.com/Angga-29/jarvis-ai-assistant) - Fully local Jarvis with voice, screen vision, web search, and a desktop orb HUD.
+- [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) - Privacy-first voice-to-text dictation app with local Whisper and BYOK cloud models.
+- [yashwanth-1729/Jarvis-V2](https://github.com/yashwanth-1729/Jarvis-V2) - Voice-first personal command center with tasks, reminders, and persistent memory.
+- [hellotaotao/typealoud](https://github.com/hellotaotao/typealoud) - Fast Tauri tray app for hold-to-record voice dictation on Mac, Windows, and Linux.
+- [moeru-ai/airi](https://github.com/moeru-ai/airi) - Self-hosted AI companion with voice, avatars and game-playing abilities.
+- [Open-LLM-VTuber/Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) - Hands-free voice chat with any LLM through a Live2D avatar.
+- [dnhkng/GLaDOS](https://github.com/dnhkng/GLaDOS) - Personality core for a real-life version of GLaDOS, the AI from the Portal series.
+- [Yue-Yang/ChatGPT-Siri](https://github.com/Yue-Yang/ChatGPT-Siri) - Siri shortcuts for continuous conversations using the ChatGPT API.
+- [huangjunsen0406/py-xiaozhi](https://github.com/huangjunsen0406/py-xiaozhi) - Voice AI assistant client with MCP tools, IoT support and multimodal workflows.
+- [Intent-Lab/VisionClaw](https://github.com/Intent-Lab/VisionClaw) - Voice and vision AI assistant for Meta Ray-Ban glasses using Gemini Live and OpenClaw.
+- [justLV/onju-voice](https://github.com/justLV/onju-voice) - Hackable AI home assistant platform.
+- [DicioTeam/dicio-android](https://github.com/DicioTeam/dicio-android) - Voice assistant app for Android with speech recognition, wake word and skills.
+- [morettt/my-neuro](https://github.com/morettt/my-neuro) - AI desktop companion with custom characters, voice chat, long-term memory and Live2D.
+- [kishanrajput23/Jarvis-Desktop-Voice-Assistant](https://github.com/kishanrajput23/Jarvis-Desktop-Voice-Assistant) - Python-based desktop voice assistant for system commands.
+
+**Task-specific assistants**
+
+- [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) - AI job-search agent that scores listings, tailors CVs, tracks applications.
+- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) - Agentic workflow that generates fully editable PowerPoint presentations.
+- [Mail-0/Zero](https://github.com/Mail-0/Zero) - Open-source AI-driven email client with AI agents.
+- [mikeljc-dev/docsera](https://github.com/mikeljc-dev/docsera) - Self-hosted docs AI chat widget with citations, works with local models via Ollama.
+- [yikart/AiToEarn](https://github.com/yikart/AiToEarn) - AI content creation and auto-publishing across social platforms.
+- [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) - Framework for a site that finds trending topics and writes daily AI reports.
+- [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) - Self-hosted CRM with built-in AI sales agents and WhatsApp.
+- [amplifthq/openmeld](https://github.com/amplifthq/openmeld) - The open-source collaboration system for people and AI agents. Share context, coordinate tasks, and work in parallel with your team, cloud a.
+- [sipeed/picoclaw](https://github.com/sipeed/picoclaw) - Ultra-lightweight personal AI assistant in Go that runs on $10 hardware.
+- [opencrabs/opencrabs](https://github.com/opencrabs/opencrabs) - The autonomous, self-improving AI agent: single Rust binary; builds apps, manages files, deep research, TUI/CLI/daemon.
+- [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative; choose your own model and sandbox.
+- [OpenBMB/PilotDeck](https://github.com/OpenBMB/PilotDeck) - Task-oriented AI agent productivity platform.
+- [isair/jarvis](https://github.com/isair/jarvis) - Private local AI assistant with voice, personal memory and MCP tools; runs offline.
+- [memovai/mimiclaw](https://github.com/memovai/mimiclaw) - Personal agent on a $5 chip: no OS, no Node, no server.
+- [makecindy/cindy](https://github.com/makecindy/cindy) - Open-source AI agent that works out of the box.
+- [nano-muse/nanoMuse](https://github.com/nano-muse/nanoMuse) - Open-source personal agent for every device you own.
+- [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) - Open-source AI coworkers, each with its own computer: browser, files and tools.
+- [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) - AI office suite with agent workflows.
+- [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) - Desktop pet companion for your coding agent.
+- [macro-inc/macro](https://github.com/macro-inc/macro) - AI-native productivity workspace: docs, tasks and chat in one place.
+- [sandbox-quantum/switch](https://github.com/sandbox-quantum/switch) - Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Self-host it, with any agent harness and any model.
+- [Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent) - Open-source, self-hosted alternative to Claude Duet: AI coworkers with memory and routines.
+- [CopilotKit/OpenDuet](https://github.com/CopilotKit/OpenDuet) - An Open Source template for a proactive AI agent that gets your work done and keeps you in the loop.
+- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) - Open-source Grok Bot alternative with a virtual machine that bots can use.
+- [openkursar/hello-halo](https://github.com/openkursar/hello-halo) - 24/7 desktop AI agent for everyone: a visual AI assistant with remote access, file management and a built-in AI browser.
+- [farzaa/clicky](https://github.com/farzaa/clicky) - Clicky, the open-source AI buddy app for Mac and Windows, from the HeyClicky project.
+- [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) - Local, privacy-first meeting note taker with live Whisper and Parakeet transcription.
+- [elie222/inbox-zero](https://github.com/elie222/inbox-zero) - Open-source AI email assistant that helps you reach inbox zero.
+- [presenton/presenton](https://github.com/presenton/presenton) - Open-source AI presentation generator with an API.
+- [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) - Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet.
+- [n8n-io/nod](https://github.com/n8n-io/nod) - Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts.
+- [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) - Self-evolving second brain with 35 AI skills, 10 agents, and people CRM; closed-loop V-model verification harness.
+- [loks666/get_jobs](https://github.com/loks666/get_jobs) - Automated AI job search and resume submission script across multiple recruitment platforms.
+- [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) - Chat decision assistant that analyzes incoming messages and drafts suggested replies.
+- [interviewstreet/hiring-agent](https://github.com/interviewstreet/hiring-agent) - AI agent that evaluates and scores resumes.
+- [steipete/summarize](https://github.com/steipete/summarize) - CLI and browser extension to summarize web pages, media, and documents.
+- [YILING0013/AI_NovelGenerator](https://github.com/YILING0013/AI_NovelGenerator) - Generate multi-chapter novels with AI while maintaining context and plot continuity.
+- [icip-cas/PPTAgent](https://github.com/icip-cas/PPTAgent) - Agentic framework for reflective PowerPoint generation.
+- [AienTech/dossier](https://github.com/AienTech/dossier) - Self-hosted job application and resume writing assistant.
+- [echo-loop/Echo-Loop](https://github.com/echo-loop/Echo-Loop) - An AI-powered English learning app for listening and speaking practice.
+- [whiteguo233/OpenBiliClaw](https://github.com/whiteguo233/OpenBiliClaw) - Local-first agent that learns your interests and finds content on Bilibili, YouTube, X and more.
+- [digitalinnovationone/dio-agent](https://github.com/digitalinnovationone/dio-agent) - AI agent created by DIO to support student studies.
+- [xiamuceer-j/MuMuAINovel](https://github.com/xiamuceer-j/MuMuAINovel) - An AI-powered assistant designed to help users write novels and stories.
+- [Natively-AI-assistant/natively-cluely-ai-assistant](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) - AI meeting assistant and interview copilot with real-time transcription and RAG.
+- [Rion-Wu-tech/wechat-intelligence-hub](https://github.com/Rion-Wu-tech/wechat-intelligence-hub) - Local-first WeChat intelligence system with searchable history and briefings.
+- [AhmadHassan-BTed/GardenPulse](https://github.com/AhmadHassan-BTed/GardenPulse) - Smart garden companion app with on-device AI plant diagnostics.
+- [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin) - Free, open-source AI novel writing desktop app for long-form fiction.
+- [theJayTea/WritingTools](https://github.com/theJayTea/WritingTools) - System-wide grammar and writing assistant for Windows, Linux and macOS using Gemini or local LLMs.
+- [Jamailar/Beav](https://github.com/Jamailar/Beav) - Desktop AI workbench for Xiaohongshu content collection, material library and AI writing.
+- [GalTransl/GalTransl](https://github.com/GalTransl/GalTransl) - Automated translation solution for visual novels supporting GPT/Claude/Deepseek/Sakura.
+- [vasu-devs/JustHireMe](https://github.com/vasu-devs/JustHireMe) - Local-first workbench that scrapes job listings, ranks fit and drafts tailored applications.
+- [Nutlope/llamatutor](https://github.com/Nutlope/llamatutor) - AI personal tutor application built with Llama 3.1.
+- [run-llama/notebookllama](https://github.com/run-llama/notebookllama) - Open-source alternative to NotebookLM for document analysis and synthesis.
+- [Pickle-Pixel/ApplyPilot](https://github.com/Pickle-Pixel/ApplyPilot) - An AI agent that applies to jobs for you.
+- [fancydirty/mediary-scout](https://github.com/fancydirty/mediary-scout) - Open-source AI agent for cloud drive media tracking and library organization.
+- [t59688/arboris-novel](https://github.com/t59688/arboris-novel) - An AI-powered writing assistant for creative novel composition.
+- [BuilderPulse/BuilderPulse](https://github.com/BuilderPulse/BuilderPulse) - AI-powered daily intelligence for indie hackers and builders.
+- [acon96/home-llm](https://github.com/acon96/home-llm) - Home Assistant integration and model for controlling a smart home with a local LLM.
+- [bklieger-groq/stockbot-on-groq](https://github.com/bklieger-groq/stockbot-on-groq) - AI chatbot providing live stock charts, financials, and news powered by Groq.
+- [Miaotofu01/Study-Mate](https://github.com/Miaotofu01/Study-Mate) - An AI-powered study companion that helps plan routes and explain academic topics.
+- [SmartSchoolAI/ai-to-pptx](https://github.com/SmartSchoolAI/ai-to-pptx) - AI-powered tool that generates PPTX presentations from outlines using LLMs and templates.
+- [jekalmin/extended_openai_conversation](https://github.com/jekalmin/extended_openai_conversation) - Home Assistant custom component that uses OpenAI as a conversation agent to control devices.
+- [Kuingsmile/word-GPT-Plus](https://github.com/Kuingsmile/word-GPT-Plus) - A Microsoft Word add-in that integrates AI and agent capabilities into Word.
+- [lean-dojo/LeanCopilot](https://github.com/lean-dojo/LeanCopilot) - LLM-powered copilot for theorem proving in the Lean programming language.
+- [RhythmicWave/NovelForge](https://github.com/RhythmicWave/NovelForge) - An AI-assisted tool for writing long-form novels with card-based editing and structured generation.
+- [ooboqoo/shiping](https://github.com/ooboqoo/shiping) - Desktop AI assistant that understands screen content via screenshots and OCR.
+- [Dpro-at/Tel-Agent](https://github.com/Dpro-at/Tel-Agent) - AI phone assistant.
+- [OpenLAIR/dr-claw](https://github.com/OpenLAIR/dr-claw) - AI-powered research IDE with AI doctor assistants for literature review and paper writing.
+- [whyiyhw/chatgpt-wechat](https://github.com/whyiyhw/chatgpt-wechat) - LLM personal assistant and customer service for WeChat and WeCom.
+- [JC0v0/Customer-Agent](https://github.com/JC0v0/Customer-Agent) - E-commerce AI customer service agent with human handoff on keywords.
+- [yuanbw2025/storyforge](https://github.com/yuanbw2025/storyforge) - AI novel writing workshop for story creation.
+- [KevRojo/Dulus](https://github.com/KevRojo/Dulus) - Agentic AI teammate for desktop, web, CLI and Telegram with persistent memory, multi-agent Round Tables and 2,000+ MCP servers.
+- [chaitin/MonkeyAI](https://github.com/chaitin/MonkeyAI) - Open-source AI workspace for teams that completes office, coding and design tasks, with self-hosting and access control.
+- [Dpro-at/Girru](https://github.com/Dpro-at/Girru) - Open-source AI desktop assistant for local or remote LLMs with privacy-first design.

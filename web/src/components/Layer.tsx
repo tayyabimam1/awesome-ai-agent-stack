@@ -14,9 +14,11 @@ export function LayerRoute() {
   const { page = "" } = useParams();
   if (!data) return <div className="px-8 py-16 text-muted">Loading…</div>;
   const section = data.sections.find((s) => s.slug === page.replace(/\.html$/, ""));
-  document.title = !section ? "Page not found | Awesome AI Agent Stack"
-    : section.count ? `${section.title}: ${section.count} open-source tools ranked by stars | Awesome AI Agent Stack`
-    : `${section.title} | Awesome AI Agent Stack`;
+  // same titles as the prerendered pages in vite.config.ts: first that fits in 60 chars
+  const t = section && (section.count
+    ? [`${section.title}: ${section.count} open-source tools | AI Agent Stack`, `${section.title}: ${section.count} open-source tools`, `${section.title}: ${section.count} tools`]
+    : [`${section.title} | AI Agent Stack`, section.title]);
+  document.title = !t ? "Page not found | Awesome AI Agent Stack" : t.find((x) => x.length <= 60) ?? t[t.length - 1];
   return section ? <Layer key={section.slug} data={data} section={section} /> : <NotFound />;
 }
 
