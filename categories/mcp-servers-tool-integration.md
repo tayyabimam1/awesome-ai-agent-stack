@@ -362,3 +362,4 @@
 - [withcoral/coral](https://github.com/withcoral/coral) - Execution rails for agents. Equip your AI to work with sensitive enterprise systems with precise permissions and custom tools.
 - [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) - MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment.
 - [wrong-nebula/forma](https://github.com/wrong-nebula/forma) - Pure-Rust headless Blender rewrite for AI agents: 3D B-rep modeling engine, CLI and MCP server in a ~1.7 MB binary.
+- [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) - Rust MCP server for Blender with 21 typed modelling, material, animation and rendering tools, transactional edits and scene checks.

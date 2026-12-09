@@ -184,6 +184,7 @@
 - [hardness1020/learn-agent-architecture](https://github.com/hardness1020/learn-agent-architecture) - Learn AI agents from scratch.
 - [patchy631/time-to-first-token](https://github.com/patchy631/time-to-first-token) - A 10-week, 30-minutes-a-day roadmap for LLM inference serving and optimization.
 - [ranxi2001/zero2Agent](https://github.com/ranxi2001/zero2Agent) - An agent tutorial website for job seekers covering technical routes and interview questions.
+- [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) - Chinese handbook on designing AI agents from scratch: agent loops, harness, context, memory, multi-agent and agentic RL, with code.
 
 **Cookbooks**
 

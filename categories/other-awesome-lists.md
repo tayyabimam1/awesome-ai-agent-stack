@@ -70,6 +70,7 @@
 - [hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins) - Curated list of AI plugins for assistants like Claude Code, Codex, and Gemini.
 - [rohitg00/awesome-devops-mcp-servers](https://github.com/rohitg00/awesome-devops-mcp-servers) - Curated list of MCP servers focused on DevOps tools and capabilities.
 - [athemeroy/awesome-claude-5-5-videos](https://github.com/athemeroy/awesome-claude-5-5-videos) - Curated list of Claude 5.5 video workflows, demos, prompts, and production evidence.
+- [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) - Curated Claude trading resources: strategies, backtests, MCP servers, skills, agents and guardrails for systematic trading.
 
 **AI & ML lists**
 
