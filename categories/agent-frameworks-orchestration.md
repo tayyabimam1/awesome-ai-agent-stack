@@ -113,6 +113,7 @@
 - [kreneskyp/ix](https://github.com/kreneskyp/ix) - Autonomous GPT-4 agent platform for building and running AI agents.
 - [vastxie/99AI](https://github.com/vastxie/99AI) - Open-source web agent foundation with multi-user sandboxes and skill support.
 - [wangziqi06/724-office](https://github.com/wangziqi06/724-office) - Self-evolving AI agent system with modular architecture and MCP plugins.
+- [AgenticOrgLab/ExecOrchestra](https://github.com/AgenticOrgLab/ExecOrchestra) - Heterogeneous resource orchestration framework combining tools, models, skills and agents into executable workflows with execution records.
 
 **TypeScript & JavaScript frameworks**
 
