@@ -344,3 +344,4 @@
 - [bespokelabsai/nimble](https://github.com/bespokelabsai/nimble) - Open Jev alternative: data, model and training recipe for local typed decisions and model evaluation.
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) - Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
 - [slvDev/esp32-ai](https://github.com/slvDev/esp32-ai) - 28.9M-parameter LLM running fully on an ESP32-S3 microcontroller at 9.88 tok/s, using Per-Layer Embeddings to fit in flash.
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) - One command that checks your hardware, picks the best-fitting uncensored local model, and installs and tunes it via Ollama.

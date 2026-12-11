@@ -43,6 +43,7 @@
 - [ZJUI-AI4H/Hulu-Med](https://github.com/ZJUI-AI4H/Hulu-Med) - Transparent generalist model for holistic medical vision-language understanding.
 - [Alpha-VLLM/Lumina-DiMOO](https://github.com/Alpha-VLLM/Lumina-DiMOO) - Open-sourced multimodal large diffusion language model for unified understanding and generation.
 - [TinyLLaVA/TinyLLaVA_Factory](https://github.com/TinyLLaVA/TinyLLaVA_Factory) - A framework for small-scale large multimodal models.
+- [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) - Multimodal model generating vision, language and audio through a shared, interpretable code representation.
 
 **Detection, segmentation & tracking**
 
