@@ -46,6 +46,7 @@
 - [f/mcptools](https://github.com/f/mcptools) - A command-line interface for interacting with Model Context Protocol servers.
 - [LING71671/open-reverselab](https://github.com/LING71671/open-reverselab) - An AI reverse-engineering workspace with security analysis tools and MCP integration.
 - [philschmid/mcp-cli](https://github.com/philschmid/mcp-cli) - A lightweight CLI tool to interact with MCP servers.
+- [openai/mcpfs](https://github.com/openai/mcpfs) - Developer demo that mounts MCP servers as a read-only filesystem.
 
 **Gateways, proxies & hosting**
 
@@ -155,6 +156,7 @@
 - [jae-jae/fetcher-mcp](https://github.com/jae-jae/fetcher-mcp) - An MCP server for fetching web page content using Playwright headless browser.
 - [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp) - 160-tool MCP server for real-time global intelligence from free public APIs.
 - [diivi/aseprite-mcp](https://github.com/diivi/aseprite-mcp) - An MCP server for interacting with the Aseprite API.
+- [sai2fast/zword](https://github.com/sai2fast/zword) - Reverse engineering engine and MCP server that decompiles binaries for agents.
 
 **Database & data servers**
 
@@ -303,6 +305,7 @@
 - [SylphxAI/anymd](https://github.com/SylphxAI/anymd) - Converts PDF, Word, Excel, audio, video and web pages to clean Markdown for AI agents as an MCP server.
 - [microsoft/work-iq](https://github.com/microsoft/work-iq) - An MCP server and CLI for querying Microsoft Work IQ data.
 - [xing5/mcp-google-sheets](https://github.com/xing5/mcp-google-sheets) - MCP server for creating and modifying Google Sheets and Drive files.
+- [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) - Windows command runner, web distiller and MCP server for coding agents in one executable.
 
 **Creative & app-control servers**
 
@@ -363,3 +366,4 @@
 - [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) - MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment.
 - [wrong-nebula/forma](https://github.com/wrong-nebula/forma) - Pure-Rust headless Blender rewrite for AI agents: 3D B-rep modeling engine, CLI and MCP server in a ~1.7 MB binary.
 - [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) - Rust MCP server for Blender with 21 typed modelling, material, animation and rendering tools, transactional edits and scene checks.
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - Rust 3D modelling engine for agents, with a CLI, WASM build and MCP server.

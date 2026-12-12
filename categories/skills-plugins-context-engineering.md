@@ -56,6 +56,7 @@
 - [titanwings/ex-skill](https://github.com/titanwings/ex-skill) - Skill generator for persona-based AI agent interactions.
 - [NVIDIA-NeMo/Skills](https://github.com/NVIDIA-NeMo/Skills) - Framework for improving and managing skills of large language models.
 - [bitjaru/styleseed](https://github.com/bitjaru/styleseed) - Design-method engine for AI coding agents with 22 workflows for design judgment and UI generation.
+- [udaysharmadev/Gravitas](https://github.com/udaysharmadev/Gravitas) - Reliability runtime that gives coding agents explicit scope, policy checks and validation.
 
 **Autonomous loops (Ralph)**
 
@@ -510,6 +511,8 @@
 - [wzyn20051216/solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) - Reliable AI skill and MCP toolkit for agent-driven desktop CAD automation.
 - [xikhar/pixelcore](https://github.com/xikhar/pixelcore) - Agent Skill for making lit, layered pixel art games, films and animations, with a bundled zero-dependency WebGL2 lighting engine.
 - [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew) - Second-brain crew of 8 AI agents and 14 skills filing notes, linking ideas and tracking deadlines in Obsidian/Markdown via coding agents.
+- [ibelick/skills](https://github.com/ibelick/skills) - Design-focused agent skills for extracting and recreating the visual taste of a source.
+- [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) - Agent skill that turns a one-line request into an interactive, narrated visual explainer.
 
 **Hooks, status lines & usage tracking**
 
@@ -702,6 +705,7 @@
 - [CodeBoarding/CodeBoarding](https://github.com/CodeBoarding/CodeBoarding) - Generates interactive architecture diagrams of codebases using static analysis and LLM agents.
 - [redhat-et/ripwire](https://github.com/redhat-et/ripwire) - C++ CLI and MCP server that gives coding agents compact code context, blast radius and tests to run.
 - [davis7dotsh/better-context](https://github.com/davis7dotsh/better-context) - Tool that provides up-to-date context about libraries and technologies in projects.
+- [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) - Turns any GitHub repository into an interactive architecture diagram.
 
 **Skill tooling & rules sync**
 

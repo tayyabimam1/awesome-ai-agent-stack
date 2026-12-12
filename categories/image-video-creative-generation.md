@@ -219,6 +219,8 @@
 - [0xsline/StoryGen-Atelier](https://github.com/0xsline/StoryGen-Atelier) - AI-assisted storyboard and video generation tool.
 - [VisoMasterFusion/VisoMaster-Fusion](https://github.com/VisoMasterFusion/VisoMaster-Fusion) - Video face swapping and editing software using computer vision.
 - [GVCLab/CutClaw](https://github.com/GVCLab/CutClaw) - Agentic video editing system that synchronizes cuts to music for hours-long content.
+- [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) - AI workspace for scripts, video, voice, translation and dubbing.
+- [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) - Local-first tool and MCP server that cuts long videos into captioned short clips.
 
 **Avatars & lip-sync**
 

@@ -192,6 +192,7 @@
 - [TencentCloudADP/youtu-graphrag](https://github.com/TencentCloudADP/youtu-graphrag) - GraphRAG system with vertically unified agents for complex reasoning.
 - [TheAiSingularity/graphrag-local-ollama](https://github.com/TheAiSingularity/graphrag-local-ollama) - Local models support for Microsoft's GraphRAG using Ollama.
 - [FalkorDB/GraphRAG-SDK](https://github.com/FalkorDB/GraphRAG-SDK) - An SDK for implementing and scaling Graph-based Retrieval Augmented Generation applications.
+- [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) - Builds a knowledge graph from company data so agents can answer with cited sources.
 
 **Semantic caching**
 

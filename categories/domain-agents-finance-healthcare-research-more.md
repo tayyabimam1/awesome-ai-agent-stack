@@ -161,6 +161,7 @@
 - [agno-agi/dash](https://github.com/agno-agi/dash) - Self-learning data agent that grounds answers in six layers of context and improves with each query.
 - [apconw/Aix-DB](https://github.com/apconw/Aix-DB) - Multi-agent text-to-SQL and data insight system built on LangChain, LangGraph and MCP skills.
 - [getnao/nao](https://github.com/getnao/nao) - Open source agentic business intelligence platform and CLI tool.
+- [dataease/SQLBot](https://github.com/dataease/SQLBot) - Conversational data analysis using LLMs and RAG for text-to-SQL.
 
 **Legal**
 

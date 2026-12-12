@@ -70,6 +70,7 @@
 - [symfony/ai](https://github.com/symfony/ai) - PHP components integrating AI capabilities into applications.
 - [googleapis/go-genai](https://github.com/googleapis/go-genai) - Google Gen AI Go SDK for integrating generative models.
 - [pepperoni21/ollama-rs](https://github.com/pepperoni21/ollama-rs) - Rust client library for the Ollama local model API.
+- [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) - Experimental CLI that lets any agent with shell access call the Gemini API.
 
 **Prompt playgrounds & versioning**
 

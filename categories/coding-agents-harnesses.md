@@ -230,6 +230,7 @@
 - [pat-jj/harness-1](https://github.com/pat-jj/harness-1) - Recipe for training long-horizon search agents with a stateful harness.
 - [wk42worldworld/cybercode](https://github.com/wk42worldworld/cybercode) - An AI agent combining Claude Code coding capabilities with Hermes Agent self-evolution.
 - [qiz029/dscode](https://github.com/qiz029/dscode) - A DeepSeek coding agent harness with persistent shell and Chrome MCP integration.
+- [china-qijizhifeng/agentic-harness-engineering](https://github.com/china-qijizhifeng/agentic-harness-engineering) - Research code that evolves coding-agent harnesses automatically from observability data.
 
 **Multi-agent orchestration on top of coding agents**
 
@@ -304,6 +305,7 @@
 - [cline/kanban](https://github.com/cline/kanban) - Local web app that runs CLI agents in parallel.
 - [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) - GUI workbench orchestrating 19+ coding agents (Codex, Claude Code, Antigravity, Pi) with multi-agent group chats and cross-machine handoffs.
 - [tw93/Kaku](https://github.com/tw93/Kaku) - Fast macOS terminal (WezTerm-based) that shows which coding agent is working, notifies when Claude Code needs you, and adds AI chat.
+- [agentvivekkumar/dontbemichael](https://github.com/agentvivekkumar/dontbemichael) - Local multi-agent office that runs a team of agents on your Claude Code subscription.
 
 **Remote control & session monitoring**
 

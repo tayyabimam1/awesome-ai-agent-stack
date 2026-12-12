@@ -207,6 +207,7 @@
 - [tinyfish-io/tinyfish-cookbook](https://github.com/tinyfish-io/tinyfish-cookbook) - Sample apps and recipes built with the TinyFish web agent.
 - [musicinformationretrieval/musicinformationretrieval.com](https://github.com/musicinformationretrieval/musicinformationretrieval.com) - Instructional notebooks on music information retrieval.
 - [togethercomputer/together-cookbook](https://github.com/togethercomputer/together-cookbook) - A collection of notebooks/recipes showcasing usecases of open-source models with Together AI.
+- [datawhalechina/llm-cookbook](https://github.com/datawhalechina/llm-cookbook) - Chinese edition of Andrew Ng's LLM courses, with reproduced example code.
 
 **Build it from scratch**
 

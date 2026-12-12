@@ -120,6 +120,7 @@
 - [huggingface/optimum-nvidia](https://github.com/huggingface/optimum-nvidia) - Hugging Face library for optimizing and running models on NVIDIA GPUs.
 - [microsoft/Tutel](https://github.com/microsoft/Tutel) - Optimized mixture-of-experts inference library for PyTorch.
 - [tanishqkumar/ssd](https://github.com/tanishqkumar/ssd) - Lightweight inference engine supporting speculative decoding.
+- [Osmantic/ODS](https://github.com/Osmantic/ODS) - One-command local AI server: model serving, chat, workflows and search, sized to your GPU.
 
 **Apple Silicon & MLX**
 
@@ -313,6 +314,8 @@
 - [arcee-ai/DistillKit](https://github.com/arcee-ai/DistillKit) - An open source toolkit for LLM distillation.
 - [NVIDIA-NeMo/Automodel](https://github.com/NVIDIA-NeMo/Automodel) - A distributed training library that simplifies fine-tuning large language and vision models on PyTorch.
 - [volcengine/veScale](https://github.com/volcengine/veScale) - Byted PyTorch Distributed for Hyperscale Training of LLMs and RLs.
+- [whitecircle/halo](https://github.com/whitecircle/halo) - Framework for training large language and multimodal models.
+- [unslothai/notebooks](https://github.com/unslothai/notebooks) - Fine-tuning and RL notebooks for text, vision, audio, embedding and TTS models.
 
 **Hardware fit & benchmarks**
 
