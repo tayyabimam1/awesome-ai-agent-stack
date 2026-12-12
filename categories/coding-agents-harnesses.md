@@ -154,6 +154,7 @@
 - [paean-ai/deeptide](https://github.com/paean-ai/deeptide) - Swift-native macOS coding agent built by DeepSeek.
 - [alishobeiri/thread-notebook](https://github.com/alishobeiri/thread-notebook) - AI-powered Jupyter Notebook for generating code and chatting with data.
 - [alchaincyf/fanbox](https://github.com/alchaincyf/fanbox) - A cockpit for vibe coding with file browsing, command agents, and change tracking.
+- [voideditor/void](https://github.com/voideditor/void) - Open-source AI code editor (VS Code fork) to use agents on your codebase with any model, local or hosted.
 
 **Autonomous software engineers**
 
