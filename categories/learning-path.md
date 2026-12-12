@@ -185,6 +185,7 @@
 - [patchy631/time-to-first-token](https://github.com/patchy631/time-to-first-token) - A 10-week, 30-minutes-a-day roadmap for LLM inference serving and optimization.
 - [ranxi2001/zero2Agent](https://github.com/ranxi2001/zero2Agent) - An agent tutorial website for job seekers covering technical routes and interview questions.
 - [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) - Turn any topic into interactive browser learning game via an AI coding assistant; harness and agent API let agents train in the same world.
+- [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) - Chinese handbook on designing AI agents from scratch: agent loops, harness, context, memory, multi-agent and agentic RL, with code.
 
 **Cookbooks**
 

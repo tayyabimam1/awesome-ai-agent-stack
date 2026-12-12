@@ -257,6 +257,7 @@
 - [Emiyaaaaa/HiveMind](https://github.com/Emiyaaaaa/HiveMind) - Python runtime layer for multi-agent systems with persistent state and orchestration.
 - [xvirobotics/metabot](https://github.com/xvirobotics/metabot) - Infrastructure for supervised, self-improving agent organizations with shared memory and mobile access.
 - [Roy3838/Observer](https://github.com/Roy3838/Observer) - The micro-agent orchestrator that monitors anything for you. Running completely locally. Open Source.
+- [lupantech/AgentFlow](https://github.com/lupantech/AgentFlow) - Trainable modular agentic framework (planner, executor, verifier, generator) optimized in-the-flow with Flow-GRPO.
 
 **Visual & low-code builders**
 

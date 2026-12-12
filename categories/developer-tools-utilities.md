@@ -39,6 +39,7 @@
 - [mrphrazer/reverser_ai](https://github.com/mrphrazer/reverser_ai) - Automated reverse engineering assistance using local large language models on consumer hardware.
 - [TreborNamor/TradingView-Machine-Learning-GUI](https://github.com/TreborNamor/TradingView-Machine-Learning-GUI) - Terminal-first TradingView strategy lab for backtesting and optimization.
 - [CopilotKit/aimock](https://github.com/CopilotKit/aimock) - Mock server for LLM APIs, MCP, A2A, vector databases, and search in AI application testing.
+- [numtide/llm-agents.nix](https://github.com/numtide/llm-agents.nix) - Nix packages for AI coding agents and development tools, automatically updated daily.
 
 **Git & commit tools**
 

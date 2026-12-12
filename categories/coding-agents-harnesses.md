@@ -155,6 +155,7 @@
 - [alishobeiri/thread-notebook](https://github.com/alishobeiri/thread-notebook) - AI-powered Jupyter Notebook for generating code and chatting with data.
 - [alchaincyf/fanbox](https://github.com/alchaincyf/fanbox) - A cockpit for vibe coding with file browsing, command agents, and change tracking.
 - [anymorph-ai/morph-code](https://github.com/anymorph-ai/morph-code) - Native macOS coding agent studio (SwiftUI + pure-Go) with web preview, Git worktrees, PTY terminal and Antigravity/Claude Code/Codex support.
+- [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) - Desktop agent app built on the DeepSeek Harness framework, with model-provider setup, Office templates and phone control.
 
 **Autonomous software engineers**
 
@@ -302,6 +303,7 @@
 - [ShawnPana/smux](https://github.com/ShawnPana/smux) - tmux configuration with terminal automation and agent-to-agent communication.
 - [cline/kanban](https://github.com/cline/kanban) - Local web app that runs CLI agents in parallel.
 - [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) - GUI workbench orchestrating 19+ coding agents (Codex, Claude Code, Antigravity, Pi) with multi-agent group chats and cross-machine handoffs.
+- [tw93/Kaku](https://github.com/tw93/Kaku) - Fast macOS terminal (WezTerm-based) that shows which coding agent is working, notifies when Claude Code needs you, and adds AI chat.
 
 **Remote control & session monitoring**
 
