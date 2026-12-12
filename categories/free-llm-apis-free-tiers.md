@@ -34,6 +34,7 @@
 - [Owaid0723666/free-llm-radar](https://github.com/Owaid0723666/free-llm-radar) - Daily probes of free LLM API models for uptime.
 - [panxunying/ai-coding-welfare](https://github.com/panxunying/ai-coding-welfare) - A directory of free proxies and quotas for AI coding tools like Claude Code and Codex.
 - [XInTheDark/raycast-g4f](https://github.com/XInTheDark/raycast-g4f) - A Raycast extension to use GPT, Claude, Llama, and more for FREE.
+- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) - Verified directory of 89 free AI API providers and 458 free models, with Claude Code setups and no-card filters.
 
 **Free-tier routers & gateways**
 

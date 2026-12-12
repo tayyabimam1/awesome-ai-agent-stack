@@ -237,6 +237,7 @@
 - [Fantasy-AMAP/fantasy-talking](https://github.com/Fantasy-AMAP/fantasy-talking) - Realistic talking portrait generation via coherent motion synthesis.
 - [GML-MMGroup/GMTalker](https://github.com/GML-MMGroup/GMTalker) - 3D digital human system with speech recognition, synthesis, NLU, and lip animation.
 - [aigc3d/LAM](https://github.com/aigc3d/LAM) - Large Avatar Model for one-shot animatable Gaussian head avatars.
+- [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) - Real-time 1080p avatar animation and prompt-driven video editing model with Pro and Mini backbones.
 
 **Image editing, upscaling & restoration**
 

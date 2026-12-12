@@ -133,6 +133,7 @@
 - [zhitongblog/solomd](https://github.com/zhitongblog/solomd) - Local-first Markdown editor with a bundled MCP server and 14 bring-your-own-key AI providers.
 - [team-reflect/reflect-open](https://github.com/team-reflect/reflect-open) - Local-first Markdown note-taking app designed to work with AI agents.
 - [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) - Privacy-first, self-hosted knowledge workspace where humans and AI agents work together, with block references and Markdown.
+- [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) - AI workspace combining notes, canvas, databases and real Office files, with MCP access for AI apps.
 
 **CLI assistants**
 
