@@ -509,6 +509,7 @@
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Profiles Python, Node or Ruby apps and has your coding agent port only the slow 5% to Rust, proving the port behaves the same.
 - [wzyn20051216/solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) - Reliable AI skill and MCP toolkit for agent-driven desktop CAD automation.
 - [xikhar/pixelcore](https://github.com/xikhar/pixelcore) - Agent Skill for making lit, layered pixel art games, films and animations, with a bundled zero-dependency WebGL2 lighting engine.
+- [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew) - Second-brain crew of 8 AI agents and 14 skills filing notes, linking ideas and tracking deadlines in Obsidian/Markdown via coding agents.
 
 **Hooks, status lines & usage tracking**
 
