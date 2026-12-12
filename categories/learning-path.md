@@ -186,6 +186,7 @@
 - [ranxi2001/zero2Agent](https://github.com/ranxi2001/zero2Agent) - An agent tutorial website for job seekers covering technical routes and interview questions.
 - [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) - Turn any topic into interactive browser learning game via an AI coding assistant; harness and agent API let agents train in the same world.
 - [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) - Chinese handbook on designing AI agents from scratch: agent loops, harness, context, memory, multi-agent and agentic RL, with code.
+- [neural-maze/realtime-phone-agents-course](https://github.com/neural-maze/realtime-phone-agents-course) - Course building realtime phone voice agents with FastRTC, Twilio, vector search, speech-to-text, text-to-speech and tracing.
 
 **Cookbooks**
 
