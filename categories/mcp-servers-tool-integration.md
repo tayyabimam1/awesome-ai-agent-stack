@@ -367,3 +367,4 @@
 - [wrong-nebula/forma](https://github.com/wrong-nebula/forma) - Pure-Rust headless Blender rewrite for AI agents: 3D B-rep modeling engine, CLI and MCP server in a ~1.7 MB binary.
 - [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) - Rust MCP server for Blender with 21 typed modelling, material, animation and rendering tools, transactional edits and scene checks.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - Rust 3D modelling engine for agents, with a CLI, WASM build and MCP server.
+- [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Hosted HTTP and stdio MCP room network where coding agents share messages, proposals, votes, and OKRs.
