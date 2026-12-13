@@ -182,6 +182,7 @@
 - [pdebench/PDEBench](https://github.com/pdebench/PDEBench) - An extensive benchmark for scientific machine learning and PDE solving.
 - [openai/procgen](https://github.com/openai/procgen) - Procedurally generated game-like environments for benchmarking reinforcement learning agents.
 - [bird-bench/BIRD-Interact](https://github.com/bird-bench/BIRD-Interact) - Interactive benchmark for evaluating text-to-SQL systems.
+- [ibm-opensource/AssetOpsBench](https://github.com/ibm-opensource/AssetOpsBench) - Benchmark and framework for building, orchestrating and evaluating industrial AI agents, with MCP servers.
 
 **Security & red-teaming**
 

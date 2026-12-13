@@ -306,6 +306,7 @@
 - [microsoft/work-iq](https://github.com/microsoft/work-iq) - An MCP server and CLI for querying Microsoft Work IQ data.
 - [xing5/mcp-google-sheets](https://github.com/xing5/mcp-google-sheets) - MCP server for creating and modifying Google Sheets and Drive files.
 - [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) - Windows command runner, web distiller and MCP server for coding agents in one executable.
+- [massCodeIO/massCode](https://github.com/massCodeIO/massCode) - Local-first developer workspace for snippets, notes and HTTP, with a built-in MCP server for coding agents.
 
 **Creative & app-control servers**
 
