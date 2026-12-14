@@ -97,6 +97,7 @@
 - [oceanbase/powercontext](https://github.com/oceanbase/powercontext) - Long-term memory and memory handoff for Claude Code and Codex agents.
 - [coleam00/claude-memory-compiler](https://github.com/coleam00/claude-memory-compiler) - Give Claude Code a memory that evolves with your codebase.
 - [ctxrs/ctx](https://github.com/ctxrs/ctx) - Search tool that gives coding agents instant recall of local agent session history.
+- [ClickHouse/loom](https://github.com/ClickHouse/loom) - Self-hosted team memory for coding agents, linked to code and flagged when that code changes.
 
 **Memory MCP servers**
 
