@@ -67,6 +67,7 @@
 - [huohua325/Memslides](https://github.com/huohua325/Memslides) - A hierarchical memory framework for personalized presentation agents.
 - [WujiangXu/A-mem](https://github.com/WujiangXu/A-mem) - Code for the NeurIPS 2025 paper on agentic memory for LLM agents.
 - [omdsh-dev/dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) - Composable context and memory layer for DeepSeek Harness.
+- [fudan-generative-vision/Remory](https://github.com/fudan-generative-vision/Remory) - Learned residual soft memory appended to an agent's compaction summary so a frozen model can continue work across compactions.
 
 **Memory for coding agents**
 
