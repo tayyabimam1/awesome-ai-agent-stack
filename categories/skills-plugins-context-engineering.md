@@ -513,6 +513,7 @@
 - [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew) - Second-brain crew of 8 AI agents and 14 skills filing notes, linking ideas and tracking deadlines in Obsidian/Markdown via coding agents.
 - [ibelick/skills](https://github.com/ibelick/skills) - Design-focused agent skills for extracting and recreating the visual taste of a source.
 - [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) - Agent skill that turns a one-line request into an interactive, narrated visual explainer.
+- [mikubaka88/CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills) - Family of 18 agent skills that shape a research paper's storyline from idea and literature through writing, figures, review and rebuttal.
 
 **Hooks, status lines & usage tracking**
 

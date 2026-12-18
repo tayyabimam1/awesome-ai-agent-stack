@@ -306,6 +306,7 @@
 - [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) - GUI workbench orchestrating 19+ coding agents (Codex, Claude Code, Antigravity, Pi) with multi-agent group chats and cross-machine handoffs.
 - [tw93/Kaku](https://github.com/tw93/Kaku) - Fast macOS terminal (WezTerm-based) that shows which coding agent is working, notifies when Claude Code needs you, and adds AI chat.
 - [agentvivekkumar/dontbemichael](https://github.com/agentvivekkumar/dontbemichael) - Local multi-agent office that runs a team of agents on your Claude Code subscription.
+- [microsoft/Agensh](https://github.com/microsoft/Agensh) - Decentralized multi-agent harness scaling to 1,024 agents that claim sub-tasks, share findings and merge progress asynchronously.
 
 **Remote control & session monitoring**
 
