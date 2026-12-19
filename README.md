@@ -192,6 +192,7 @@
 - [dream-num/univer](https://github.com/dream-num/univer) - Office runtime for agents: spreadsheets, docs, slides and PDF in one place.
 
 **[View all MCP Servers & Tool Integration tools →](categories/mcp-servers-tool-integration.md)**
+- [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine MCP server (`https://api.traxy.ai/api/v1/mcp`) and skills for B2B lead discovery and LinkedIn and email outbound with user approval.
 
 ## Sandboxes, Browsers & Computer Use
 
