@@ -47,6 +47,7 @@
 - [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) - Open-source antivirus and firewall for AI agents blocking risky tools and prompt injection at runtime.
 - [sherwinvishesh/SurrogateShield](https://github.com/sherwinvishesh/SurrogateShield) - Privacy-first guardrail for LLMs and RAG pipelines detecting and redacting PII on the fly.
 - [SafeAI-Lab-X/ClawKeeper](https://github.com/SafeAI-Lab-X/ClawKeeper) - Safety framework providing skills, plugins, and watchers for OpenClaw agents.
+- [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit) - Checks each agent tool call against policy before it runs and signs every action into a tamper-evident log verifiable offline.
 
 **Prompt injection defense**
 
