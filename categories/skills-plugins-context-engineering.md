@@ -57,6 +57,7 @@
 - [NVIDIA-NeMo/Skills](https://github.com/NVIDIA-NeMo/Skills) - Framework for improving and managing skills of large language models.
 - [bitjaru/styleseed](https://github.com/bitjaru/styleseed) - Design-method engine for AI coding agents with 22 workflows for design judgment and UI generation.
 - [udaysharmadev/Gravitas](https://github.com/udaysharmadev/Gravitas) - Reliability runtime that gives coding agents explicit scope, policy checks and validation.
+- [fossasia/arnstack](https://github.com/fossasia/arnstack) - 24 skills for planning, building, reviewing and shipping software with coding agents, with phased multi-agent orchestration.
 
 **Autonomous loops (Ralph)**
 

@@ -250,6 +250,7 @@
 - [GuDaStudio/GrokSearch](https://github.com/GuDaStudio/GrokSearch) - MCP server that exposes Grok real-time search as a tool for Claude and other MCP clients.
 - [brave/brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) - MCP server that gives agents access to Brave Search.
 - [nickclyde/duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) - MCP server for DuckDuckGo web search with content fetching and parsing.
+- [goodnight000/api-anything](https://github.com/goodnight000/api-anything) - Turns websites without APIs into JSON APIs agents call via MCP or CLI, learning reads from site traffic and self-healing on changes.
 
 **Productivity, files & business servers**
 
