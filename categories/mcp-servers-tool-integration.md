@@ -306,6 +306,7 @@
 - [microsoft/work-iq](https://github.com/microsoft/work-iq) - An MCP server and CLI for querying Microsoft Work IQ data.
 - [xing5/mcp-google-sheets](https://github.com/xing5/mcp-google-sheets) - MCP server for creating and modifying Google Sheets and Drive files.
 - [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) - Windows command runner, web distiller and MCP server for coding agents in one executable.
+- [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine MCP server (`https://api.traxy.ai/api/v1/mcp`) and skills for B2B lead discovery and LinkedIn and email outbound; per-message approval is available, or campaigns can run in automatic send mode.
 
 **Creative & app-control servers**
 
