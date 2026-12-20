@@ -126,6 +126,7 @@
 - [vercel-labs/lat.md](https://github.com/vercel-labs/lat.md) - Markdown knowledge graph of your codebase that coding agents can use as context.
 - [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code) - Local-first MCP server and CLI keeping a Git-versioned codebase and schema map for coding agents.
 - [iwe-org/iwe](https://github.com/iwe-org/iwe) - Markdown knowledge graph with an editor LSP, CLI and MCP memory for AI agents.
+- [openbkn-ai/bkn-foundry](https://github.com/openbkn-ai/bkn-foundry) - Ontology-driven business knowledge network backend giving agents unified data access, safe execution and governance.
 
 **Benchmarks & papers**
 
