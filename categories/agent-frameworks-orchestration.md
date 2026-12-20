@@ -259,6 +259,7 @@
 - [xvirobotics/metabot](https://github.com/xvirobotics/metabot) - Infrastructure for supervised, self-improving agent organizations with shared memory and mobile access.
 - [Roy3838/Observer](https://github.com/Roy3838/Observer) - The micro-agent orchestrator that monitors anything for you. Running completely locally. Open Source.
 - [lupantech/AgentFlow](https://github.com/lupantech/AgentFlow) - Trainable modular agentic framework (planner, executor, verifier, generator) optimized in-the-flow with Flow-GRPO.
+- [future-agi/omega](https://github.com/future-agi/omega) - TypeScript framework for long-running, self-improving autonomous agent teams with durable workflows, memory and MCP connectors.
 
 **Visual & low-code builders**
 

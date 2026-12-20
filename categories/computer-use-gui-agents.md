@@ -47,6 +47,7 @@
 - [gabber-dev/gabber](https://github.com/gabber-dev/gabber) - AI applications framework for multimodal input/output (see, hear, speak).
 - [LocoreMind/locoagent](https://github.com/LocoreMind/locoagent) - An AI-powered social media agent that automates tasks using real browser automation.
 - [browser-use/macos-harness](https://github.com/browser-use/macos-harness) - Harness giving an LLM control of a Mac.
+- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA toolkit for secure computer-use agents across desktop, browser and terminal on isolated target machines, with recorded actions.
 
 **GUI grounding models & research**
 
