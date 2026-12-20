@@ -186,6 +186,7 @@
 - [zai-org/GLM-TTS](https://github.com/zai-org/GLM-TTS) - Controllable and emotion-expressive zero-shot text-to-speech system.
 - [Artrajz/vits-simple-api](https://github.com/Artrajz/vits-simple-api) - HTTP API server for VITS text-to-speech synthesis with extended features.
 - [stepfun-ai/Step-Audio-EditX](https://github.com/stepfun-ai/Step-Audio-EditX) - 3B-parameter LLM model for audio editing and zero-shot text-to-speech with emotion and style control.
+- [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) - Fast, local neural text-to-speech engine with CLI, web server and Python/C APIs for voice agents.
 
 **Voice agents**
 
