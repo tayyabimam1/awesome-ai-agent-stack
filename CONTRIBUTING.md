@@ -5,6 +5,7 @@ Thanks for helping keep this list useful.
 ## Rules for a new entry
 
 - You have personally used the tool, or can vouch for it. This is a curation, not a directory.
+- The project has 1,000+ GitHub stars.
 - The project is actively maintained (commit in the last 6 months) and has a README that explains what it does.
 - It fits an existing layer of the stack. If it needs a new section, open an issue first.
 - One entry per pull request, unless you are adding a whole new section.
