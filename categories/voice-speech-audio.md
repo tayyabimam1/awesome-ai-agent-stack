@@ -224,6 +224,7 @@
 - [LearnedVector/A-Hackers-AI-Voice-Assistant](https://github.com/LearnedVector/A-Hackers-AI-Voice-Assistant) - Python/PyTorch-based hacker voice assistant.
 - [PatterAI/Patter](https://github.com/PatterAI/Patter) - An open-source voice-AI SDK for builders who want to own the stack.
 - [QwenAudio/Fun-Audio-Chat](https://github.com/QwenAudio/Fun-Audio-Chat) - Large audio language model for natural voice interactions.
+- [VUILabsAI/Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) - Real-time speech-to-speech interpreter with live bilingual captions.
 
 **Audio processing & analysis**
 

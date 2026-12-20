@@ -115,6 +115,7 @@
 - [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) - Private AI meeting notes that stay on your computer — a free, open-source alternative to Granola for Mac, Windows and Linux.
 - [simplexai-labs/linger](https://github.com/simplexai-labs/linger) - Source-available personal agent that runs fully on your PC, bringing powerful local AI to everyday computers.
 - [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai) - Local-first desktop app turning Muse accounts into AI employees with identity, memory and skills, briefed over MCP, REST or CLI.
+- [sqfcyily/deva](https://github.com/sqfcyily/deva) - Chat-first desktop agent tuned for Chinese models such as DeepSeek, Kimi and Qwen.
 
 **Second brain & knowledge**
 
@@ -240,3 +241,4 @@
 - [KevRojo/Dulus](https://github.com/KevRojo/Dulus) - Agentic AI teammate for desktop, web, CLI and Telegram with persistent memory, multi-agent Round Tables and 2,000+ MCP servers.
 - [chaitin/MonkeyAI](https://github.com/chaitin/MonkeyAI) - Open-source AI workspace for teams that completes office, coding and design tasks, with self-hosting and access control.
 - [Dpro-at/Girru](https://github.com/Dpro-at/Girru) - Open-source AI desktop assistant for local or remote LLMs with privacy-first design.
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) - Local-first AI notepad that transcribes meetings without adding a bot to the call.

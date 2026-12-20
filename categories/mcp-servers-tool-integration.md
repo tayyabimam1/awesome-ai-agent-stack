@@ -251,6 +251,7 @@
 - [brave/brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) - MCP server that gives agents access to Brave Search.
 - [nickclyde/duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) - MCP server for DuckDuckGo web search with content fetching and parsing.
 - [goodnight000/api-anything](https://github.com/goodnight000/api-anything) - Turns websites without APIs into JSON APIs agents call via MCP or CLI, learning reads from site traffic and self-healing on changes.
+- [RustXNG/RustXNG](https://github.com/RustXNG/RustXNG) - Self-hosted metasearch and web extraction server with HTTP API, web UI and MCP.
 
 **Productivity, files & business servers**
 
@@ -369,3 +370,6 @@
 - [wrong-nebula/forma](https://github.com/wrong-nebula/forma) - Pure-Rust headless Blender rewrite for AI agents: 3D B-rep modeling engine, CLI and MCP server in a ~1.7 MB binary.
 - [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) - Rust MCP server for Blender with 21 typed modelling, material, animation and rendering tools, transactional edits and scene checks.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - Rust 3D modelling engine for agents, with a CLI, WASM build and MCP server.
+- [pascalorg/editor](https://github.com/pascalorg/editor) - Browser-based 3D building editor that agents can drive through MCP and a CLI.
+- [jub0t/Concat](https://github.com/jub0t/Concat) - Open-source video editor that agents can control through MCP.
+- [DeadInternetStudios/unslop-godot](https://github.com/DeadInternetStudios/unslop-godot) - Lets coding agents read Godot 4 errors and test fixes in a copy of your game.

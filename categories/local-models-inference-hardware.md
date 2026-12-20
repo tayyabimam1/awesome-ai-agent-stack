@@ -316,6 +316,7 @@
 - [volcengine/veScale](https://github.com/volcengine/veScale) - Byted PyTorch Distributed for Hyperscale Training of LLMs and RLs.
 - [whitecircle/halo](https://github.com/whitecircle/halo) - Framework for training large language and multimodal models.
 - [unslothai/notebooks](https://github.com/unslothai/notebooks) - Fine-tuning and RL notebooks for text, vision, audio, embedding and TTS models.
+- [Gradiated/grad](https://github.com/Gradiated/grad) - Post-training stack and CLI for training small task-specific models.
 
 **Hardware fit & benchmarks**
 

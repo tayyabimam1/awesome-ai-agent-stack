@@ -221,6 +221,8 @@
 - [mrwadams/stride-gpt](https://github.com/mrwadams/stride-gpt) - An AI-powered threat modeling tool based on the STRIDE methodology.
 - [requie/AI-Red-Teaming-Guide](https://github.com/requie/AI-Red-Teaming-Guide) - Comprehensive guide to adversarial testing and security evaluation of AI systems.
 - [s0ld13rr/pentestcode](https://github.com/s0ld13rr/pentestcode) - Multi-agent penetration testing system with persistent engagement state and parallel agents.
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack) - Local AI security scanner for source code and web apps you are authorized to test.
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - Self-hosted multi-agent penetration testing system with evidence-backed findings.
 
 **Fairness & governance**
 

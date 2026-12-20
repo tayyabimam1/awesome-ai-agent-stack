@@ -71,6 +71,7 @@
 - [googleapis/go-genai](https://github.com/googleapis/go-genai) - Google Gen AI Go SDK for integrating generative models.
 - [pepperoni21/ollama-rs](https://github.com/pepperoni21/ollama-rs) - Rust client library for the Ollama local model API.
 - [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) - Experimental CLI that lets any agent with shell access call the Gemini API.
+- [anomalyco/models.dev](https://github.com/anomalyco/models.dev) - Open database of AI model specifications, pricing and capabilities.
 
 **Prompt playgrounds & versioning**
 
@@ -91,6 +92,7 @@
 - [openmeterio/openmeter](https://github.com/openmeterio/openmeter) - Real-time usage metering and billing for AI, API, and DevOps products.
 - [jlcodes99/vscode-antigravity-cockpit](https://github.com/jlcodes99/vscode-antigravity-cockpit) - VS Code extension for monitoring Google Antigravity AI quotas and usage.
 - [HermannBjorgvin/Clawdmeter](https://github.com/HermannBjorgvin/Clawdmeter) - ESP32 hardware display for monitoring Claude Code usage.
+- [Javis603/token-monitor](https://github.com/Javis603/token-monitor) - Desktop app tracking token usage, costs and limits across 57+ AI coding tools.
 
 
 **Self-hosting & PaaS**

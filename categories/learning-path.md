@@ -209,6 +209,7 @@
 - [musicinformationretrieval/musicinformationretrieval.com](https://github.com/musicinformationretrieval/musicinformationretrieval.com) - Instructional notebooks on music information retrieval.
 - [togethercomputer/together-cookbook](https://github.com/togethercomputer/together-cookbook) - A collection of notebooks/recipes showcasing usecases of open-source models with Together AI.
 - [datawhalechina/llm-cookbook](https://github.com/datawhalechina/llm-cookbook) - Chinese edition of Andrew Ng's LLM courses, with reproduced example code.
+- [NVIDIA-NeMo/Nemotron](https://github.com/NVIDIA-NeMo/Nemotron) - Training recipes, deployment guides and examples for NVIDIA Nemotron models.
 
 **Build it from scratch**
 

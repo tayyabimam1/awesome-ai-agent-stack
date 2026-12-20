@@ -514,6 +514,12 @@
 - [ibelick/skills](https://github.com/ibelick/skills) - Design-focused agent skills for extracting and recreating the visual taste of a source.
 - [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) - Agent skill that turns a one-line request into an interactive, narrated visual explainer.
 - [mikubaka88/CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills) - Family of 18 agent skills that shape a research paper's storyline from idea and literature through writing, figures, review and rebuttal.
+- [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) - Agent skill for tuning the serving speed of a local LLM on any hardware.
+- [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) - Toolkit for coding agents to script, voice and render complete videos.
+- [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) - Extracts a website's design system into DESIGN.md and design tokens.
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) - Motion design skill for making launch films and product videos from code.
+- [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) - Skills for delegating a coding task to another agent CLI and reviewing the diff.
+- [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) - Makes explainer videos from one prompt using Three.js and Canvas code.
 
 **Hooks, status lines & usage tracking**
 

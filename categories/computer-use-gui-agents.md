@@ -48,6 +48,9 @@
 - [LocoreMind/locoagent](https://github.com/LocoreMind/locoagent) - An AI-powered social media agent that automates tasks using real browser automation.
 - [browser-use/macos-harness](https://github.com/browser-use/macos-harness) - Harness giving an LLM control of a Mac.
 - [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA toolkit for secure computer-use agents across desktop, browser and terminal on isolated target machines, with recorded actions.
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) - Small Rust desktop agent for Linux, Windows and macOS that works with any model.
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - Voice and screen agent for macOS, Windows and Linux that works with any model.
+- [saadkamal/opensky](https://github.com/saadkamal/opensky) - Desktop agent for macOS, Windows and Linux controlled by voice or text.
 
 **GUI grounding models & research**
 

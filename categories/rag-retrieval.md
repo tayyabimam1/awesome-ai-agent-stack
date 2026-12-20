@@ -81,6 +81,7 @@
 - [fergiemcdowall/search-index](https://github.com/fergiemcdowall/search-index) - A persistent, offline-first full-text search library for browsers and Node.js.
 - [kantord/SeaGOAT](https://github.com/kantord/SeaGOAT) - Local-first semantic code search engine using embeddings and vector search.
 - [pisa-engine/pisa](https://github.com/pisa-engine/pisa) - High-performance inverted index and search engine library for academic information retrieval.
+- [deedy5/ddgs](https://github.com/deedy5/ddgs) - Python metasearch library that aggregates results from many web search services.
 
 **Embeddings, rerankers & search**
 

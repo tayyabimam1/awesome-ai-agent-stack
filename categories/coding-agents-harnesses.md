@@ -349,6 +349,8 @@
 - [eliasstravik/shepherdr](https://github.com/eliasstravik/shepherdr) - Plugin for running and monitoring many coding agents across machines from a phone, tablet, or desktop.
 - [K9i-0/ccpocket](https://github.com/K9i-0/ccpocket) - Mobile client to control Codex and Claude coding agents via WebSocket bridge.
 - [marcus/sidecar](https://github.com/marcus/sidecar) - A TUI tool for CLI agents providing diffs, file trees, and task management.
+- [sun168567/cc-desk-tunnel](https://github.com/sun168567/cc-desk-tunnel) - Runs Claude Code on one server and lets it work across all your computers.
+- [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - Persistent terminals for coding agents that you can attach to and take over.
 
 **Account, session & proxy managers**
 

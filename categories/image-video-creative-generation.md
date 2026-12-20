@@ -221,6 +221,7 @@
 - [GVCLab/CutClaw](https://github.com/GVCLab/CutClaw) - Agentic video editing system that synchronizes cuts to music for hours-long content.
 - [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) - AI workspace for scripts, video, voice, translation and dubbing.
 - [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) - Local-first tool and MCP server that cuts long videos into captioned short clips.
+- [nexu-io/opentv](https://github.com/nexu-io/opentv) - Workspace with remixable templates for generating short dramas and motion comics.
 
 **Avatars & lip-sync**
 
@@ -316,6 +317,7 @@
 - [timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio) - Local AI song generator with an editable score.
 - [magenta/magenta-js](https://github.com/magenta/magenta-js) - Magenta.js: Music and Art Generation with Machine Learning in the browser.
 - [ardha27/AI-Song-Cover-RVC](https://github.com/ardha27/AI-Song-Cover-RVC) - A toolkit for creating AI song covers using RVC models.
+- [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) - Open-weight text-to-song model built for fast local inference.
 
 **3D generation**
 
@@ -352,3 +354,4 @@
 - [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) - Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents.
 - [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) - Fast Rust programmatic video framework built for AI-agent iteration, with an agent skill, real-time preview and 30x Remotion rendering.
 - [xiangechen/chili3d](https://github.com/xiangechen/chili3d) - Browser-based 3D CAD for AI-assisted parametric and direct modeling.
+- [Bndrwe/bob](https://github.com/Bndrwe/bob) - Scriptable 3D modelling, lighting and rendering engine built for AI agents.
