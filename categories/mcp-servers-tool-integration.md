@@ -157,6 +157,7 @@
 - [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp) - 160-tool MCP server for real-time global intelligence from free public APIs.
 - [diivi/aseprite-mcp](https://github.com/diivi/aseprite-mcp) - An MCP server for interacting with the Aseprite API.
 - [sai2fast/zword](https://github.com/sai2fast/zword) - Reverse engineering engine and MCP server that decompiles binaries for agents.
+- [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) - Agent-optimized pre-training knowledge base (354 specs, lite-graph) served via REST API and remote MCP server.
 
 **Database & data servers**
 
