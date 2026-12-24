@@ -839,3 +839,6 @@
 - [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) - Non-invasive MCP accelerator plugin for Google Antigravity that cuts LLM turns, token quota and upload traffic without affecting native UI.
 - [wy51ai/edulab](https://github.com/wy51ai/edulab) - Education skills that turn academic problems into interactive lesson pages and narrated explainer videos.
 - [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) - App Store rejection playbook and pre-submission guard for AI coding agents.
+- [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) - Agent skill that rebuilds a filmed place in Blender at real-world size.
+- [everyinfra/seo-skills](https://github.com/everyinfra/seo-skills) - SEO and GEO skill for Claude Code, Codex, and 10 other agent hosts, with market portals and monitoring.
+- [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) - Spanner Code Graph giving coding agents enterprise codebase context.
