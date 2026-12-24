@@ -40,7 +40,8 @@ SKIP_SECTIONS = {"Contents", "License", "Footnotes"}
 # The stack map. Sections not listed here land in the last tier, so a new
 # README section always shows up somewhere.
 TIERS = [
-    ("How you build", ["prompts-agent-skill-for-claude-code-codex-and-cursor",
+    ("How you build", ["start-here-one-pick-per-layer",
+                       "prompts-agent-skill-for-claude-code-codex-and-cursor",
                        "coding-agents-harnesses",
                        "skills-plugins-context-engineering", "learning-path",
                        "developer-tools-utilities"]),

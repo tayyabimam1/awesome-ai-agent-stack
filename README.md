@@ -40,6 +40,24 @@
 └──────────────────────────────────────────────────────────────┘
 ```
 
+## Start Here: One Pick per Layer
+*New to agent tooling? Start with these, then go deeper in each category.*
+
+| If you want to... | Start with | Go deeper |
+|---|---|---|
+| Code with an agent in your terminal | [anthropics/claude-code](https://github.com/anthropics/claude-code), [openai/codex](https://github.com/openai/codex), or [anomalyco/opencode](https://github.com/anomalyco/opencode) | [Coding Agents & Harnesses](#coding-agents--harnesses) |
+| Give your agent skills and better context | [obra/superpowers](https://github.com/obra/superpowers) | [Skills, Plugins & Context Engineering](#skills-plugins--context-engineering) |
+| Build an agent app with a framework | [langchain-ai/langchain](https://github.com/langchain-ai/langchain), or [langgenius/dify](https://github.com/langgenius/dify) for a visual builder | [Agent Frameworks & Orchestration](#agent-frameworks--orchestration) |
+| Add long-term memory | [mem0ai/mem0](https://github.com/mem0ai/mem0) | [Memory & Persistent Context](#memory--persistent-context) |
+| Answer questions over your documents | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [RAG & Retrieval](#rag--retrieval) |
+| Connect tools through MCP | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | [MCP Servers & Tool Integration](#mcp-servers--tool-integration) |
+| Let an agent use a browser | [browser-use/browser-use](https://github.com/browser-use/browser-use) | [Sandboxes, Browsers & Computer Use](#sandboxes-browsers--computer-use) |
+| Automate workflows with agent nodes | [n8n-io/n8n](https://github.com/n8n-io/n8n) | [Workflow Automation](#workflow-automation) |
+| Route between model providers | [BerriAI/litellm](https://github.com/BerriAI/litellm) | [Model Gateways & Routing](#model-gateways--routing) |
+| Run models on your own machine | [ollama/ollama](https://github.com/ollama/ollama) | [Local Models, Inference & Hardware](#local-models-inference--hardware) |
+| Trace and evaluate agent runs | [langfuse/langfuse](https://github.com/langfuse/langfuse) | [Evaluation, Observability & Code Review](#evaluation-observability--code-review) |
+| Add voice to an agent | [openai/whisper](https://github.com/openai/whisper) | [Voice, Speech & Audio](#voice-speech--audio) |
+
 ## Prompts & Agent Skill for Claude Code, Codex and Cursor
 *Let your coding agent use this list. Copy a prompt, or install the skill once.*
 
@@ -60,6 +78,7 @@
 | [All 13 prompts](PROMPTS.md) | Scaffolding, skills, dependency audits and more |
 
 ## Contents
+- [Start Here: One Pick per Layer](#start-here-one-pick-per-layer)
 - [Prompts & Agent Skill](#prompts--agent-skill-for-claude-code-codex-and-cursor)
 - [Coding Agents & Harnesses](#coding-agents--harnesses)
 - [Skills, Plugins & Context Engineering](#skills-plugins--context-engineering)
