@@ -172,3 +172,4 @@
 - [pipeshub-ai/pipeshub-ai](https://github.com/pipeshub-ai/pipeshub-ai) - The open-source context layer for AI agents: turns company knowledge (Slack, Drive, Jira, GitHub) into agent-ready context.
 - [a9gent/mindfs](https://github.com/a9gent/mindfs) - Virtual file system for accessing personal AI agent and workstation data anywhere.
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight) - Agent memory system that learns over time, focused on long-term memory beyond conversation recall and RAG.
+- [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) - Framework for agents to share knowledge as portable, verifiable Knowledge Images mounted locally over MCP.
