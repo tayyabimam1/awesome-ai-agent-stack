@@ -156,6 +156,7 @@
 - [alchaincyf/fanbox](https://github.com/alchaincyf/fanbox) - A cockpit for vibe coding with file browsing, command agents, and change tracking.
 - [anymorph-ai/morph-code](https://github.com/anymorph-ai/morph-code) - Native macOS coding agent studio (SwiftUI + pure-Go) with web preview, Git worktrees, PTY terminal and Antigravity/Claude Code/Codex support.
 - [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) - Desktop agent app built on the DeepSeek Harness framework, with model-provider setup, Office templates and phone control.
+- [infinitary-labs/infinitary-apps](https://github.com/infinitary-labs/infinitary-apps) - Open-source desktop AI studio: direct a first-mate agent and its crew of AI agents by typing or voice, with iPhone/iPad companion.
 
 **Autonomous software engineers**
 
@@ -351,6 +352,7 @@
 - [marcus/sidecar](https://github.com/marcus/sidecar) - A TUI tool for CLI agents providing diffs, file trees, and task management.
 - [sun168567/cc-desk-tunnel](https://github.com/sun168567/cc-desk-tunnel) - Runs Claude Code on one server and lets it work across all your computers.
 - [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - Persistent terminals for coding agents that you can attach to and take over.
+- [uumit-ai/dsh-uumit-remote](https://github.com/uumit-ai/dsh-uumit-remote) - DeepSeek Harness plugin for remote access to your local DSH sessions, terminal, files and settings from phone or another computer via UUMit.
 
 **Account, session & proxy managers**
 

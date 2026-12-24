@@ -121,6 +121,7 @@
 - [microsoft/Tutel](https://github.com/microsoft/Tutel) - Optimized mixture-of-experts inference library for PyTorch.
 - [tanishqkumar/ssd](https://github.com/tanishqkumar/ssd) - Lightweight inference engine supporting speculative decoding.
 - [Osmantic/ODS](https://github.com/Osmantic/ODS) - One-command local AI server: model serving, chat, workflows and search, sized to your GPU.
+- [NVIDIA/hyperflare-inference](https://github.com/NVIDIA/hyperflare-inference) - NVIDIA local inference server for SM103/SM120/SM121 GPUs, built for long conversations, coding agents and repeated tool use.
 
 **Apple Silicon & MLX**
 
