@@ -417,3 +417,7 @@
 - [eclipse-theia/theia](https://github.com/eclipse-theia/theia) - Eclipse Theia is an open-source platform for building custom IDEs and tools. It includes Theia AI, the vendor-neutral AI harness platform.
 - [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) - OpenCode (Rune) desktop client and embeddable Rune session crates.
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Agent harness leaving decisions to the model: ~200-word prompt, one bash tool, self-edited context, cost and time meter.
+- [useagenthq/useagent](https://github.com/useagenthq/useagent) - Open-source AI coworkers running Claude Code, Codex, or OpenCode in their own cloud computers, taking work from Slack, the web, or a schedule.
+- [pullfrog/pullfrog](https://github.com/pullfrog/pullfrog) - Open-source, model-agnostic, bring-your-own-key GitHub bot that runs in GitHub Actions.
+- [yungSNAT/reformed-agent](https://github.com/yungSNAT/reformed-agent) - Rust port of Hermes Agent that runs without Python or Node.js.
+- [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) - Toolchain for agent-written machine code.

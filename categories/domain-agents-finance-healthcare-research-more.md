@@ -205,3 +205,5 @@
 - [open-legal-products/mike](https://github.com/open-legal-products/mike) - Open-source legal AI platform.
 - [nexu-io/opengame](https://github.com/nexu-io/opengame) - The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents into a game studio.
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous red-team agent for penetration testing, built on LangGraph with a sandboxed tool stack.
+- [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) - AI-driven public-opinion and trend monitor aggregating multiple platforms and RSS, with web search, MCP server, and smart alerts.
+- [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) - Turns coding agents into research agents.
