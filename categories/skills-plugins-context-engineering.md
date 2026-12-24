@@ -682,6 +682,7 @@
 - [abubakarsiddik31/claude-skills-collection](https://github.com/abubakarsiddik31/claude-skills-collection) - Curated collection of official and community-built Claude skills for productivity, creativity, and coding.
 - [numman-ali/n-skills](https://github.com/numman-ali/n-skills) - Plugin marketplace for AI agents compatible with Claude Code, Codex, and openskills.
 - [am-will/codex-skills](https://github.com/am-will/codex-skills) - Collection of Codex skills for agent workflows.
+- [sanjeed5/awesome-cursor-rules-mdc](https://github.com/sanjeed5/awesome-cursor-rules-mdc) - Curated Cursor .mdc rule files for libraries, generated with Exa semantic search and an LLM (Gemini, OpenAI or Anthropic).
 
 **Spec-driven development**
 
