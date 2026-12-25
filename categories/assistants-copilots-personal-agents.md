@@ -164,6 +164,7 @@
 - [DicioTeam/dicio-android](https://github.com/DicioTeam/dicio-android) - Voice assistant app for Android with speech recognition, wake word and skills.
 - [morettt/my-neuro](https://github.com/morettt/my-neuro) - AI desktop companion with custom characters, voice chat, long-term memory and Live2D.
 - [kishanrajput23/Jarvis-Desktop-Voice-Assistant](https://github.com/kishanrajput23/Jarvis-Desktop-Voice-Assistant) - Python-based desktop voice assistant for system commands.
+- [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) - Open firmware turning Amazon Echo Shows and smart displays into local Home Assistant voice satellites with on-device wake word.
 
 **Task-specific assistants**
 
