@@ -421,3 +421,7 @@
 - [pullfrog/pullfrog](https://github.com/pullfrog/pullfrog) - Open-source, model-agnostic, bring-your-own-key GitHub bot that runs in GitHub Actions.
 - [yungSNAT/reformed-agent](https://github.com/yungSNAT/reformed-agent) - Rust port of Hermes Agent that runs without Python or Node.js.
 - [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) - Toolchain for agent-written machine code.
+- [voideditor/void](https://github.com/voideditor/void) - Open-source AI code editor, a Cursor and Copilot alternative built on VS Code.
+- [yetone/alma](https://github.com/yetone/alma) - AI agent harness and GUI client for herdr across macOS, Windows, Linux, iPhone and Android.
+- [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) - Open-source IDE with a workspace for running coding agents in parallel.
+- [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) - Officially top-recommended TUI plugin for DeepSeek Harness, high performance with low overhead.
