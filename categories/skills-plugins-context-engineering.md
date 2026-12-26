@@ -842,3 +842,6 @@
 - [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) - Agent skill that rebuilds a filmed place in Blender at real-world size.
 - [everyinfra/seo-skills](https://github.com/everyinfra/seo-skills) - SEO and GEO skill for Claude Code, Codex, and 10 other agent hosts, with market portals and monitoring.
 - [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) - Spanner Code Graph giving coding agents enterprise codebase context.
+- [google-gemini/demolab](https://github.com/google-gemini/demolab) - Skills, prompts, and scripts used to build and reproduce Gemini model demos.
+- [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) - Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) - Token-efficiency tooling for coding agents such as Claude Code and Codex, with MCP support.
