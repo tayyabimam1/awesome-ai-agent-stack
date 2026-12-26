@@ -68,6 +68,7 @@
 - [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) - Lightweight virtual machine purpose-built for Claude that uses a configurable network proxy. Multi-platform, with multi-account management, remote deployment, and mobile control.
 - [Ephemeral-AI-Lab/layerfs](https://github.com/Ephemeral-AI-Lab/layerfs) - Copy-on-write workspace filesystem for parallel AI agent execution and checkpointing.
 - [Augani/dory](https://github.com/Augani/dory) - Apple Silicon dev environment with Docker, Compose, Kubernetes, VMs and agent sandboxes.
+- [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) - Official CLI to provision Colab CPU, GPU and TPU runtimes and run code headlessly, designed for automation and AI agent integrations.
 
 **Browser automation**
 
