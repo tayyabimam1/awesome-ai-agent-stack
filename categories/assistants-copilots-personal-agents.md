@@ -244,3 +244,4 @@
 - [Dpro-at/Girru](https://github.com/Dpro-at/Girru) - Open-source AI desktop assistant for local or remote LLMs with privacy-first design.
 - [fastrepl/anarlog](https://github.com/fastrepl/anarlog) - Local-first AI notepad that transcribes meetings without adding a bot to the call.
 - [SaarthurR/atticus-mac](https://github.com/SaarthurR/atticus-mac) - Fast, free voice assistant for Mac with no API key; remembers you and learns your shortcuts.
+- [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) - Turns Amazon Echo devices into local Home Assistant voice satellites, replacing Alexa with an ESPHome/Wyoming daemon and no cloud.
