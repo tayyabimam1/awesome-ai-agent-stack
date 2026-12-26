@@ -375,3 +375,4 @@
 - [jub0t/Concat](https://github.com/jub0t/Concat) - Open-source video editor that agents can control through MCP.
 - [DeadInternetStudios/unslop-godot](https://github.com/DeadInternetStudios/unslop-godot) - Lets coding agents read Godot 4 errors and test fixes in a copy of your game.
 - [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) - Reverse-engineers USB gadgets, infers their protocols from captured traffic, and generates Python/libusb drivers; CLI and MCP server.
+- [Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5) - Full-auto AI reverse-engineering workbench and MCP server for DeepSeek Harness, Claude Code, Antigravity and Codex.

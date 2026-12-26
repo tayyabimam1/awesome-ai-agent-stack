@@ -243,3 +243,4 @@
 - [chaitin/MonkeyAI](https://github.com/chaitin/MonkeyAI) - Open-source AI workspace for teams that completes office, coding and design tasks, with self-hosting and access control.
 - [Dpro-at/Girru](https://github.com/Dpro-at/Girru) - Open-source AI desktop assistant for local or remote LLMs with privacy-first design.
 - [fastrepl/anarlog](https://github.com/fastrepl/anarlog) - Local-first AI notepad that transcribes meetings without adding a bot to the call.
+- [SaarthurR/atticus-mac](https://github.com/SaarthurR/atticus-mac) - Fast, free voice assistant for Mac with no API key; remembers you and learns your shortcuts.

@@ -116,3 +116,5 @@
 - [zzet/gortex](https://github.com/zzet/gortex) - High-performance code-intelligence engine for AI agents and IDEs, supporting 257 languages across multiple repositories.
 - [vAPI-Network/vapi-network](https://github.com/vAPI-Network/vapi-network) - Buyer-controlled client for x402 API payments in USDC on Base, so agents can pay for APIs.
 - [adtexterry-lgtm/unigit-ecosystem](https://github.com/adtexterry-lgtm/unigit-ecosystem) - UNIGIT public brand and ecosystem hub: AI should work for everyone.
+- [elvisc06/antigravity-context-viewer](https://github.com/elvisc06/antigravity-context-viewer) - Real-time context window inspector and quota tracker for Google Antigravity Desktop and CLI.
+- [jazzenchen/agent-hud-open](https://github.com/jazzenchen/agent-hud-open) - HUD for Claude Code, Codex and 25+ coding agents showing quotas, tokens and sessions at a glance.
