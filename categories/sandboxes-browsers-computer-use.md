@@ -185,3 +185,4 @@
 - [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) - AI-native screen recorder that shares recordings with people and AI agents.
 - [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free open-source Chromium browser with a CLI for your own agents.
 - [EvanBacon/serve-sim](https://github.com/EvanBacon/serve-sim) - Host Apple Simulators for agent tools like Codex, Cursor, or Claude Desktop.
+- [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) - Official CLI to provision Colab CPU, GPU and TPU runtimes and run code headlessly, designed for automation and AI agent integrations.
