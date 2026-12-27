@@ -195,6 +195,7 @@
 - [spiculedata/saiku](https://github.com/spiculedata/saiku) - Open-source semantic layer exposing OLAP cubes to Excel, dashboards, and AI agents via MCP.
 - [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) - MCP server that connects agents to MongoDB databases and Atlas clusters.
 - [johnhuang316/code-index-mcp](https://github.com/johnhuang316/code-index-mcp) - MCP server that indexes, searches and analyzes code repositories for LLM context.
+- [dgunning/edgartools](https://github.com/dgunning/edgartools) - SEC EDGAR filings library for Python shipping an agent skill and local MCP server for querying 10-K, 10-Q, 8-K and XBRL data.
 
 **Cloud & DevOps servers**
 
