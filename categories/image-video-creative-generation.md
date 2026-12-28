@@ -222,6 +222,7 @@
 - [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) - AI workspace for scripts, video, voice, translation and dubbing.
 - [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) - Local-first tool and MCP server that cuts long videos into captioned short clips.
 - [nexu-io/opentv](https://github.com/nexu-io/opentv) - Workspace with remixable templates for generating short dramas and motion comics.
+- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) - Programmatic video framework in React with agent skills, so coding agents can create and render videos as code.
 
 **Avatars & lip-sync**
 
