@@ -89,3 +89,4 @@
 - [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) - The Governance Platform for Agents, Knowledge, and Context.
 - [qybaihe/bla](https://github.com/qybaihe/bla) - BLA (Blind LLM Agents): an adversarial defense shield that protects binaries, Electron apps, JS bundles, Python and WebAssembly against AI reverse-engineering agents.
 - [notinferred/keypaste](https://github.com/notinferred/keypaste) - Local KeePass secrets manager where AI agents get a secret only after human approval, with every request logged.
+- [therandomsecurityguy/signet](https://github.com/therandomsecurityguy/signet) - Signed, transparency-logged governance registry for agents and skills, with provenance and certification.

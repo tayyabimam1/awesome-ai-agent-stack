@@ -521,6 +521,7 @@
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) - Motion design skill for making launch films and product videos from code.
 - [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) - Skills for delegating a coding task to another agent CLI and reviewing the diff.
 - [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) - Makes explainer videos from one prompt using Three.js and Canvas code.
+- [fournarin/claymation](https://github.com/fournarin/claymation) - Clay stop-motion kit for three.js with a skill that teaches coding agents to sculpt, animate and render scenes.
 
 **Hooks, status lines & usage tracking**
 
