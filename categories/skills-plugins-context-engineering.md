@@ -58,6 +58,7 @@
 - [bitjaru/styleseed](https://github.com/bitjaru/styleseed) - Design-method engine for AI coding agents with 22 workflows for design judgment and UI generation.
 - [udaysharmadev/Gravitas](https://github.com/udaysharmadev/Gravitas) - Reliability runtime that gives coding agents explicit scope, policy checks and validation.
 - [fossasia/arnstack](https://github.com/fossasia/arnstack) - 24 curated skills plus phased multi-agent orchestration and private project memory for coding agents (Codex, Claude Code, Antigravity).
+- [poteto/noodle](https://github.com/poteto/noodle) - Skill-based agent orchestration in Go, using skills to coordinate agents.
 
 **Autonomous loops (Ralph)**
 
