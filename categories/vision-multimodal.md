@@ -195,3 +195,4 @@
 - [drprojects/superpoint_transformer](https://github.com/drprojects/superpoint_transformer) - PyTorch implementation of 3D point cloud panoptic segmentation and transformer models.
 - [LogosIntelligenceLab/4d-gaussian-splatting](https://github.com/LogosIntelligenceLab/4d-gaussian-splatting) - Real-time photorealistic dynamic scene representation and rendering with 4D Gaussian Splatting.
 - [ClementPinard/SfmLearner-Pytorch](https://github.com/ClementPinard/SfmLearner-Pytorch) - PyTorch implementation of unsupervised depth and pose estimation from monocular video.
+- [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) - Native full-duplex omni-modal agent model that can see, listen and speak while thinking and acting.
