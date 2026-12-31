@@ -328,6 +328,7 @@
 - [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) - Agent skill with motion design principles for timing, easing and UI animation.
 - [QwenLM/Qwen-MM-Plugins](https://github.com/QwenLM/Qwen-MM-Plugins) - Plugins that add multimodal abilities to any agent harness.
 - [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) - 120 marketing skills covering SEO, social, email, paid, influencer and launch work.
+- [blotato/contentskills](https://github.com/blotato/contentskills) - Agent skills for making short videos and writing, grading and scheduling social posts.
 - [RKiding/Awesome-finance-skills](https://github.com/RKiding/Awesome-finance-skills) - Curated collection of finance-focused agent skills for financial analysis workflows.
 - [FreedomIntelligence/OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) - Open-source library of medical AI skills for OpenClaw.
 - [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) - Agent skills for improving web quality using Lighthouse and Core Web Vitals.
