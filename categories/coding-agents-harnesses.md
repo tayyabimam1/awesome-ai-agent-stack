@@ -426,3 +426,5 @@
 - [yetone/alma](https://github.com/yetone/alma) - AI agent harness and GUI client for herdr across macOS, Windows, Linux, iPhone and Android.
 - [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) - Open-source IDE with a workspace for running coding agents in parallel.
 - [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) - Officially top-recommended TUI plugin for DeepSeek Harness, high performance with low overhead.
+- [flyhero/antumi](https://github.com/flyhero/antumi) - Multi-agent workbench for Claude Code, Codex and Cursor with quota visibility and parallel task development.
+- [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) - Desktop app for terminals and coding agents, with workspaces and visibility into which agents need attention.
