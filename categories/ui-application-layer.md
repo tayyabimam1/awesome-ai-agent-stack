@@ -149,3 +149,4 @@
 - [flowershow/flowershow](https://github.com/flowershow/flowershow) - Publish markdown and HTML websites, docs, and wikis in seconds.
 - [wzc520pyfm/open-intelligent-ui](https://github.com/wzc520pyfm/open-intelligent-ui) - Generative UI without a component catalog; the model builds pages from a UI SDK and DESIGN.md.
 - [webiny/webiny-js](https://github.com/webiny/webiny-js) - AI-programmable headless CMS on AWS serverless, shipping an MCP server so coding agents can build content models and extensions.
+- [dream-num/openworkspace](https://github.com/dream-num/openworkspace) - Agentic workspace for your organization: Office, Drive, Chat, Meet, Mail, Calendar, Projects and automation.

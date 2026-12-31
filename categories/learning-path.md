@@ -307,3 +307,4 @@
 - [pallavi-shekhar/ai-engineering-interview-questions-company-wise](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) - Cheat sheet for AI engineering interviews at top companies.
 - [geektutu/interview-questions](https://github.com/geektutu/interview-questions) - Machine learning, deep learning, Python, and Go interview questions.
 - [Lau-Jonathan/LLM-Agent-Interview-Guide](https://github.com/Lau-Jonathan/LLM-Agent-Interview-Guide) - A guide to preparing for large language model and agent engineering interviews.
+- [aliyun/ai-agent-handbook](https://github.com/aliyun/ai-agent-handbook) - Practical guide to building enterprise AI agents across their full lifecycle.

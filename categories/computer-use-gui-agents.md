@@ -196,3 +196,4 @@
 - [ghostwright/ghost-os](https://github.com/ghostwright/ghost-os) - Full computer-use system for AI agents on macOS.
 - [PycKamil/skyfall](https://github.com/PycKamil/skyfall) - Local-first macOS computer-use agent powered by Gemma and Apple Core AI that understands your screen without sending data to the cloud.
 - [lusor-ai/lusor](https://github.com/lusor-ai/lusor) - Bring agents to mobile: deploy real iPhones and Android devices in the cloud at scale.
+- [pingdotgg/t3os](https://github.com/pingdotgg/t3os) - An operating system for your agents, early alpha.

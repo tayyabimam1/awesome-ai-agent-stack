@@ -207,3 +207,4 @@
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous red-team agent for penetration testing, built on LangGraph with a sandboxed tool stack.
 - [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) - AI-driven public-opinion and trend monitor aggregating multiple platforms and RSS, with web search, MCP server, and smart alerts.
 - [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) - Turns coding agents into research agents.
+- [chu0119/Pojun](https://github.com/chu0119/Pojun) - AI autonomous penetration-testing and multi-agent red-team platform with LLM polling and full evidence trails.

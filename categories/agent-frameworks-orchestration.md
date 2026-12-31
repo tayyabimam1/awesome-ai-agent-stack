@@ -361,3 +361,5 @@
 - [EverMind-AI/Raven](https://github.com/EverMind-AI/Raven) - The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.
 - [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun) - Agent operating system with self-improvement, durable execution, and a control plane.
 - [superdurable/dex](https://github.com/superdurable/dex) - Lightweight durable execution platform for AI agents and workflows, with no replay and zero dependencies beyond object storage.
+- [gastownhall/gascity](https://github.com/gastownhall/gascity) - Orchestration-builder SDK for multi-agent coding workflows.
+- [zts212653/clowder-ai](https://github.com/zts212653/clowder-ai) - Build AI teams, not just agents, with hard rails, soft power and a shared mission.

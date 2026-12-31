@@ -186,3 +186,5 @@
 - [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Free open-source Chromium browser with a CLI for your own agents.
 - [EvanBacon/serve-sim](https://github.com/EvanBacon/serve-sim) - Host Apple Simulators for agent tools like Codex, Cursor, or Claude Desktop.
 - [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) - Official CLI to provision Colab CPU, GPU and TPU runtimes and run code headlessly, designed for automation and AI agent integrations.
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - Headless browser written from scratch with HTML, Markdown, screenshots, Playwright, Puppeteer and MCP support.
+- [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) - Open-source anti-detect fingerprint browser on patched Chromium with isolated profiles, proxies and a local agent runtime.

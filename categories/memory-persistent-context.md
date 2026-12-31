@@ -173,3 +173,6 @@
 - [a9gent/mindfs](https://github.com/a9gent/mindfs) - Virtual file system for accessing personal AI agent and workstation data anywhere.
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight) - Agent memory system that learns over time, focused on long-term memory beyond conversation recall and RAG.
 - [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) - Framework for agents to share knowledge as portable, verifiable Knowledge Images mounted locally over MCP.
+- [huggingface/funes](https://github.com/huggingface/funes) - Durable, searchable memory of your past agent sessions.
+- [rahilp/second-brain-cloudflare](https://github.com/rahilp/second-brain-cloudflare) - One memory layer for every AI tool: store once, recall in Claude, ChatGPT, Cursor or any MCP client.
+- [poteto/brainmaxxing](https://github.com/poteto/brainmaxxing) - Stupid simple persistent memory and skill improvement for agents.
