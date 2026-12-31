@@ -219,3 +219,4 @@
 - [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) - Python framework for building semantic, graph-based reasoning layers over data for LLM and agent workflows.
 - [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) - Your personal librarian agent: ask anything on your computer, organize files and remember what matters.
 - [tobi/qmd](https://github.com/tobi/qmd) - On-device search engine for notes, docs and knowledge bases: BM25, vector search and LLM re-ranking, built for agentic flows.
+- [KrisWuli006/k-graph-saas](https://github.com/KrisWuli006/k-graph-saas) - Self-hosted multi-tenant GraphRAG knowledge-graph platform with entity extraction, cited Q&A and Docker private deployment.
