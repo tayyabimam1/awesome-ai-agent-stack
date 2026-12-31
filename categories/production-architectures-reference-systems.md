@@ -91,3 +91,4 @@
 - [awslabs/agentcore-samples](https://github.com/awslabs/agentcore-samples) - Sample code for building and deploying production AI agents on Amazon Bedrock AgentCore.
 - [microsoft/aspire-samples](https://github.com/microsoft/aspire-samples) - Sample apps demonstrating Aspire integration across languages and cloud scenarios.
 - [zblcving9-gif/xianxia-AI-town-AI-](https://github.com/zblcving9-gif/xianxia-AI-town-AI-) - Large model-driven NPC decision making for virtual worlds.
+- [oracle-devrel/oracle-ai-developer-hub](https://github.com/oracle-devrel/oracle-ai-developer-hub) - Reference apps, notebooks and workshops for RAG, vector search, AI agents and agent memory on Oracle AI Database.
