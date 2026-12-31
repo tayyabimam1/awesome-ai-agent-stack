@@ -308,6 +308,7 @@
 - [tw93/Kaku](https://github.com/tw93/Kaku) - Fast macOS terminal (WezTerm-based) that shows which coding agent is working, notifies when Claude Code needs you, and adds AI chat.
 - [agentvivekkumar/dontbemichael](https://github.com/agentvivekkumar/dontbemichael) - Local multi-agent office that runs a team of agents on your Claude Code subscription.
 - [microsoft/Agensh](https://github.com/microsoft/Agensh) - Decentralized multi-agent harness scaling to 1,024 agents that claim sub-tasks, share findings and merge progress asynchronously.
+- [KettuAI/Kettu](https://github.com/KettuAI/Kettu) - Desktop workbench for running Claude Code, Codex, OpenCode, Pi and 48 more coding agents side by side.
 
 **Remote control & session monitoring**
 
