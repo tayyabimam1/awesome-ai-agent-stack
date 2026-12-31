@@ -137,3 +137,4 @@
 - [cloudflare/moltworker](https://github.com/cloudflare/moltworker) - Run OpenClaw/Moltbot agents on Cloudflare Workers.
 - [Dokploy/dokploy](https://github.com/Dokploy/dokploy) - Open-source alternative to Vercel, Netlify, and Heroku for deployment and DevOps.
 - [bex-co/bex](https://github.com/bex-co/bex) - Open-source AI-native Render alternative: git push to build and deploy on your own infrastructure, with agents as first-class users.
+- [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) - High-performance distributed file system designed for AI training and inference workloads.
