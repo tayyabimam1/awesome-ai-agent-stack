@@ -356,3 +356,4 @@
 - [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) - Fast Rust programmatic video framework built for AI-agent iteration, with an agent skill, real-time preview and 30x Remotion rendering.
 - [xiangechen/chili3d](https://github.com/xiangechen/chili3d) - Browser-based 3D CAD for AI-assisted parametric and direct modeling.
 - [Bndrwe/bob](https://github.com/Bndrwe/bob) - Scriptable 3D modelling, lighting and rendering engine built for AI agents.
+- [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) - Windows studio letting Claude, ChatGPT, Cursor or any MCP or REST agent create images and videos via Google Flow.
