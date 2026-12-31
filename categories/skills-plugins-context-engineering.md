@@ -847,3 +847,6 @@
 - [google-gemini/demolab](https://github.com/google-gemini/demolab) - Skills, prompts, and scripts used to build and reproduce Gemini model demos.
 - [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) - Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
 - [NVlabs/nanolize](https://github.com/NVlabs/nanolize) - Token-efficiency tooling for coding agents such as Claude Code and Codex, with MCP support.
+- [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) - Evidence-first genealogy skill for AI agents covering church books, civil and military records.
+- [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) - AI agent skill and Python toolkit for pixel art with dynamic lighting for any game engine.
+- [poteto/noodle](https://github.com/poteto/noodle) - Skill-based agent orchestration in Go, using skills to coordinate agents.
