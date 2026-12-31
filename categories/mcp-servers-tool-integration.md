@@ -377,3 +377,6 @@
 - [DeadInternetStudios/unslop-godot](https://github.com/DeadInternetStudios/unslop-godot) - Lets coding agents read Godot 4 errors and test fixes in a copy of your game.
 - [emirmrkaljevic/usb-rea](https://github.com/emirmrkaljevic/usb-rea) - Reverse-engineers USB gadgets, infers their protocols from captured traffic, and generates Python/libusb drivers; CLI and MCP server.
 - [Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5) - Full-auto AI reverse-engineering workbench and MCP server for DeepSeek Harness, Claude Code, Antigravity and Codex.
+- [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) - Open-source WeChat client with desktop, CLI, API and AI agent support.
+- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - Sends opt-out and deletion requests to data brokers, with an MCP server mode.
+- [DaxPerera/after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp) - MCP server for Adobe After Effects, enabling remote control of compositions, text, shapes and properties.
