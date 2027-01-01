@@ -157,6 +157,7 @@
 - [anymorph-ai/morph-code](https://github.com/anymorph-ai/morph-code) - Native macOS coding agent studio (SwiftUI + pure-Go) with web preview, Git worktrees, PTY terminal and Antigravity/Claude Code/Codex support.
 - [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) - Desktop agent app built on the DeepSeek Harness framework, with model-provider setup, Office templates and phone control.
 - [infinitary-labs/infinitary-apps](https://github.com/infinitary-labs/infinitary-apps) - Open-source desktop AI studio: direct a first-mate agent and its crew of AI agents by typing or voice, with iPhone/iPad companion.
+- [thinkrail/thinkrail](https://github.com/thinkrail/thinkrail) - Agentic IDE built around the pi coding agent, with spec-driven development, isolated workspaces and durable project knowledge.
 
 **Autonomous software engineers**
 
