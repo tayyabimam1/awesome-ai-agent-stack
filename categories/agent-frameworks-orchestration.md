@@ -260,6 +260,7 @@
 - [Roy3838/Observer](https://github.com/Roy3838/Observer) - The micro-agent orchestrator that monitors anything for you. Running completely locally. Open Source.
 - [lupantech/AgentFlow](https://github.com/lupantech/AgentFlow) - Trainable modular agentic framework (planner, executor, verifier, generator) optimized in-the-flow with Flow-GRPO.
 - [future-agi/omega](https://github.com/future-agi/omega) - TypeScript framework for long-running, self-improving autonomous agent teams with durable workflows, memory and MCP connectors.
+- [mattpocock/cookout](https://github.com/mattpocock/cookout) - Self-hosted Slack-style board where people and agents share channels and threads as their own identities.
 
 **Visual & low-code builders**
 

@@ -164,3 +164,4 @@
 - [NitroRCr/AIaW](https://github.com/NitroRCr/AIaW) - Local-first AI chat client with multiple workspaces, plugins, artifacts, MCP and cloud sync.
 - [DEEIX-AI/DEEIX-Chat](https://github.com/DEEIX-AI/DEEIX-Chat) - Enterprise AI workspace for model routing, multimodal chat, files, tools, billing and identity.
 - [Mininglamp-OSS/octo-web](https://github.com/Mininglamp-OSS/octo-web) - Web and desktop client for workplace AI agent interaction.
+- [Paca-AI/paca](https://github.com/Paca-AI/paca) - AI-native open-source Jira alternative where humans and AI agents work as equals on the same Scrum board.
