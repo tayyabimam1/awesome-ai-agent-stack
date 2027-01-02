@@ -357,3 +357,4 @@
 - [xiangechen/chili3d](https://github.com/xiangechen/chili3d) - Browser-based 3D CAD for AI-assisted parametric and direct modeling.
 - [Bndrwe/bob](https://github.com/Bndrwe/bob) - Scriptable 3D modelling, lighting and rendering engine built for AI agents.
 - [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) - Windows studio letting Claude, ChatGPT, Cursor or any MCP or REST agent create images and videos via Google Flow.
+- [microsoft/TRELLIS.3](https://github.com/microsoft/TRELLIS.3) - Unified 3D generation model for the agent era; compose geometric operations at inference time.

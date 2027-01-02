@@ -51,6 +51,7 @@
 - [lymvista/DeskDive](https://github.com/lymvista/DeskDive) - Small Rust desktop agent for Linux, Windows and macOS that works with any model.
 - [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - Voice and screen agent for macOS, Windows and Linux that works with any model.
 - [saadkamal/opensky](https://github.com/saadkamal/opensky) - Desktop agent for macOS, Windows and Linux controlled by voice or text.
+- [Accio-org/SkyCUA](https://github.com/Accio-org/SkyCUA) - Real-time computer-use agent models for desktop, web and mobile; act fast, think when needed.
 
 **GUI grounding models & research**
 
